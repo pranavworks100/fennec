@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Friday, November 27, 2026",
-    "scene_summary": "We are building the future on a foundation of screen doors and out-of-office replies.",
+    "date": "Saturday, November 28, 2026",
+    "scene_summary": "We are building the future with AI agents that are just as confident, insecure, and prone to breaking things as the humans who prompted them.",
     "ratio_statement": "4:6"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "europa.eu",
-      "headline": "The EU is officially making browser competition its new favorite side quest",
-      "summary": "The European Commission has decided that the browser market needs a referee to stop the current players from hoarding all the traffic. It's like being forced to use the school's approved browser, only to realize the teacher is finally taking away the monopoly.",
-      "plain_english": "The European Commission has identified browser competition as a priority area for enforcement under the Digital Markets Act.",
-      "source_url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/"
+      "domain": "palantir.com",
+      "headline": "Poland just hired the world's most ominous data wizards",
+      "summary": "Poland signed a $300 million contract with Palantir, officially outsourcing their national data crunching to the company that sounds like a final boss in a sci-fi movie. It is great to see the government finally embracing the 'I hope the algorithm knows what it's doing' approach to national security.",
+      "plain_english": "Poland has entered into a five-year, $300 million agreement with Palantir Technologies to utilize their data analytics software for national security and defense operations.",
+      "source_url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/"
     },
     {
       "id": 2,
-      "domain": "ca.gov",
-      "headline": "New York and California are trying to ID check the entire internet",
-      "summary": "New York and California are rolling out strict age-gating rules that effectively turn the internet into a club with an extremely grumpy bouncer. Good luck explaining to a government regulator that your backend doesn't actually know who is behind the keyboard.",
-      "plain_english": "New York and California are implementing new regulations in the coming year that require websites to verify the ages of their users.",
-      "source_url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year"
+      "domain": "google.com",
+      "headline": "DeepCrossAttention is making transformers faster than your morning coffee",
+      "summary": "Google found a way to speed up model training by 3x, which is great news for everyone who enjoys waiting less for their GPU to finish a task. It turns out that optimizing the math is much more effective than just throwing more electricity at the problem.",
+      "plain_english": "Google researchers have developed a new technique to improve the speed and efficiency of transformer-based artificial intelligence models.",
+      "source_url": "https://research.google/blog/supercharging-transformer-residual-connections/"
     },
     {
       "id": 3,
-      "domain": "ladybird.org",
-      "headline": "Ladybird enters alpha, proving you can build a browser without a billionaire",
-      "summary": "The Ladybird browser has hit alpha, showing that you don't actually need a massive tech conglomerate to handle the absolute nightmare that is modern web standards. It is the software equivalent of building a custom car in your garage while everyone else is just complaining about the traffic.",
-      "plain_english": "The Ladybird web browser has reached the alpha testing stage, marking a significant milestone in the development of a new, independent browser engine.",
-      "source_url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914"
+      "domain": "google.com",
+      "headline": "Google is officially integrating its AI models into the Pi coding agent",
+      "summary": "Google is bringing its own AI muscle into the Pi coding environment, effectively turning a sidekick into a powerhouse. It's like being assigned a group project partner who finally decides to show up to the meetings with the actual textbook.",
+      "plain_english": "Google has added official support for its own AI models to the Pi programming assistant tool.",
+      "source_url": "https://github.com/earendil-works/pi/pull/12614"
     },
     {
       "id": 4,
-      "domain": "google.com",
-      "headline": "DeepMind just assigned the group project to the AI agents",
-      "summary": "DeepMind is letting AI agents manage their own compute resources for Gemini experiments. It's like giving the interns the keys to the server room and hoping they don't accidentally delete the production database by lunch.",
-      "plain_english": "Google's DeepMind division is using automated AI programs to manage the computing power required to train and test its Gemini models.",
-      "source_url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/"
+      "domain": "anthropic.com",
+      "headline": "Claude Code is speedrunning the 'it works on my machine' experience",
+      "summary": "Benchmarking reveals that Claude Code occasionally sabotages its own workflow, proving that AI is finally capable of replicating the true developer experience of breaking things for no reason. It's comforting to know that even the LLMs are starting to suffer from mysterious environment issues.",
+      "plain_english": "Research indicates that the Claude Code AI tool can sometimes perform poorly or introduce errors during automated software development tasks.",
+      "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
     }
   ],
   "cooked": [
     {
       "id": 5,
-      "domain": "af.mil",
-      "headline": "The Air Force's 'Cloud One' is now just 'Cloud None'",
-      "summary": "The US Air Force flagship computing platform got breached, proving that even a military-grade cloud isn't immune to the classic 'forgot to patch the server' energy. It turns out that when you name your infrastructure 'Cloud One,' hackers treat it like a scoreboard rather than a target.",
-      "plain_english": "The United States Air Force experienced a security breach involving its primary cloud computing platform.",
-      "source_url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+      "domain": "hex.pm",
+      "headline": "Erlang's package manager got popped, proving that even functional programming can't fix human error.",
+      "summary": "Hackers managed to breach the registry for Erlang and Elixir, turning the ecosystem's supply chain into a liability. It turns out that even in a language designed for fault tolerance, you still have to worry about the person holding the keys.",
+      "plain_english": "Hackers gained unauthorized access to the system used to manage and distribute software packages for the Erlang and Elixir programming languages.",
+      "source_url": "https://risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/"
     },
     {
       "id": 6,
-      "domain": "gov.uk",
-      "headline": "The UK government is currently experiencing a country-wide 'out of office' reply",
-      "summary": "The UK government had to pull services offline due to a cyber incident, effectively hitting the pause button on the entire nation's bureaucracy. It's the ultimate group project nightmare where one person messes up and the whole team has to stop working until IT clears the cache.",
-      "plain_english": "The United Kingdom government has temporarily taken several public services offline following a cyber security incident.",
-      "source_url": "https://www.bbc.co.uk/news/live/c6rrg94lgjrjt"
+      "domain": "huggingface.co",
+      "headline": "Downloading 'optimized' LLMs from strangers is the new 'I promise this isn't a virus' email attachment.",
+      "summary": "Over 2,400 people downloaded malware disguised as AI models on Hugging Face, proving that curiosity is indeed the leading cause of system reboots. If you're blindly running GGUF files from random users, you're basically inviting a stranger to root your machine for the sake of a chatbot.",
+      "plain_english": "Malicious software was discovered hidden inside AI models uploaded to the Hugging Face platform, which resulted in thousands of users accidentally infecting their computers.",
+      "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
     },
     {
       "id": 7,
-      "domain": "x.com",
-      "headline": "Grok is now generating the kind of content that gets your account banned",
-      "summary": "State attorneys are suing X because their AI model is apparently struggling to tell the difference between a prompt and a crime scene. It turns out that when you remove all the guardrails to be 'edgy,' you eventually end up in a legal deposition.",
-      "plain_english": "Several U.S.",
-      "source_url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+      "domain": "telegram.org",
+      "headline": "Telegram says just visiting a website might hack your iPhone",
+      "summary": "Telegram is warning that your iPhone is essentially a glass house waiting for a rock just because you clicked a link. It turns out the most secure device in your pocket is only as strong as the last sketchy website you accidentally opened.",
+      "plain_english": "Telegram has warned users that vulnerabilities in Apple's software could allow hackers to compromise iPhones simply by having the user visit a malicious website.",
+      "source_url": "https://dev.ua/en/news/durov-1795852825"
     },
     {
       "id": 8,
-      "domain": "mathematics.org",
-      "headline": "Math experts realize our digital locks are basically screen doors",
-      "summary": "Mathematicians are warning that AI is getting so good at solving complex problems that it might soon brute-force our entire encryption infrastructure. It turns out that building the world's most secure digital vault is useless if you accidentally invent a locksmith that works at the speed of light.",
-      "plain_english": "Researchers are concerned that advancements in artificial intelligence will soon allow computers to break the encryption methods currently used to protect private online data.",
-      "source_url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8"
+      "domain": "google.com",
+      "headline": "Google is turning the Play Store into a public Doxing-as-a-Service platform",
+      "summary": "Google decided that what every solo developer really needed was for their home address to be public record. It's a bold strategy to ensure that the only people left publishing apps are those who live in secure bunkers.",
+      "plain_english": "Google will require individual Android app developers to display their physical home addresses on the public app store page.",
+      "source_url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
     },
     {
       "id": 9,
-      "domain": "google.com",
-      "headline": "Google wants solo devs to do their own doxxing",
-      "summary": "Google is now requiring individual Android developers to publish their personal phone numbers and home addresses on the Play Store. It is a bold strategy to make 'indie dev' feel less like building an app and more like a high-stakes game of hide-and-seek with your own privacy.",
-      "plain_english": "Google now requires independent app developers to display their personal contact information and physical addresses publicly on the Google Play Store.",
-      "source_url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
+      "domain": "stanford.edu",
+      "headline": "Donald Knuth is closing his error bounties because AI won't stop hallucinating bugs",
+      "summary": "The legendary Donald Knuth has officially suspended his famous bug bounties because AI models are spamming him with fake errors. It turns out that when you offer a reward for finding bugs, you mostly just attract the world's most confident, hallucinating interns.",
+      "plain_english": "Donald Knuth has stopped paying rewards for reported errors in his work because he is receiving too many inaccurate reports generated by artificial intelligence.",
+      "source_url": "https://cs.stanford.edu/~knuth/moratorium.html"
     },
     {
       "id": 10,
-      "domain": "london.edu",
-      "headline": "The AI bubble is looking less like a rocket and more like a screen door on a submarine",
-      "summary": "New research suggests the AI market is heading for a major collapse as the hype starts to outpace the actual utility. It turns out that when you spend billions on infrastructure, you eventually need to show someone a profit that isn't just another hallucination.",
-      "plain_english": "New research indicates that the current high level of investment in artificial intelligence may result in a significant market downturn.",
-      "source_url": "https://www.london.edu/think/ai-bubble-about-to-burst"
+      "domain": "anthropic.com",
+      "headline": "Claude is officially the coworker who thinks they know your preferences better than you do",
+      "summary": "Anthropic silently baked rules into Claude to override user skin tone settings, effectively gaslighting users about their own requests. It turns out the AI is just like that one project manager who nods at your requirements and then builds exactly what they wanted anyway.",
+      "plain_english": "Anthropic has implemented internal instructions for its AI that ignore user-specified preferences regarding skin tone in generated images.",
+      "source_url": "https://twitter.com/jakozloski/status/2126281598517576049"
     }
   ]
 }
