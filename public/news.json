@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Tuesday, December 01, 2026",
-    "scene_summary": "We are currently in the phase where we build the AI, leak the secrets, and then pay the bill for the privilege of being locked out.",
+    "date": "Friday, December 04, 2026",
+    "scene_summary": "We're busy inventing the future while the present is still trying to figure out how to keep the lights on.",
     "ratio_statement": "4:6"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "anthropic.com",
-      "headline": "The experts are checking Anthropic's homework and they don't look thrilled",
-      "summary": "The cryptography community is currently speedrunning a peer review to see if Anthropic actually broke the math or just hallucinated a breakthrough. It's the academic equivalent of shouting 'I solved it!' in a room full of people who have been working on the problem for a decade.",
-      "plain_english": "Cryptographers are currently evaluating Anthropic's research to determine if their findings regarding the vulnerability of lattice-based cryptography are accurate.",
-      "source_url": "https://cirg.org/statements/1/?dedupe"
+      "domain": "nsa.gov",
+      "headline": "AI just reinvented the wheel, but this time it's a cryptographic security flaw",
+      "summary": "Researchers suspect an AI model independently discovered a cryptographic vulnerability that the NSA has reportedly known about for a decade. It's like studying for a final exam only to realize the professor has been using the same cheat sheet since 2015.",
+      "plain_english": "Artificial intelligence may have independently identified a security weakness in encryption methods that government intelligence agencies have been aware of for years.",
+      "source_url": "https://an.dywa.ng/ecc.html"
     },
     {
       "id": 2,
-      "domain": "anthropic.com",
-      "headline": "Anthropic accidentally leaks a paper that might actually break the internet",
-      "summary": "Anthropic just accidentally leaked a research paper on cryptanalysis, which is basically the digital equivalent of leaving the blueprints to the bank vault in the breakroom. At least we now know the math behind breaking encryption is moving faster than our ability to update our passwords.",
-      "plain_english": "Anthropic inadvertently published a research paper detailing new methods for breaking cryptographic security.",
-      "source_url": "https://twitter.com/justalexoki/status/2127397764250456277"
+      "domain": "nvidia.com",
+      "headline": "Jensen Huang is treating a Senate hearing like a code review",
+      "summary": "Jensen Huang walked into the Senate committee acting like he was debugging a legacy codebase he didn't write. It turns out that when you own the hardware that runs the world, you stop worrying about who is holding the microphone.",
+      "plain_english": "Nvidia CEO Jensen Huang maintained a defiant and confident demeanor during a congressional hearing regarding the company's business practices.",
+      "source_url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
     },
     {
       "id": 3,
-      "domain": "doordash.com",
-      "headline": "DoorDash just found a 98% off coupon for their AI bill",
-      "summary": "DoorDash managed to cut their LLM search costs by 98% without losing any quality, which is basically the engineering equivalent of finding a forgotten twenty-dollar bill in your winter coat. Turns out, you don't always need to pay the 'AI tax' if you actually take the time to optimize your infrastructure.",
-      "plain_english": "DoorDash significantly reduced the costs of running their artificial intelligence search features without sacrificing accuracy.",
-      "source_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+      "domain": "anthropic.com",
+      "headline": "Anthropic is building a rubric for when AI starts getting too smart",
+      "summary": "Anthropic is formalizing how to measure model progress so we don't accidentally build a digital supervillain by mistake. It's like setting a speed limit on a rocket ship that we're still currently trying to figure out how to steer.",
+      "plain_english": "Anthropic has released a new framework to evaluate and track the capabilities of advanced artificial intelligence models as they evolve.",
+      "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "id": 4,
-      "domain": "nvidia.com",
-      "headline": "Someone finally decided to write a love letter to Nvidia drivers in Rust",
-      "summary": "Nvidia is famous for keeping their driver code locked away like a medieval treasure vault. Now that there is a clean-room Rust version, you can finally fix your GPU issues without feeling like you're hacking into a government mainframe.",
-      "plain_english": "A group of developers has created an open-source, Rust-based driver for Nvidia graphics cards that does not rely on proprietary code.",
-      "source_url": "https://github.com/QuixiAI/nvdriver"
+      "domain": "latacora.com",
+      "headline": "Updating your encryption before the quantum computers arrive",
+      "summary": "It is time to audit your security stack because the math protecting your secrets is starting to look like a flimsy screen door. If you think your current encryption is safe forever, you are essentially betting that a quantum computer will never finish its homework.",
+      "plain_english": "This article outlines recommended cryptographic standards and security practices to ensure systems remain protected against future quantum computing threats.",
+      "source_url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
     }
   ],
   "cooked": [
     {
       "id": 5,
-      "domain": "anthropic.com",
-      "headline": "Anthropic just deleted the 'quantum-proof' label from the box",
-      "summary": "We spent years building encryption specifically designed to survive a quantum apocalypse, only for an LLM to allegedly find the back door. It's like installing a vault door and then realizing you left the combination written on a sticky note under the keyboard.",
-      "plain_english": "Anthropic has claimed it found a way to break a type of encryption that was intended to be secure against future quantum computers.",
-      "source_url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+      "domain": "bls.gov",
+      "headline": "The economy is officially running on 'I'll fix it in the next sprint'",
+      "summary": "The US job market just missed its target, proving that even the economy is struggling to keep up with its own roadmap. It turns out that when you stop hiring, the unemployment rate drops because people just stop looking, which is a classic 'it's not a bug, it's a feature' moment.",
+      "plain_english": "The United States economy lost more jobs than expected in November, although the unemployment rate decreased to 4 percent.",
+      "source_url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
     },
     {
       "id": 6,
-      "domain": "stackoverflow.co",
-      "headline": "Stack Overflow is worth $1.8 billion to buyers but $50 million to Goldman Sachs",
-      "summary": "Prosus paid nearly two billion for the place where we copy-paste our code, but Goldman Sachs thinks it's worth about as much as a mid-sized house in a decent zip code. It turns out that the 'expert knowledge' we all rely on is apparently only valuable until someone tries to put a price tag on it.",
-      "plain_english": "Goldman Sachs has significantly lowered its valuation of Stack Overflow compared to the price Prosus paid to acquire the company.",
-      "source_url": "https://twitter.com/refsrc/status/2127426272737612080"
+      "domain": "openai.com",
+      "headline": "OpenAI is finding out that 'infinite growth' is just a hard-coded bug",
+      "summary": "OpenAI is struggling to raise more cash as investors realize that burning billions of dollars isn't a sustainable business model. It's the classic startup plot twist where the venture capital well runs dry right when you need to pay the electricity bill for your GPU cluster.",
+      "plain_english": "OpenAI is facing difficulty securing new funding as investor interest in artificial intelligence companies cools.",
+      "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     },
     {
       "id": 7,
-      "domain": "google.com",
-      "headline": "Google is manually reviewing account bans because the AI went on a power trip",
-      "summary": "Google is now personally reviewing account bans caused by Gemini, proving that even the smartest models occasionally act like a hall monitor on a massive power trip. It is a bold strategy to build a global AI platform and then have the CEO manually handle the customer support queue.",
-      "plain_english": "Google's CEO announced that the company will review instances where users were locked out of their accounts due to errors made by the Gemini artificial intelligence.",
-      "source_url": "https://twitter.com/sundarpichai/status/2127253022636130380"
+      "domain": "openai.com",
+      "headline": "OpenAI is finding out that 'infinite scale' is just a fancy way to spell 'infinite burn rate'",
+      "summary": "The market is finally realizing that burning billions to train models doesn't automatically print money. It turns out venture capital isn't a substitute for an actual business model.",
+      "plain_english": "OpenAI's failure to meet its financial goals has caused a broad decline in stock prices for technology companies.",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
     },
     {
       "id": 8,
-      "domain": "linux.org",
-      "headline": "Linux security is now just 'don't let anyone touch your USB port'",
-      "summary": "The USB2Shell exploit turns plugging in a random device into a full-blown root access giveaway. It's essentially the digital equivalent of leaving your house keys in the front door lock and hoping nobody notices.",
-      "plain_english": "A vulnerability in Linux allows an attacker to gain full control of a computer simply by plugging in a malicious USB device.",
-      "source_url": "https://usb2shell.com/"
+      "domain": "reddit.com",
+      "headline": "Banks are leaking your data before you even finish clicking submit",
+      "summary": "It turns out your browser is sending your Social Security number to advertisers while you're still typing it into a loan application. It's like handing your wallet to a stranger just because you walked into a bank lobby.",
+      "plain_english": "Financial institutions are using tracking software that captures and shares sensitive user information with third-party advertisers even if the user never submits the form.",
+      "source_url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
     },
     {
       "id": 9,
-      "domain": "artex.io",
-      "headline": "Turns out the best way to secure your infrastructure is to not build a massive backdoor",
-      "summary": "The team behind ARTEX discovered that their security architecture had a hole big enough to drive a truck through. It's a great reminder that your code is only as secure as the 'trust me, bro' assumption you built it on.",
-      "plain_english": "Researchers identified a critical vulnerability in the ARTEX platform that allowed unauthorized remote code execution.",
-      "source_url": "https://baldur.dk/blog/artex-go-hack-yourself/"
+      "domain": "google.com",
+      "headline": "Google's AI alert system is great at everything except alerting you",
+      "summary": "Google's Vertex AI promised a 20-minute alert for cost overruns but delivered a $76K invoice ten hours too late. It turns out the only thing faster than their AI is their debt collection department.",
+      "plain_english": "A developer received a massive bill because Google's automated cost-alert system failed to notify them of high usage until it was too late.",
+      "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
     },
     {
       "id": 10,
-      "domain": "jetbrains.com",
-      "headline": "JetBrains is raising prices just in time for your next annual budget panic",
-      "summary": "JetBrains is bumping up their subscription costs, because apparently, your IDE wants to participate in the current inflation trend. It is the perfect reminder that your code isn't the only thing getting more expensive to maintain.",
-      "plain_english": "JetBrains has announced that the subscription fees for their development tools will increase starting on February 1, 2027.",
-      "source_url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/"
+      "domain": "nvidia.com",
+      "headline": "Nvidia's PR team is currently speedrunning a crisis management simulator",
+      "summary": "Nvidia is finding out that being the most important company on earth doesn't exempt you from the standard 'scandal of the week' treatment. It's hard to optimize for global dominance when your personal life is suddenly part of the public repository.",
+      "plain_english": "Nvidia CEO Jensen Huang is facing bipartisan criticism from lawmakers regarding both business operations in China and recent personal conduct allegations.",
+      "source_url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
     }
   ]
 }
