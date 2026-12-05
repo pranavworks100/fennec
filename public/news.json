@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Friday, December 04, 2026",
-    "scene_summary": "We're busy inventing the future while the present is still trying to figure out how to keep the lights on.",
-    "ratio_statement": "4:6"
+    "date": "Saturday, December 05, 2026",
+    "scene_summary": "We're busy building quantum-proof locks for a house that's already burning down.",
+    "ratio_statement": "3:7"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "nsa.gov",
-      "headline": "AI just reinvented the wheel, but this time it's a cryptographic security flaw",
-      "summary": "Researchers suspect an AI model independently discovered a cryptographic vulnerability that the NSA has reportedly known about for a decade. It's like studying for a final exam only to realize the professor has been using the same cheat sheet since 2015.",
-      "plain_english": "Artificial intelligence may have independently identified a security weakness in encryption methods that government intelligence agencies have been aware of for years.",
-      "source_url": "https://an.dywa.ng/ecc.html"
+      "domain": "google.com",
+      "headline": "Google accidentally did their homework right before the teacher walked in",
+      "summary": "Google swapped out a critical crypto key just days before the NSA warned about the exact vulnerability they were patching. It turns out the best security strategy is pure, unadulterated procrastination that somehow crosses the finish line just in time.",
+      "plain_english": "Google updated a key security component in the Chrome browser shortly before the NSA issued a warning regarding vulnerabilities in that specific technology.",
+      "source_url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
     },
     {
       "id": 2,
-      "domain": "nvidia.com",
-      "headline": "Jensen Huang is treating a Senate hearing like a code review",
-      "summary": "Jensen Huang walked into the Senate committee acting like he was debugging a legacy codebase he didn't write. It turns out that when you own the hardware that runs the world, you stop worrying about who is holding the microphone.",
-      "plain_english": "Nvidia CEO Jensen Huang maintained a defiant and confident demeanor during a congressional hearing regarding the company's business practices.",
-      "source_url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
+      "domain": "openbsd.org",
+      "headline": "OpenBSD is preemptively dodging the quantum apocalypse",
+      "summary": "OpenBSD is already updating its SSH cryptography to stay ahead of future quantum computers that might break current encryption. It's nice to see developers planning for problems that don't exist yet, unlike the bugs I've been ignoring for three years.",
+      "plain_english": "OpenBSD is updating its security protocols to protect against future, more powerful quantum computers.",
+      "source_url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940"
     },
     {
       "id": 3,
-      "domain": "anthropic.com",
-      "headline": "Anthropic is building a rubric for when AI starts getting too smart",
-      "summary": "Anthropic is formalizing how to measure model progress so we don't accidentally build a digital supervillain by mistake. It's like setting a speed limit on a rocket ship that we're still currently trying to figure out how to steer.",
-      "plain_english": "Anthropic has released a new framework to evaluate and track the capabilities of advanced artificial intelligence models as they evolve.",
-      "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-    },
-    {
-      "id": 4,
-      "domain": "latacora.com",
-      "headline": "Updating your encryption before the quantum computers arrive",
-      "summary": "It is time to audit your security stack because the math protecting your secrets is starting to look like a flimsy screen door. If you think your current encryption is safe forever, you are essentially betting that a quantum computer will never finish its homework.",
-      "plain_english": "This article outlines recommended cryptographic standards and security practices to ensure systems remain protected against future quantum computing threats.",
-      "source_url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
+      "domain": "github.com",
+      "headline": "GitHub adds quantum-resistant SSH keys because the future is terrifying",
+      "summary": "GitHub is rolling out support for post-quantum cryptography so your code stays safe even when computers get impossibly smart. It is a bit humbling to secure your repo against a supercomputer while the local coffee shop still uses 'password123' for their Wi-Fi.",
+      "plain_english": "GitHub now supports new types of digital keys that are designed to remain secure even against the advanced processing power of future quantum computers.",
+      "source_url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
     }
   ],
   "cooked": [
     {
+      "id": 4,
+      "domain": "nvidia.com",
+      "headline": "Nvidia is the trillion-dollar kid who forgot their homework",
+      "summary": "Nvidia is delaying their report due to internal control issues, which is exactly the kind of paperwork nightmare you'd expect from a company printing money faster than they can count it. It's the corporate equivalent of failing an audit because you left your receipts in the washing machine.",
+      "plain_english": "Nvidia has postponed its financial reporting because it identified gaps in its internal financial monitoring processes.",
+      "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+    },
+    {
       "id": 5,
-      "domain": "bls.gov",
-      "headline": "The economy is officially running on 'I'll fix it in the next sprint'",
-      "summary": "The US job market just missed its target, proving that even the economy is struggling to keep up with its own roadmap. It turns out that when you stop hiring, the unemployment rate drops because people just stop looking, which is a classic 'it's not a bug, it's a feature' moment.",
-      "plain_english": "The United States economy lost more jobs than expected in November, although the unemployment rate decreased to 4 percent.",
-      "source_url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
+      "domain": "nist.gov",
+      "headline": "P-256 is the 'I'll fix it later' of cryptography",
+      "summary": "We've been trusting P-256 with our secrets for years despite knowing it's built on some pretty shaky mathematical foundations. It turns out that relying on a curve with mysterious origins is exactly the kind of technical debt that eventually comes to collect.",
+      "plain_english": "Researchers have identified significant security vulnerabilities in the P-256 elliptic curve algorithm, which is widely used for data encryption.",
+      "source_url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
     },
     {
       "id": 6,
-      "domain": "openai.com",
-      "headline": "OpenAI is finding out that 'infinite growth' is just a hard-coded bug",
-      "summary": "OpenAI is struggling to raise more cash as investors realize that burning billions of dollars isn't a sustainable business model. It's the classic startup plot twist where the venture capital well runs dry right when you need to pay the electricity bill for your GPU cluster.",
-      "plain_english": "OpenAI is facing difficulty securing new funding as investor interest in artificial intelligence companies cools.",
-      "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+      "domain": "canada.ca",
+      "headline": "Canada's defense sector just got outplayed by a bot",
+      "summary": "The Canadian government managed to get its defense infrastructure compromised by an AI attack, proving that even national security isn't safe from the 'move fast and break things' era. It's essentially the geopolitical equivalent of losing your homework because a LLM hallucinated it away.",
+      "plain_english": "The Canadian government's defense systems were compromised following a cyberattack involving artificial intelligence tools.",
+      "source_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
     },
     {
       "id": 7,
-      "domain": "openai.com",
-      "headline": "OpenAI is finding out that 'infinite scale' is just a fancy way to spell 'infinite burn rate'",
-      "summary": "The market is finally realizing that burning billions to train models doesn't automatically print money. It turns out venture capital isn't a substitute for an actual business model.",
-      "plain_english": "OpenAI's failure to meet its financial goals has caused a broad decline in stock prices for technology companies.",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+      "domain": "congress.gov",
+      "headline": "Congress wants to weaken encryption to keep us safe, which is like burning the house down to catch a spider.",
+      "summary": "Legislators are looking to add backdoors to encrypted messaging in the defense bill, effectively turning 'secure' into a suggestion. It is the digital equivalent of giving the landlord a master key that they promise not to use while you are in the shower.",
+      "plain_english": "The United States Congress is considering legislation that could force messaging companies to weaken their encryption standards for law enforcement access.",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
     },
     {
       "id": 8,
-      "domain": "reddit.com",
-      "headline": "Banks are leaking your data before you even finish clicking submit",
-      "summary": "It turns out your browser is sending your Social Security number to advertisers while you're still typing it into a loan application. It's like handing your wallet to a stranger just because you walked into a bank lobby.",
-      "plain_english": "Financial institutions are using tracking software that captures and shares sensitive user information with third-party advertisers even if the user never submits the form.",
-      "source_url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+      "domain": "bitcoin.org",
+      "headline": "Bitcoin just speedran a 30-minute crash that wiped out more money than most of us will earn in ten lifetimes.",
+      "summary": "The market liquidated nearly $2 billion in half an hour, proving once again that crypto is less of a financial asset and more of a high-stakes rollercoaster with no seatbelts. At least when your code fails, you usually have a stack trace to blame instead of just staring at a red candle.",
+      "plain_english": "The price of Bitcoin dropped significantly after $1.9 billion worth of leveraged positions were forced to close within a thirty-minute period.",
+      "source_url": "https://twitter.com/WatcherGuru/status/2128990513831494106"
     },
     {
       "id": 9,
       "domain": "google.com",
-      "headline": "Google's AI alert system is great at everything except alerting you",
-      "summary": "Google's Vertex AI promised a 20-minute alert for cost overruns but delivered a $76K invoice ten hours too late. It turns out the only thing faster than their AI is their debt collection department.",
-      "plain_english": "A developer received a massive bill because Google's automated cost-alert system failed to notify them of high usage until it was too late.",
-      "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+      "headline": "Google Play Integrity is the new 'I don't like your face' bouncer for Android",
+      "summary": "Google is locking alternative OS users out of apps, effectively telling everyone that if you aren't running their specific flavor of Android, you don't exist. It's the digital equivalent of a group project where the lead student decides only people with the same color hoodie can contribute.",
+      "plain_english": "Google has implemented security measures that prevent apps from running on modified or alternative versions of the Android operating system.",
+      "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
     },
     {
       "id": 10,
-      "domain": "nvidia.com",
-      "headline": "Nvidia's PR team is currently speedrunning a crisis management simulator",
-      "summary": "Nvidia is finding out that being the most important company on earth doesn't exempt you from the standard 'scandal of the week' treatment. It's hard to optimize for global dominance when your personal life is suddenly part of the public repository.",
-      "plain_english": "Nvidia CEO Jensen Huang is facing bipartisan criticism from lawmakers regarding both business operations in China and recent personal conduct allegations.",
-      "source_url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+      "domain": "open-emr.org",
+      "headline": "OpenEMR is hosting a fire sale for hackers, and everyone's invited",
+      "summary": "The platform responsible for managing sensitive health records is currently under a massive wave of attacks, turning patient data into a public treasure hunt. It turns out that 'open source' and 'open to every script kiddie on the internet' are two very different business models.",
+      "plain_english": "The OpenEMR electronic health record system is currently facing a significant series of security vulnerabilities and cyberattacks.",
+      "source_url": "https://www.vulncheck.com/blog/openemr-under-siege"
     }
   ]
 }
