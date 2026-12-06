@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Saturday, December 05, 2026",
-    "scene_summary": "We're busy building quantum-proof locks for a house that's already burning down.",
+    "date": "Sunday, December 06, 2026",
+    "scene_summary": "We are currently hard-coding our own extinction while pretending the documentation for the apocalypse is a feature.",
     "ratio_statement": "3:7"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "google.com",
-      "headline": "Google accidentally did their homework right before the teacher walked in",
-      "summary": "Google swapped out a critical crypto key just days before the NSA warned about the exact vulnerability they were patching. It turns out the best security strategy is pure, unadulterated procrastination that somehow crosses the finish line just in time.",
-      "plain_english": "Google updated a key security component in the Chrome browser shortly before the NSA issued a warning regarding vulnerabilities in that specific technology.",
-      "source_url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
+      "domain": "openssh.com",
+      "headline": "OpenSSH is finally preparing for the post-quantum apocalypse",
+      "summary": "The maintainers just added support for post-quantum signatures, ensuring your server access stays secure even when quantum computers start cracking our current math. It is nice to know that while I am still struggling with legacy dependencies, the SSH team is already solving problems from the year 2040.",
+      "plain_english": "OpenSSH has added support for new cryptographic algorithms designed to remain secure against future quantum computing attacks.",
+      "source_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
     },
     {
       "id": 2,
-      "domain": "openbsd.org",
-      "headline": "OpenBSD is preemptively dodging the quantum apocalypse",
-      "summary": "OpenBSD is already updating its SSH cryptography to stay ahead of future quantum computers that might break current encryption. It's nice to see developers planning for problems that don't exist yet, unlike the bugs I've been ignoring for three years.",
-      "plain_english": "OpenBSD is updating its security protocols to protect against future, more powerful quantum computers.",
-      "source_url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940"
+      "domain": "synaptics.com",
+      "headline": "Synaptics found out that open-source devs don't take legal threats lightly",
+      "summary": "Synaptics tried to bully an open-source developer into silence, completely forgetting that the internet loves a good David versus Goliath story. Sending a cease-and-desist to a dev is the fastest way to turn your proprietary driver into a community-maintained project out of pure spite.",
+      "plain_english": "An open-source developer is challenging legal threats from Synaptics regarding the development of a driver for DisplayLink technology.",
+      "source_url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back"
     },
     {
       "id": 3,
-      "domain": "github.com",
-      "headline": "GitHub adds quantum-resistant SSH keys because the future is terrifying",
-      "summary": "GitHub is rolling out support for post-quantum cryptography so your code stays safe even when computers get impossibly smart. It is a bit humbling to secure your repo against a supercomputer while the local coffee shop still uses 'password123' for their Wi-Fi.",
-      "plain_english": "GitHub now supports new types of digital keys that are designed to remain secure even against the advanced processing power of future quantum computers.",
-      "source_url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
+      "domain": "nyse.com",
+      "headline": "Wall Street moves to 23-hour trading because sleep is for the inefficient",
+      "summary": "Investors can now trade stocks almost around the clock, effectively ensuring you can panic about your portfolio at 3:00 AM. It's the perfect update for people who find the standard business day far too restrictive for their stress levels.",
+      "plain_english": "The United States stock market is expanding its trading hours to 23 hours a day, five days a week.",
+      "source_url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
     }
   ],
   "cooked": [
     {
       "id": 4,
-      "domain": "nvidia.com",
-      "headline": "Nvidia is the trillion-dollar kid who forgot their homework",
-      "summary": "Nvidia is delaying their report due to internal control issues, which is exactly the kind of paperwork nightmare you'd expect from a company printing money faster than they can count it. It's the corporate equivalent of failing an audit because you left your receipts in the washing machine.",
-      "plain_english": "Nvidia has postponed its financial reporting because it identified gaps in its internal financial monitoring processes.",
-      "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+      "domain": "intel.com",
+      "headline": "Intel's Hyper-Threading flaw is the hardware version of 'it works on my machine'",
+      "summary": "Intel confirmed a security flaw in several modern CPUs that literally cannot be fixed with a software patch. It's like discovering your house has a basement door that doesn't lock, but the house is bolted to the foundation.",
+      "plain_english": "A vulnerability in several Intel processors allows unauthorized access to data and cannot be resolved through software updates.",
+      "source_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
     },
     {
       "id": 5,
-      "domain": "nist.gov",
-      "headline": "P-256 is the 'I'll fix it later' of cryptography",
-      "summary": "We've been trusting P-256 with our secrets for years despite knowing it's built on some pretty shaky mathematical foundations. It turns out that relying on a curve with mysterious origins is exactly the kind of technical debt that eventually comes to collect.",
-      "plain_english": "Researchers have identified significant security vulnerabilities in the P-256 elliptic curve algorithm, which is widely used for data encryption.",
-      "source_url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+      "domain": "p-rocket.me",
+      "headline": "Your speed optimization plugin is currently optimizing your site for hackers",
+      "summary": "WP Rocket has a critical vulnerability being actively exploited, turning the tool meant to make your site faster into a shortcut for data breaches. It turns out the fastest way to load a page is to let everyone else have admin access too.",
+      "plain_english": "A security vulnerability in the WordPress plugin WP Rocket is currently being exploited by attackers to compromise websites.",
+      "source_url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
     },
     {
       "id": 6,
-      "domain": "canada.ca",
-      "headline": "Canada's defense sector just got outplayed by a bot",
-      "summary": "The Canadian government managed to get its defense infrastructure compromised by an AI attack, proving that even national security isn't safe from the 'move fast and break things' era. It's essentially the geopolitical equivalent of losing your homework because a LLM hallucinated it away.",
-      "plain_english": "The Canadian government's defense systems were compromised following a cyberattack involving artificial intelligence tools.",
-      "source_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
+      "domain": "openai.com",
+      "headline": "OpenAI's revenue math is basically a group project where one person did all the work in five minutes",
+      "summary": "OpenAI extrapolated a single day of sales into a $3 billion annual run rate, which is a bold strategy for anyone who failed statistics. It turns out even the smartest AI company in the world is susceptible to the 'I finished my homework in the parking lot' style of reporting.",
+      "plain_english": "OpenAI estimated its annual revenue based on the results of only one day of sales.",
+      "source_url": "https://twitter.com/ns123abc/status/2128911006709457268"
     },
     {
       "id": 7,
-      "domain": "congress.gov",
-      "headline": "Congress wants to weaken encryption to keep us safe, which is like burning the house down to catch a spider.",
-      "summary": "Legislators are looking to add backdoors to encrypted messaging in the defense bill, effectively turning 'secure' into a suggestion. It is the digital equivalent of giving the landlord a master key that they promise not to use while you are in the shower.",
-      "plain_english": "The United States Congress is considering legislation that could force messaging companies to weaken their encryption standards for law enforcement access.",
-      "source_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+      "domain": "nvidia.com",
+      "headline": "Howard Lutnick's Nvidia probe was so aggressive his own team called the feds",
+      "summary": "When your own deputies feel the need to report you to the FBI, you have officially moved past 'due diligence' and into 'main character syndrome.' It's the corporate equivalent of a developer trying to push to production without a code review, only to have the entire security team lock the doors. More details in the original article.",
+      "plain_english": "Howard Lutnick faced complaints from his staff to the FBI for excessive interference in investigations regarding Nvidia.",
+      "source_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
     },
     {
       "id": 8,
-      "domain": "bitcoin.org",
-      "headline": "Bitcoin just speedran a 30-minute crash that wiped out more money than most of us will earn in ten lifetimes.",
-      "summary": "The market liquidated nearly $2 billion in half an hour, proving once again that crypto is less of a financial asset and more of a high-stakes rollercoaster with no seatbelts. At least when your code fails, you usually have a stack trace to blame instead of just staring at a red candle.",
-      "plain_english": "The price of Bitcoin dropped significantly after $1.9 billion worth of leveraged positions were forced to close within a thirty-minute period.",
-      "source_url": "https://twitter.com/WatcherGuru/status/2128990513831494106"
+      "domain": "google.com",
+      "headline": "Brazil is charging Google for the medical advice of a hallucinating chatbot",
+      "summary": "Google's AI is currently playing doctor on YouTube, leading Brazil to decide that the company should foot the bill for the consequences. It turns out that 'move fast and break things' is a terrible strategy when the things you are breaking are people's actual health.",
+      "plain_english": "Brazil is seeking financial compensation from Google because YouTube's AI-generated content provided incorrect and harmful medical advice.",
+      "source_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
     },
     {
       "id": 9,
-      "domain": "google.com",
-      "headline": "Google Play Integrity is the new 'I don't like your face' bouncer for Android",
-      "summary": "Google is locking alternative OS users out of apps, effectively telling everyone that if you aren't running their specific flavor of Android, you don't exist. It's the digital equivalent of a group project where the lead student decides only people with the same color hoodie can contribute.",
-      "plain_english": "Google has implemented security measures that prevent apps from running on modified or alternative versions of the Android operating system.",
-      "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+      "domain": "nvidia.com",
+      "headline": "Jensen Huang is playing a game of geopolitical chicken with the FBI",
+      "summary": "Nvidia is currently carrying the entire global economy on its back, so apparently, the CIA is just looking the other way while they socialize with suspected spies. It's like being the star athlete who gets to skip class because the coach needs you for the big game.",
+      "plain_english": "Counterintelligence experts are questioning why the FBI and CIA did not intervene in business dealings between Nvidia's CEO and an individual suspected of espionage.",
+      "source_url": "https://theconversation.com/im-a-counterintelligence-expert-and-im-wondering-why-the-fbi-and-cia-didnt-stop-jensen-huangs-entanglement-with-a-suspected-spy-and-why-congress-isnt-investigating-that-298212"
     },
     {
       "id": 10,
-      "domain": "open-emr.org",
-      "headline": "OpenEMR is hosting a fire sale for hackers, and everyone's invited",
-      "summary": "The platform responsible for managing sensitive health records is currently under a massive wave of attacks, turning patient data into a public treasure hunt. It turns out that 'open source' and 'open to every script kiddie on the internet' are two very different business models.",
-      "plain_english": "The OpenEMR electronic health record system is currently facing a significant series of security vulnerabilities and cyberattacks.",
-      "source_url": "https://www.vulncheck.com/blog/openemr-under-siege"
+      "domain": "gutenberg.org",
+      "headline": "Project Gutenberg gets hit with the world's most depressing SEO spam",
+      "summary": "The internet's oldest digital library is currently offline because someone decided Moby Dick needed a few dozen redirects to shady websites. It turns out that preserving the greatest works of human literature is no match for a motivated vandal with a link farm.",
+      "plain_english": "Project Gutenberg is temporarily shut down after an attacker injected unauthorized links into its collection of free digital books.",
+      "source_url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
     }
   ]
 }
