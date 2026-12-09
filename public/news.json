@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Sunday, December 06, 2026",
-    "scene_summary": "We are currently hard-coding our own extinction while pretending the documentation for the apocalypse is a feature.",
-    "ratio_statement": "3:7"
+    "date": "Wednesday, December 09, 2026",
+    "scene_summary": "We are currently building the future on a foundation of Swiss cheese and wishful thinking.",
+    "ratio_statement": "2:8"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "openssh.com",
-      "headline": "OpenSSH is finally preparing for the post-quantum apocalypse",
-      "summary": "The maintainers just added support for post-quantum signatures, ensuring your server access stays secure even when quantum computers start cracking our current math. It is nice to know that while I am still struggling with legacy dependencies, the SSH team is already solving problems from the year 2040.",
-      "plain_english": "OpenSSH has added support for new cryptographic algorithms designed to remain secure against future quantum computing attacks.",
-      "source_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+      "domain": "anthropic.com",
+      "headline": "Senators are finally getting an ROI on their AI lobbyists",
+      "summary": "Senators accepted over a million dollars from folks linked to Anthropic right before grilling the CEO of Nvidia. It's comforting to know that even in high-level government hearings, the 'who paid for this' logic is just as transparent as a junior dev's poorly refactored code.",
+      "plain_english": "Members of the Senate Banking Committee received significant financial contributions from parties associated with Anthropic leading up to a hearing involving Nvidia.",
+      "source_url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
     },
     {
       "id": 2,
-      "domain": "synaptics.com",
-      "headline": "Synaptics found out that open-source devs don't take legal threats lightly",
-      "summary": "Synaptics tried to bully an open-source developer into silence, completely forgetting that the internet loves a good David versus Goliath story. Sending a cease-and-desist to a dev is the fastest way to turn your proprietary driver into a community-maintained project out of pure spite.",
-      "plain_english": "An open-source developer is challenging legal threats from Synaptics regarding the development of a driver for DisplayLink technology.",
-      "source_url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back"
-    },
-    {
-      "id": 3,
-      "domain": "nyse.com",
-      "headline": "Wall Street moves to 23-hour trading because sleep is for the inefficient",
-      "summary": "Investors can now trade stocks almost around the clock, effectively ensuring you can panic about your portfolio at 3:00 AM. It's the perfect update for people who find the standard business day far too restrictive for their stress levels.",
-      "plain_english": "The United States stock market is expanding its trading hours to 23 hours a day, five days a week.",
-      "source_url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+      "domain": "openrouter.ai",
+      "headline": "The 2026 AI report is out, and models have the shelf life of milk",
+      "summary": "The industry is moving so fast that 'State of the Art' is now a title that expires before your coffee gets cold. It's like trying to finish a group project where the requirements change every time you commit code.",
+      "plain_english": "The 2026 AI report details the current status and rapid advancements occurring within the artificial intelligence industry.",
+      "source_url": "https://openrouter.ai/state-of-ai/2026"
     }
   ],
   "cooked": [
     {
+      "id": 3,
+      "domain": "auspost.com.au",
+      "headline": "Australia Post just leaked five million customers, proving snail mail is officially the most digital threat.",
+      "summary": "Australia Post managed to get hacked, exposing data for five million people who probably just wanted to track a package. It is truly impressive to be a national institution and still lose your data faster than a lost parcel in a sorting facility.",
+      "plain_english": "Australia Post suffered a security breach that exposed the personal information of five million customers.",
+      "source_url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
+    },
+    {
       "id": 4,
-      "domain": "intel.com",
-      "headline": "Intel's Hyper-Threading flaw is the hardware version of 'it works on my machine'",
-      "summary": "Intel confirmed a security flaw in several modern CPUs that literally cannot be fixed with a software patch. It's like discovering your house has a basement door that doesn't lock, but the house is bolted to the foundation.",
-      "plain_english": "A vulnerability in several Intel processors allows unauthorized access to data and cannot be resolved through software updates.",
-      "source_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+      "domain": "microsoft.com",
+      "headline": "Microsoft IIS just dropped a 'pre-auth' exploit, because security is apparently optional this week.",
+      "summary": "This new RCE vulnerability lets attackers run code on your server before they even bother to log in. It is the digital equivalent of leaving your front door wide open and then being surprised when a stranger starts rearranging your furniture.",
+      "plain_english": "A critical security flaw in Microsoft's web server software allows unauthorized users to execute malicious code remotely.",
+      "source_url": "https://www.slcyber.io/research/nemesiis"
     },
     {
       "id": 5,
-      "domain": "p-rocket.me",
-      "headline": "Your speed optimization plugin is currently optimizing your site for hackers",
-      "summary": "WP Rocket has a critical vulnerability being actively exploited, turning the tool meant to make your site faster into a shortcut for data breaches. It turns out the fastest way to load a page is to let everyone else have admin access too.",
-      "plain_english": "A security vulnerability in the WordPress plugin WP Rocket is currently being exploited by attackers to compromise websites.",
-      "source_url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
+      "domain": "zoom.com",
+      "headline": "Zoom's custom video codec is the gift that keeps on giving, specifically to hackers.",
+      "summary": "Zoom built a custom video codec because apparently, the industry standards weren't chaotic enough for their liking. It turns out that reinventing the wheel is a great way to accidentally leave the car unlocked for anyone with an exploit.",
+      "plain_english": "A security researcher discovered a critical flaw in the software Zoom uses to process video, which could allow an attacker to take control of a user's computer.",
+      "source_url": "https://mrbruh.com/zoom/"
     },
     {
       "id": 6,
-      "domain": "openai.com",
-      "headline": "OpenAI's revenue math is basically a group project where one person did all the work in five minutes",
-      "summary": "OpenAI extrapolated a single day of sales into a $3 billion annual run rate, which is a bold strategy for anyone who failed statistics. It turns out even the smartest AI company in the world is susceptible to the 'I finished my homework in the parking lot' style of reporting.",
-      "plain_english": "OpenAI estimated its annual revenue based on the results of only one day of sales.",
-      "source_url": "https://twitter.com/ns123abc/status/2128911006709457268"
+      "domain": "hashicorp.com",
+      "headline": "HashiCorp's CI system had a bad day, and so did everyone who trusted it.",
+      "summary": "HashiCorp suffered a security breach in their CI systems, proving once again that your supply chain is only as strong as your weakest configuration. It is the dev-ops equivalent of locking your front door but leaving the spare key in a bowl labeled 'please hack me'.",
+      "plain_english": "HashiCorp experienced a security incident involving their internal automation systems that may have exposed sensitive information.",
+      "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
     },
     {
       "id": 7,
-      "domain": "nvidia.com",
-      "headline": "Howard Lutnick's Nvidia probe was so aggressive his own team called the feds",
-      "summary": "When your own deputies feel the need to report you to the FBI, you have officially moved past 'due diligence' and into 'main character syndrome.' It's the corporate equivalent of a developer trying to push to production without a code review, only to have the entire security team lock the doors. More details in the original article.",
-      "plain_english": "Howard Lutnick faced complaints from his staff to the FBI for excessive interference in investigations regarding Nvidia.",
-      "source_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+      "domain": "anthropic.com",
+      "headline": "Anthropic pays the copyright toll for reading the library",
+      "summary": "Anthropic is paying a massive £1.1 billion settlement for training on books they didn't have the rights to use. It turns out that 'learning from everything on the internet' is a very expensive way to skip the library card fee.",
+      "plain_english": "Anthropic has begun making payments toward a 1.1 billion pound settlement regarding the unauthorized use of copyrighted material to train its artificial intelligence models.",
+      "source_url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
     },
     {
       "id": 8,
-      "domain": "google.com",
-      "headline": "Brazil is charging Google for the medical advice of a hallucinating chatbot",
-      "summary": "Google's AI is currently playing doctor on YouTube, leading Brazil to decide that the company should foot the bill for the consequences. It turns out that 'move fast and break things' is a terrible strategy when the things you are breaking are people's actual health.",
-      "plain_english": "Brazil is seeking financial compensation from Google because YouTube's AI-generated content provided incorrect and harmful medical advice.",
-      "source_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+      "domain": "anthropic.com",
+      "headline": "Anthropic bans crypto research, presumably to avoid being too smart",
+      "summary": "Anthropic is now blocking users from using Claude for cryptography research, effectively telling the AI to stay in its lane. It is a bold move to build a super-intelligent model only to tell it that doing real math is against the terms of service.",
+      "plain_english": "Anthropic has updated its usage policies to prohibit the use of the Claude model for conducting research related to cryptography.",
+      "source_url": "https://twitter.com/AndrewCurran_/status/2130349842480402538"
     },
     {
       "id": 9,
-      "domain": "nvidia.com",
-      "headline": "Jensen Huang is playing a game of geopolitical chicken with the FBI",
-      "summary": "Nvidia is currently carrying the entire global economy on its back, so apparently, the CIA is just looking the other way while they socialize with suspected spies. It's like being the star athlete who gets to skip class because the coach needs you for the big game.",
-      "plain_english": "Counterintelligence experts are questioning why the FBI and CIA did not intervene in business dealings between Nvidia's CEO and an individual suspected of espionage.",
-      "source_url": "https://theconversation.com/im-a-counterintelligence-expert-and-im-wondering-why-the-fbi-and-cia-didnt-stop-jensen-huangs-entanglement-with-a-suspected-spy-and-why-congress-isnt-investigating-that-298212"
+      "domain": "nsa.gov",
+      "headline": "NSA realizes the encryption we use to hide secrets is about to be cracked by the math we invented",
+      "summary": "The NSA is worried that AI will eventually break the very encryption standards that keep the internet secure. It turns out that building a tool powerful enough to decrypt everything is only a good idea until someone else figures out how to use it against you.",
+      "plain_english": "The National Security Agency is concerned that advancements in artificial intelligence could threaten the encryption methods currently used to protect digital data.",
+      "source_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
     },
     {
       "id": 10,
-      "domain": "gutenberg.org",
-      "headline": "Project Gutenberg gets hit with the world's most depressing SEO spam",
-      "summary": "The internet's oldest digital library is currently offline because someone decided Moby Dick needed a few dozen redirects to shady websites. It turns out that preserving the greatest works of human literature is no match for a motivated vandal with a link farm.",
-      "plain_english": "Project Gutenberg is temporarily shut down after an attacker injected unauthorized links into its collection of free digital books.",
-      "source_url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+      "domain": "nvidia.com",
+      "headline": "Nvidia's lawyer just did a 'wait, what?' to the CEO's sales narrative",
+      "summary": "Nvidia's general counsel managed to contradict Jensen Huang's public statements about Megaspeed chip sales during a congressional hearing. It's the corporate equivalent of telling your parents you were at the library while your friend accidentally tags you in a post from the mall.",
+      "plain_english": "A lawyer for Nvidia provided testimony to Congress that contradicted statements previously made by the company's CEO regarding product sales.",
+      "source_url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
     }
   ]
 }
