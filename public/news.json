@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Wednesday, December 09, 2026",
-    "scene_summary": "We are currently building the future on a foundation of Swiss cheese and wishful thinking.",
+    "date": "Thursday, December 10, 2026",
+    "scene_summary": "We are building the future on a foundation of 'oops' and unpatched exit doors.",
     "ratio_statement": "2:8"
   },
   "cooking": [
     {
       "id": 1,
       "domain": "anthropic.com",
-      "headline": "Senators are finally getting an ROI on their AI lobbyists",
-      "summary": "Senators accepted over a million dollars from folks linked to Anthropic right before grilling the CEO of Nvidia. It's comforting to know that even in high-level government hearings, the 'who paid for this' logic is just as transparent as a junior dev's poorly refactored code.",
-      "plain_english": "Members of the Senate Banking Committee received significant financial contributions from parties associated with Anthropic leading up to a hearing involving Nvidia.",
-      "source_url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+      "headline": "Anthropic is turning Claude into a digital potluck with the new Artifacts store",
+      "summary": "Anthropic launched an app store for Claude Artifacts, because apparently, we haven't reached peak AI tool fatigue yet. It's a great way to let other people build the side project you were definitely going to start this weekend.",
+      "plain_english": "Anthropic has released a directory that allows users to find and use pre-built interactive applications created within their AI platform.",
+      "source_url": "https://claude.com/resources/articles/explore-artifacts"
     },
     {
       "id": 2,
-      "domain": "openrouter.ai",
-      "headline": "The 2026 AI report is out, and models have the shelf life of milk",
-      "summary": "The industry is moving so fast that 'State of the Art' is now a title that expires before your coffee gets cold. It's like trying to finish a group project where the requirements change every time you commit code.",
-      "plain_english": "The 2026 AI report details the current status and rapid advancements occurring within the artificial intelligence industry.",
-      "source_url": "https://openrouter.ai/state-of-ai/2026"
+      "domain": "nvidia.com",
+      "headline": "Nvidia's financial report is basically just a billionaire's receipt for GPU snacks.",
+      "summary": "Nvidia just dropped their 10Q, proving they are currently the only company in the world that actually makes money off the AI gold rush. It's nice to see someone finally winning the game of 'how many H100s can we plug into a wall before the grid gives up'.",
+      "plain_english": "Nvidia released their quarterly financial report detailing their current business performance and revenue.",
+      "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
     }
   ],
   "cooked": [
     {
       "id": 3,
-      "domain": "auspost.com.au",
-      "headline": "Australia Post just leaked five million customers, proving snail mail is officially the most digital threat.",
-      "summary": "Australia Post managed to get hacked, exposing data for five million people who probably just wanted to track a package. It is truly impressive to be a national institution and still lose your data faster than a lost parcel in a sorting facility.",
-      "plain_english": "Australia Post suffered a security breach that exposed the personal information of five million customers.",
-      "source_url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
+      "domain": "microsoft.com",
+      "headline": "Microsoft just dropped a 1,300-patch holiday gift for your sysadmin",
+      "summary": "Microsoft released a massive batch of updates including a zero-day for Exchange that feels like they're trying to clear their Jira backlog before the office holiday party. It's the digital equivalent of realizing you need to finish an entire semester's worth of homework on the last day of school.",
+      "plain_english": "Microsoft has released security updates to fix over 1,300 vulnerabilities, including a critical security flaw in its Exchange email server software.",
+      "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
     },
     {
       "id": 4,
-      "domain": "microsoft.com",
-      "headline": "Microsoft IIS just dropped a 'pre-auth' exploit, because security is apparently optional this week.",
-      "summary": "This new RCE vulnerability lets attackers run code on your server before they even bother to log in. It is the digital equivalent of leaving your front door wide open and then being surprised when a stranger starts rearranging your furniture.",
-      "plain_english": "A critical security flaw in Microsoft's web server software allows unauthorized users to execute malicious code remotely.",
-      "source_url": "https://www.slcyber.io/research/nemesiis"
+      "domain": "cisco.com",
+      "headline": "Cisco's email gateway is currently speedrunning a security disaster",
+      "summary": "Cisco confirmed that attackers are actively exploiting a root-level remote code execution vulnerability in their email gateways. It turns out the front door to your corporate email wasn't just left unlocked, it was practically removed from its hinges.",
+      "plain_english": "Cisco has issued an urgent warning regarding a critical security vulnerability in its email gateway product that allows unauthorized attackers to take full control of the system.",
+      "source_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
     },
     {
       "id": 5,
-      "domain": "zoom.com",
-      "headline": "Zoom's custom video codec is the gift that keeps on giving, specifically to hackers.",
-      "summary": "Zoom built a custom video codec because apparently, the industry standards weren't chaotic enough for their liking. It turns out that reinventing the wheel is a great way to accidentally leave the car unlocked for anyone with an exploit.",
-      "plain_english": "A security researcher discovered a critical flaw in the software Zoom uses to process video, which could allow an attacker to take control of a user's computer.",
-      "source_url": "https://mrbruh.com/zoom/"
+      "domain": "fortinet.com",
+      "headline": "Fortinet just left the front door wide open and invited the neighbors in",
+      "summary": "Fortinet confirmed a critical authentication bypass that lets unauthorized users take control of their management systems. It's like discovering your high-security deadbolt was actually just a sticker of a lock this whole time.",
+      "plain_english": "Fortinet has identified a severe security vulnerability in its management software that allows unauthorized individuals to gain administrative access.",
+      "source_url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
     },
     {
       "id": 6,
       "domain": "hashicorp.com",
-      "headline": "HashiCorp's CI system had a bad day, and so did everyone who trusted it.",
-      "summary": "HashiCorp suffered a security breach in their CI systems, proving once again that your supply chain is only as strong as your weakest configuration. It is the dev-ops equivalent of locking your front door but leaving the spare key in a bowl labeled 'please hack me'.",
-      "plain_english": "HashiCorp experienced a security incident involving their internal automation systems that may have exposed sensitive information.",
-      "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+      "headline": "HashiCorp's CI systems had a little too much transparency",
+      "summary": "HashiCorp reported unauthorized access to their cloud infrastructure, proving that even the people who manage our infrastructure are struggling to manage their own. It's the digital equivalent of a locksmith getting locked out of their own house.",
+      "plain_english": "HashiCorp has detected unauthorized access to its internal systems used for building and deploying software.",
+      "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
     },
     {
       "id": 7,
-      "domain": "anthropic.com",
-      "headline": "Anthropic pays the copyright toll for reading the library",
-      "summary": "Anthropic is paying a massive £1.1 billion settlement for training on books they didn't have the rights to use. It turns out that 'learning from everything on the internet' is a very expensive way to skip the library card fee.",
-      "plain_english": "Anthropic has begun making payments toward a 1.1 billion pound settlement regarding the unauthorized use of copyrighted material to train its artificial intelligence models.",
-      "source_url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+      "domain": "microsoft.com",
+      "headline": ".NET Framework just invited unauthenticated guests to your production environment",
+      "summary": "Microsoft's legacy framework has a new RCE vulnerability that effectively turns your server into a public open house. It's the digital equivalent of leaving your house keys in the front door lock and hoping nobody notices.",
+      "plain_english": "A security flaw in the .NET Framework allows unauthorized people to remotely run malicious code on affected servers.",
+      "source_url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
     },
     {
       "id": 8,
-      "domain": "anthropic.com",
-      "headline": "Anthropic bans crypto research, presumably to avoid being too smart",
-      "summary": "Anthropic is now blocking users from using Claude for cryptography research, effectively telling the AI to stay in its lane. It is a bold move to build a super-intelligent model only to tell it that doing real math is against the terms of service.",
-      "plain_english": "Anthropic has updated its usage policies to prohibit the use of the Claude model for conducting research related to cryptography.",
-      "source_url": "https://twitter.com/AndrewCurran_/status/2130349842480402538"
+      "domain": "nvidia.com",
+      "headline": "Nvidia hits the 'business is actually hard' phase of the infinite growth cycle.",
+      "summary": "Nvidia warned that their infinite growth might actually hit some speed bumps, which is corporate speak for 'the party can't last forever.' It turns out that selling shovels is a great business model until everyone already has a shovel and nowhere left to dig. More details in the original article.",
+      "plain_english": "Nvidia issued warnings about potential future business challenges and risks to their continued growth.",
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
     },
     {
       "id": 9,
-      "domain": "nsa.gov",
-      "headline": "NSA realizes the encryption we use to hide secrets is about to be cracked by the math we invented",
-      "summary": "The NSA is worried that AI will eventually break the very encryption standards that keep the internet secure. It turns out that building a tool powerful enough to decrypt everything is only a good idea until someone else figures out how to use it against you.",
-      "plain_english": "The National Security Agency is concerned that advancements in artificial intelligence could threaten the encryption methods currently used to protect digital data.",
-      "source_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
+      "domain": "getmonero.org",
+      "headline": "France wants to treat your privacy coins like contraband",
+      "summary": "France is proposing a five-year prison sentence for using privacy-focused crypto tools, because apparently, anonymity is now legally equivalent to a felony. It is a bold strategy to ban math to stop crime, as if the local police are going to start auditing your shell scripts.",
+      "plain_english": "A new French legislative proposal seeks to punish the use of privacy-enhancing cryptocurrency tools with up to five years in prison.",
+      "source_url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"
     },
     {
       "id": 10,
-      "domain": "nvidia.com",
-      "headline": "Nvidia's lawyer just did a 'wait, what?' to the CEO's sales narrative",
-      "summary": "Nvidia's general counsel managed to contradict Jensen Huang's public statements about Megaspeed chip sales during a congressional hearing. It's the corporate equivalent of telling your parents you were at the library while your friend accidentally tags you in a post from the mall.",
-      "plain_english": "A lawyer for Nvidia provided testimony to Congress that contradicted statements previously made by the company's CEO regarding product sales.",
-      "source_url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+      "domain": "bitcoin.org",
+      "headline": "Quantum computers are about to make your private keys public domain",
+      "summary": "New research suggests quantum computers can crack standard elliptic curve cryptography faster than most blockchains can even confirm a block. It turns out that your 'unbreakable' security is just a countdown timer that is currently running out of time.",
+      "plain_english": "New research indicates that quantum computers could realistically bypass the encryption currently used to secure most cryptocurrency transactions.",
+      "source_url": "https://arxiv.org/abs/2612.13694"
     }
   ]
 }
