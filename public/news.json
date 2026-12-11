@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Thursday, December 10, 2026",
-    "scene_summary": "We are building the future on a foundation of 'oops' and unpatched exit doors.",
-    "ratio_statement": "2:8"
+    "date": "Friday, December 11, 2026",
+    "scene_summary": "We are speedrunning to a future that seems to have been broken since 1985.",
+    "ratio_statement": "3:7"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "anthropic.com",
-      "headline": "Anthropic is turning Claude into a digital potluck with the new Artifacts store",
-      "summary": "Anthropic launched an app store for Claude Artifacts, because apparently, we haven't reached peak AI tool fatigue yet. It's a great way to let other people build the side project you were definitely going to start this weekend.",
-      "plain_english": "Anthropic has released a directory that allows users to find and use pre-built interactive applications created within their AI platform.",
-      "source_url": "https://claude.com/resources/articles/explore-artifacts"
+      "domain": "deepseek.ai",
+      "headline": "DeepSeek is speedrunning a $250B valuation like it's a high score challenge",
+      "summary": "DeepSeek is gunning for a quarter-trillion-dollar valuation, which is a bold move for a company whose main job is predicting the next word in a sentence. It's the tech equivalent of asking for a massive raise before you've even finished your probation period.",
+      "plain_english": "The artificial intelligence company DeepSeek is reportedly aiming for a $250 billion valuation during its upcoming initial public offering in Shanghai.",
+      "source_url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
     },
     {
       "id": 2,
-      "domain": "nvidia.com",
-      "headline": "Nvidia's financial report is basically just a billionaire's receipt for GPU snacks.",
-      "summary": "Nvidia just dropped their 10Q, proving they are currently the only company in the world that actually makes money off the AI gold rush. It's nice to see someone finally winning the game of 'how many H100s can we plug into a wall before the grid gives up'.",
-      "plain_english": "Nvidia released their quarterly financial report detailing their current business performance and revenue.",
-      "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
+      "domain": "apple.com",
+      "headline": "Apple is turning the iPhone into a subscription-based brick",
+      "summary": "Apple is testing a feature to lock your apps if you miss a payment, successfully gamifying the experience of being a landlord. Apparently, the only thing more exclusive than the ecosystem is the ability to actually use the apps you bought.",
+      "plain_english": "Apple is developing a system that could restrict access to applications on an iPhone if the device's payment installments are not made on time.",
+      "source_url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+    },
+    {
+      "id": 3,
+      "domain": "purdue.edu",
+      "headline": "Turns out your security bugs have been vintage since 1985",
+      "summary": "New research suggests our current vulnerability crisis is just the bill coming due for forty years of ignoring technical debt. It turns out we have been living in a house of cards and are only just now noticing the wind.",
+      "plain_english": "A new academic paper argues that modern cybersecurity issues are primarily caused by decades of unaddressed flaws in legacy software systems.",
+      "source_url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
     }
   ],
   "cooked": [
     {
-      "id": 3,
-      "domain": "microsoft.com",
-      "headline": "Microsoft just dropped a 1,300-patch holiday gift for your sysadmin",
-      "summary": "Microsoft released a massive batch of updates including a zero-day for Exchange that feels like they're trying to clear their Jira backlog before the office holiday party. It's the digital equivalent of realizing you need to finish an entire semester's worth of homework on the last day of school.",
-      "plain_english": "Microsoft has released security updates to fix over 1,300 vulnerabilities, including a critical security flaw in its Exchange email server software.",
-      "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-    },
-    {
       "id": 4,
-      "domain": "cisco.com",
-      "headline": "Cisco's email gateway is currently speedrunning a security disaster",
-      "summary": "Cisco confirmed that attackers are actively exploiting a root-level remote code execution vulnerability in their email gateways. It turns out the front door to your corporate email wasn't just left unlocked, it was practically removed from its hinges.",
-      "plain_english": "Cisco has issued an urgent warning regarding a critical security vulnerability in its email gateway product that allows unauthorized attackers to take full control of the system.",
-      "source_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      "domain": "congress.gov",
+      "headline": "Congress wants to treat your local LLM like a controlled substance",
+      "summary": "New legislation aims to put KYC checks on model weights, because apparently, downloading a neural net is now a national security threat. It's like trying to regulate a library by demanding ID for every single word read in a book.",
+      "plain_english": "Two new bills in the U.S.",
+      "source_url": "https://twitter.com/superalesha/status/2130956967006908910"
     },
     {
       "id": 5,
-      "domain": "fortinet.com",
-      "headline": "Fortinet just left the front door wide open and invited the neighbors in",
-      "summary": "Fortinet confirmed a critical authentication bypass that lets unauthorized users take control of their management systems. It's like discovering your high-security deadbolt was actually just a sticker of a lock this whole time.",
-      "plain_english": "Fortinet has identified a severe security vulnerability in its management software that allows unauthorized individuals to gain administrative access.",
-      "source_url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+      "domain": "cybercom.mil",
+      "headline": "The 'Cyber' in U.S. Cyber Command just got a hard lesson in security",
+      "summary": "The government agency literally tasked with defending the nation's digital infrastructure just managed to get itself breached by hackers. It's the ultimate 'who watches the watchmen' moment, except the watchmen left their laptop unlocked at a coffee shop.",
+      "plain_english": "Foreign hackers have successfully accessed the network of the United States Cyber Command.",
+      "source_url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
     },
     {
       "id": 6,
-      "domain": "hashicorp.com",
-      "headline": "HashiCorp's CI systems had a little too much transparency",
-      "summary": "HashiCorp reported unauthorized access to their cloud infrastructure, proving that even the people who manage our infrastructure are struggling to manage their own. It's the digital equivalent of a locksmith getting locked out of their own house.",
-      "plain_english": "HashiCorp has detected unauthorized access to its internal systems used for building and deploying software.",
-      "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      "domain": "fbi.gov",
+      "headline": "The FBI's password policy is apparently just 'guess the judge's birthday'",
+      "summary": "ShinyHunters managed to breach the FBI's systems, proving that even the Feds treat cybersecurity like a group project where nobody turned in their part. Turns out, having top-tier credentials doesn't matter if your infrastructure security is based on 'admin123'.",
+      "plain_english": "A hacking group called ShinyHunters accessed the personal information of over 100,000 individuals, including government officials, by breaching FBI-related systems.",
+      "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
     },
     {
       "id": 7,
-      "domain": "microsoft.com",
-      "headline": ".NET Framework just invited unauthenticated guests to your production environment",
-      "summary": "Microsoft's legacy framework has a new RCE vulnerability that effectively turns your server into a public open house. It's the digital equivalent of leaving your house keys in the front door lock and hoping nobody notices.",
-      "plain_english": "A security flaw in the .NET Framework allows unauthorized people to remotely run malicious code on affected servers.",
-      "source_url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+      "domain": "gitlab.com",
+      "headline": "GitLab accidentally turned every repo into a prompt injection tutorial",
+      "summary": "GitLab pushed a feature that effectively invited users to hijack their own instances via prompt injection. It turns out that when you give AI the keys to the kingdom, you should probably check if the locks are actually on the door.",
+      "plain_english": "GitLab introduced a security vulnerability in its software that allowed users to manipulate its internal artificial intelligence features.",
+      "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
       "id": 8,
-      "domain": "nvidia.com",
-      "headline": "Nvidia hits the 'business is actually hard' phase of the infinite growth cycle.",
-      "summary": "Nvidia warned that their infinite growth might actually hit some speed bumps, which is corporate speak for 'the party can't last forever.' It turns out that selling shovels is a great business model until everyone already has a shovel and nowhere left to dig. More details in the original article.",
-      "plain_english": "Nvidia issued warnings about potential future business challenges and risks to their continued growth.",
-      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      "domain": "microsoft.com",
+      "headline": "The architect of modern .NET is leaving the building",
+      "summary": "David Fowler is moving on from Microsoft after years of shaping the entire .NET ecosystem. It is like the lead guitarist leaving the band right before the world tour starts.",
+      "plain_english": "A prominent software engineer who helped create and manage the .NET framework is departing Microsoft.",
+      "source_url": "https://twitter.com/davidfowl/status/2131099696584429998"
     },
     {
       "id": 9,
-      "domain": "getmonero.org",
-      "headline": "France wants to treat your privacy coins like contraband",
-      "summary": "France is proposing a five-year prison sentence for using privacy-focused crypto tools, because apparently, anonymity is now legally equivalent to a felony. It is a bold strategy to ban math to stop crime, as if the local police are going to start auditing your shell scripts.",
-      "plain_english": "A new French legislative proposal seeks to punish the use of privacy-enhancing cryptocurrency tools with up to five years in prison.",
-      "source_url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"
+      "domain": "orjson.com",
+      "headline": "The fastest JSON library just made your security posture look like a sieve",
+      "summary": "Orjson is famous for being lightning-fast at parsing data, but it turns out it was also fast at letting hackers execute arbitrary code. It's the coding equivalent of a sports car that comes with no brakes and a permanent 'check engine' light.",
+      "plain_english": "A popular software tool used to process data has been found to contain severe security flaws that could allow unauthorized users to gain control of a computer system.",
+      "source_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
     },
     {
       "id": 10,
-      "domain": "bitcoin.org",
-      "headline": "Quantum computers are about to make your private keys public domain",
-      "summary": "New research suggests quantum computers can crack standard elliptic curve cryptography faster than most blockchains can even confirm a block. It turns out that your 'unbreakable' security is just a countdown timer that is currently running out of time.",
-      "plain_english": "New research indicates that quantum computers could realistically bypass the encryption currently used to secure most cryptocurrency transactions.",
-      "source_url": "https://arxiv.org/abs/2612.13694"
+      "domain": "apple.com",
+      "headline": "Apple's 'Share Analytics' toggle is basically just a placebo button",
+      "summary": "Disabling analytics on macOS Golden Gate feels like a privacy win until you realize the OS is still sending your data home anyway. It's the digital version of a 'Do Not Disturb' sign on a door that the landlord has a master key for.",
+      "plain_english": "The latest version of Apple's operating system continues to collect and send user data to the company even when the user has explicitly turned off the setting to allow such tracking.",
+      "source_url": "https://lapcatsoftware.com/articles/2026/12/3.html"
     }
   ]
 }
