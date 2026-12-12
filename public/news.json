@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Friday, December 11, 2026",
-    "scene_summary": "We are speedrunning to a future that seems to have been broken since 1985.",
+    "date": "Saturday, December 12, 2026",
+    "scene_summary": "We're busy inventing the future while everyone else is busy locking the doors and raising the rent.",
     "ratio_statement": "3:7"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "deepseek.ai",
-      "headline": "DeepSeek is speedrunning a $250B valuation like it's a high score challenge",
-      "summary": "DeepSeek is gunning for a quarter-trillion-dollar valuation, which is a bold move for a company whose main job is predicting the next word in a sentence. It's the tech equivalent of asking for a massive raise before you've even finished your probation period.",
-      "plain_english": "The artificial intelligence company DeepSeek is reportedly aiming for a $250 billion valuation during its upcoming initial public offering in Shanghai.",
-      "source_url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+      "domain": "riscv.org",
+      "headline": "RISC-V gets official ISO status, proving that hardware standards can actually be boring and successful.",
+      "summary": "RISC-V just became an official international standard, which is the tech equivalent of finally getting your permit after years of driving without one. It's the ultimate 'I told you so' for open-source hardware enthusiasts who just wanted a chip architecture that doesn't cost a fortune in royalties.",
+      "plain_english": "The RISC-V instruction set architecture has been formally recognized as an international standard by the ISO and IEC.",
+      "source_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
     },
     {
       "id": 2,
-      "domain": "apple.com",
-      "headline": "Apple is turning the iPhone into a subscription-based brick",
-      "summary": "Apple is testing a feature to lock your apps if you miss a payment, successfully gamifying the experience of being a landlord. Apparently, the only thing more exclusive than the ecosystem is the ability to actually use the apps you bought.",
-      "plain_english": "Apple is developing a system that could restrict access to applications on an iPhone if the device's payment installments are not made on time.",
-      "source_url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+      "domain": "posthog.com",
+      "headline": "PostHog got hit, and they're actually telling us how",
+      "summary": "PostHog shared a full post-mortem of their security breach, which is the developer equivalent of showing your work on a failed math test. It's refreshing to see a company treat a security incident like a bug report instead of a PR disaster.",
+      "plain_english": "PostHog published a detailed report explaining how their system was compromised and the steps they are taking to fix the security issues.",
+      "source_url": "https://posthog.com/blog/posthog-attack-dec-2026"
     },
     {
       "id": 3,
-      "domain": "purdue.edu",
-      "headline": "Turns out your security bugs have been vintage since 1985",
-      "summary": "New research suggests our current vulnerability crisis is just the bill coming due for forty years of ignoring technical debt. It turns out we have been living in a house of cards and are only just now noticing the wind.",
-      "plain_english": "A new academic paper argues that modern cybersecurity issues are primarily caused by decades of unaddressed flaws in legacy software systems.",
-      "source_url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+      "domain": "uchicago.edu",
+      "headline": "Scientists just glued a quantum computer to a 2D surface",
+      "summary": "Researchers have successfully placed molecular qubits onto a 2D material, finally giving us a way to build quantum hardware that doesn't feel like a science experiment from a fever dream. It is a massive step forward, assuming we can scale it before our current silicon chips decide they've had enough.",
+      "plain_english": "Researchers from the University of Chicago and Northwestern University have developed a method to anchor quantum bits, or qubits, onto a two-dimensional material, which could help in creating more stable and scalable quantum computing systems.",
+      "source_url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/"
     }
   ],
   "cooked": [
     {
       "id": 4,
-      "domain": "congress.gov",
-      "headline": "Congress wants to treat your local LLM like a controlled substance",
-      "summary": "New legislation aims to put KYC checks on model weights, because apparently, downloading a neural net is now a national security threat. It's like trying to regulate a library by demanding ID for every single word read in a book.",
-      "plain_english": "Two new bills in the U.S.",
-      "source_url": "https://twitter.com/superalesha/status/2130956967006908910"
+      "domain": "google.com",
+      "headline": "TensorFlow enters maintenance mode, or as we call it, the 'legacy project' retirement home.",
+      "summary": "Google is officially putting TensorFlow into maintenance mode after years of being the industry standard for machine learning. It turns out even the most important frameworks eventually get moved to the 'we'll fix bugs if we really have to' pile.",
+      "plain_english": "Google has announced that it will no longer add new features to TensorFlow, focusing instead on maintaining the existing software.",
+      "source_url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
     },
     {
       "id": 5,
-      "domain": "cybercom.mil",
-      "headline": "The 'Cyber' in U.S. Cyber Command just got a hard lesson in security",
-      "summary": "The government agency literally tasked with defending the nation's digital infrastructure just managed to get itself breached by hackers. It's the ultimate 'who watches the watchmen' moment, except the watchmen left their laptop unlocked at a coffee shop.",
-      "plain_english": "Foreign hackers have successfully accessed the network of the United States Cyber Command.",
-      "source_url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
+      "domain": "congress.gov",
+      "headline": "Congress is using the defense budget to play hide-and-seek with internet privacy laws",
+      "summary": "Lawmakers are trying to sneak the STOP CSAM act into the massive NDAA defense bill to avoid a dedicated floor vote. It's the legislative equivalent of hiding your unfinished homework inside a 2,000-page textbook and hoping the teacher doesn't notice.",
+      "plain_english": "Congress is attempting to attach the STOP CSAM legislation to the National Defense Authorization Act to ensure it passes without a separate debate.",
+      "source_url": "https://www.techdirt.com/2026/12/08/congress-is-once-again-using-the-ndaa-to-pass-a-bad-internet-law-this-time-its-stop-csam/"
     },
     {
       "id": 6,
-      "domain": "fbi.gov",
-      "headline": "The FBI's password policy is apparently just 'guess the judge's birthday'",
-      "summary": "ShinyHunters managed to breach the FBI's systems, proving that even the Feds treat cybersecurity like a group project where nobody turned in their part. Turns out, having top-tier credentials doesn't matter if your infrastructure security is based on 'admin123'.",
-      "plain_english": "A hacking group called ShinyHunters accessed the personal information of over 100,000 individuals, including government officials, by breaching FBI-related systems.",
-      "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
+      "domain": "hashicorp.com",
+      "headline": "HashiCorp is currently mastering the art of the 'no comment' security strategy",
+      "summary": "It has been nearly two days since any word on the breach, leaving engineers to wonder if the status page is just a static image of a fire. Silence is a great way to keep secrets, but it is a terrible way to manage a security incident.",
+      "plain_english": "HashiCorp has not provided an update regarding their recent security breach for over 44 hours.",
+      "source_url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
     },
     {
       "id": 7,
-      "domain": "gitlab.com",
-      "headline": "GitLab accidentally turned every repo into a prompt injection tutorial",
-      "summary": "GitLab pushed a feature that effectively invited users to hijack their own instances via prompt injection. It turns out that when you give AI the keys to the kingdom, you should probably check if the locks are actually on the door.",
-      "plain_english": "GitLab introduced a security vulnerability in its software that allowed users to manipulate its internal artificial intelligence features.",
-      "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      "domain": "google.com",
+      "headline": "Gemini 4 prices just went up, because why not?",
+      "summary": "Google decided that what your startup really needed was a 25% price hike on its API costs. It's the classic move of locking you into the ecosystem before realizing you're now paying for their premium subscription lifestyle.",
+      "plain_english": "Google has increased the usage fees for its Gemini 4 artificial intelligence model by 25 percent.",
+      "source_url": "https://aistudio.google.com/docs/changelog"
     },
     {
       "id": 8,
-      "domain": "microsoft.com",
-      "headline": "The architect of modern .NET is leaving the building",
-      "summary": "David Fowler is moving on from Microsoft after years of shaping the entire .NET ecosystem. It is like the lead guitarist leaving the band right before the world tour starts.",
-      "plain_english": "A prominent software engineer who helped create and manage the .NET framework is departing Microsoft.",
-      "source_url": "https://twitter.com/davidfowl/status/2131099696584429998"
+      "domain": "stripe.com",
+      "headline": "Stripe's 'Global Payouts' feature is just a fancy way of saying they're holding your money hostage.",
+      "summary": "Stripe shut down an account and kept over $200k, proving that their fraud detection algorithm has the empathy of a landlord on rent day. It is a bold strategy to call a service 'Global Payouts' when your primary function is actually 'Global Holds'.",
+      "plain_english": "A business owner reports that Stripe closed their account and withheld $226,000 in funds without a clear explanation.",
+      "source_url": "https://news.ycombinator.com/item?id=50855370"
     },
     {
       "id": 9,
-      "domain": "orjson.com",
-      "headline": "The fastest JSON library just made your security posture look like a sieve",
-      "summary": "Orjson is famous for being lightning-fast at parsing data, but it turns out it was also fast at letting hackers execute arbitrary code. It's the coding equivalent of a sports car that comes with no brakes and a permanent 'check engine' light.",
-      "plain_english": "A popular software tool used to process data has been found to contain severe security flaws that could allow unauthorized users to gain control of a computer system.",
-      "source_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+      "domain": "microsoft.com",
+      "headline": "Relying on Microsoft is like building your house on a plot of land you're renting from a prankster.",
+      "summary": "We keep betting our infrastructure on Microsoft's ecosystem, only to be surprised when they change the rules or sunset the features we rely on. It turns out that 'enterprise-grade reliability' is just a fancy way of saying your technical debt is now someone else's problem.",
+      "plain_english": "The author discusses the risks of building software dependencies on Microsoft products that are frequently changed or discontinued.",
+      "source_url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"
     },
     {
       "id": 10,
-      "domain": "apple.com",
-      "headline": "Apple's 'Share Analytics' toggle is basically just a placebo button",
-      "summary": "Disabling analytics on macOS Golden Gate feels like a privacy win until you realize the OS is still sending your data home anyway. It's the digital version of a 'Do Not Disturb' sign on a door that the landlord has a master key for.",
-      "plain_english": "The latest version of Apple's operating system continues to collect and send user data to the company even when the user has explicitly turned off the setting to allow such tracking.",
-      "source_url": "https://lapcatsoftware.com/articles/2026/12/3.html"
+      "domain": "anthropic.com",
+      "headline": "Anthropic wants to pull the ladder up after climbing it",
+      "summary": "Dario Amodei is pushing for regulation that effectively nukes open-source LLMs just as his own models get comfortable at the top. It is the corporate equivalent of reaching the end of a group project and suggesting the teacher ban everyone else's presentation.",
+      "plain_english": "The CEO of Anthropic is advocating for legislation that would impose strict requirements on AI development, which critics argue would make it impossible for open-source AI projects to compete with large companies.",
+      "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
     }
   ]
 }
