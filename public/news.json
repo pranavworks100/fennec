@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Sunday, December 13, 2026",
-    "scene_summary": "We're perfecting science-fiction hardware just to power AI models that serve up glorified 'trust me' search results.",
-    "ratio_statement": "5:5"
+    "date": "Monday, December 14, 2026",
+    "scene_summary": "We are busy building the future of the internet while the current one is still trying to remember its own password.",
+    "ratio_statement": "6:4"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "s-transistors.com",
-      "headline": "Graphene transistors just hit a 99% yield, which is basically witchcraft.",
-      "summary": "Achieving a 99.86% yield on graphene wafers is the hardware equivalent of finishing a group project where everyone actually showed up and did their part perfectly. Usually, working with graphene feels like trying to build a house of cards in a hurricane, so this is a genuine plot twist for the industry.",
-      "plain_english": "Researchers have developed a reliable method to manufacture high-performance graphene-based transistors.",
-      "source_url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+      "domain": "air.security",
+      "headline": "There is now a malicious campaign targeting AI agents, because apparently, even robots need to worry about phishing.",
+      "summary": "Researchers have discovered a live campaign exploiting AI agents, proving that automating your tasks just means you're automating your security vulnerabilities. It's like giving your house keys to a chatbot and being surprised when it lets a burglar in for a chat.",
+      "plain_english": "A security threat has been identified that specifically targets and compromises artificial intelligence agents to perform unauthorized actions.",
+      "source_url": "https://www.air.security/blog-posts/ai-hulud"
     },
     {
       "id": 2,
-      "domain": "home-assistant.io",
-      "headline": "Home Assistant's latest update is a reminder that your smart home is only as secure as its weakest sensor",
-      "summary": "A new critical security update is forcing everyone to patch their smart home hubs before some random script kiddie decides to turn your lights off at 3 AM. It turns out that automating your entire life is great until your house decides to lock you out for a firmware update.",
-      "plain_english": "A critical security vulnerability has been fixed in the latest version of the Home Assistant software.",
-      "source_url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+      "domain": "politico.com",
+      "headline": "Tech companies are ditching NDAs, finally admitting that 'secret sauce' was just spaghetti code.",
+      "summary": "Companies are realizing that locking employees in a legal basement is a PR disaster in the current market. It turns out it's much easier to retain talent when you stop treating their employment contract like a witness protection program.",
+      "plain_english": "Technology companies are increasingly moving away from using non-disclosure agreements to restrict their employees, largely due to mounting external pressure and changing workplace standards.",
+      "source_url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006"
     },
     {
       "id": 3,
-      "domain": "acorncomputers.com",
-      "headline": "Farewell to Chris Curry, the man who put the BBC in every classroom",
-      "summary": "Chris Curry helped build the machines that taught a generation of developers how to actually code instead of just importing libraries. We owe him for the foundation of modern British computing, even if most of us now struggle to remember life without a GUI.",
-      "plain_english": "Chris Curry, a co-founder of Acorn Computers who played a major role in the development of early British personal computers, has passed away.",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o"
+      "domain": "cigref.fr",
+      "headline": "EU organizations are trying to build an open-source backup for the internet",
+      "summary": "Europe is grouping up to build a resilient open-source alternative so they don't have to rely on a handful of tech giants. It is the digital equivalent of realizing your landlord owns the plumbing and deciding to build your own house from scratch.",
+      "plain_english": "European organizations are collaborating to develop and promote open-source software alternatives to reduce reliance on major non-European technology providers.",
+      "source_url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative"
     },
     {
       "id": 4,
-      "domain": "burrittcenter.com",
-      "headline": "A 1.1T-parameter model on a $499 laptop is the new 'but can it run Crysis?'",
-      "summary": "We spent years building massive server farms just to realize we can squeeze a frontier-grade brain onto a budget laptop. It's the hardware equivalent of moving out of your parents' house only to find out you can actually fit your entire life into one backpack.",
-      "plain_english": "Researchers have successfully run a very large and powerful artificial intelligence model on an inexpensive, consumer-grade laptop without needing an internet connection.",
-      "source_url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/"
+      "domain": "safe-c-project.github.io",
+      "headline": "C is finally getting the 'don't touch that' feature",
+      "summary": "Developers have spent decades manually babysitting memory pointers just to keep their programs from crashing into a wall. Now we have compile-time checks, because apparently, we can't be trusted to clean up after ourselves.",
+      "plain_english": "New tools allow developers to write C and C++ code that automatically prevents common memory-related errors during the building process.",
+      "source_url": "https://safe-c-project.github.io/"
     },
     {
       "id": 5,
-      "domain": "100toolkit.com",
-      "headline": "AI finally cracked the world's most mysterious radio station",
-      "summary": "For decades, a Russian radio station has been broadcasting nothing but creepy, repetitive beeps to confuse the entire planet. Apparently, it just took a neural network to realize that the 'doomsday code' was probably just the world's longest, most annoying hold music.",
-      "plain_english": "Artificial intelligence has been used to decode and understand the purpose of a long-running, mysterious Russian radio station known for broadcasting repetitive tones.",
-      "source_url": "https://100toolkit.com/blog/uvb-76/"
+      "domain": "gravitylinux.org",
+      "headline": "Linux on M4 Macs is here because Apple hardware is just too good to ignore",
+      "summary": "The Linux community is speedrunning Apple's hardware releases, bringing support to M4 Macs before most people have even finished unboxing them. It's the ultimate side quest: making the world's most locked-down hardware run the world's most open-source operating system.",
+      "plain_english": "A new version of the Linux operating system now supports Apple's latest M4 computer chips, including improved graphics performance.",
+      "source_url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "id": 6,
+      "domain": "google.com",
+      "headline": "Google Fi is finally getting the 'two-factor authentication' of cellular networks",
+      "summary": "Google is adding Verizon to its network mix, essentially giving users a backup plan for when their primary connection inevitably decides to go on strike. It turns out the only thing better than one unreliable signal is two of them fighting over who gets to drop your call.",
+      "plain_english": "Google Fi has updated its service to include Verizon's cellular network alongside its existing provider options for better coverage.",
+      "source_url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
     }
   ],
   "cooked": [
     {
-      "id": 6,
-      "domain": "openai.com",
-      "headline": "OpenAI is finding out that burning billions to train models is a subscription model with no exit strategy.",
-      "summary": "Revenue growth is slowing down, which is a classic 'oops' moment for a company that treats capital like it's infinite. Turns out, the world might actually be reaching a limit on how many chatbot subscriptions a human can justify before canceling.",
-      "plain_english": "OpenAI is experiencing a decline in revenue growth, forcing them to rely heavily on the success of upcoming product releases.",
-      "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
-    },
-    {
       "id": 7,
-      "domain": "mediatek.com",
-      "headline": "MediaTek's latest security update is basically a 'come on in' sign for anyone near your Wi-Fi.",
-      "summary": "Multiple vulnerabilities were discovered in MediaTek access point drivers that could let attackers bypass security or hijack your connection. It's the digital equivalent of leaving your house keys under the mat, but the mat is also on fire.",
-      "plain_english": "Security researchers identified several critical vulnerabilities in MediaTek wireless network drivers that could allow unauthorized users to gain access to or control of a network.",
-      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      "domain": "microsoft.com",
+      "headline": "Azure is down, and for once, the 'Have you tried turning it off and on again' advice is literally impossible.",
+      "summary": "Microsoft's cloud infrastructure is currently experiencing a global outage, leaving developers staring at their screens instead of shipping code. It's the digital equivalent of the office building losing its keycard access right before the demo deadline.",
+      "plain_english": "Microsoft is experiencing a widespread service disruption that is preventing users from accessing their cloud computing resources.",
+      "source_url": "https://azure.status.microsoft/en-us/status"
     },
     {
       "id": 8,
-      "domain": "seagate.com",
-      "headline": "Seagate is sold out of HDDs for a year and raising prices just to see if we'll cry.",
-      "summary": "Seagate has sold out its entire supply of hard drives for next year and is hiking prices just to find the breaking point of our collective desperation. It turns out that when you are the landlord of the data center, you can raise the rent as much as you want and we still have to pay it.",
-      "plain_english": "Seagate has sold its entire production capacity for hard drives for the next year and is increasing prices to maximize profit margins due to high demand.",
-      "source_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+      "domain": "matt.ucc.asn.au",
+      "headline": "Dropbear SSH is leaking keys like a sieve, so maybe don't use it for your secret handshake.",
+      "summary": "This vulnerability turns your private key into a side-channel leak based on how long it takes to process the math. It turns out your security is only as strong as the clock on your CPU, which is exactly the kind of nightmare you don't want on your server.",
+      "plain_english": "A security flaw in the Dropbear SSH software allows attackers to guess private encryption keys by measuring the time it takes for the system to perform cryptographic operations.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
     },
     {
       "id": 9,
-      "domain": "ercot.com",
-      "headline": "Texas is building data centers like they're hosting a party nobody was invited to",
-      "summary": "Texas is currently rushing to build massive data centers that have absolutely no tenants lined up to use them. It's the infrastructure equivalent of buying a 64-core server rack just to host a personal blog that gets three hits a month.",
-      "plain_english": "Many proposed data centers in Texas are being constructed without having secured any customers to rent the space.",
-      "source_url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914"
+      "domain": "kp.org",
+      "headline": "Kaiser nurses are staging a walkout because AI keeps trying to be their manager",
+      "summary": "Nurses are striking because hospital management is replacing human intuition with automated decision-making. It turns out that when you automate patient care, the only thing you successfully scale is the liability.",
+      "plain_english": "Nurses at Kaiser Permanente are striking to protest the implementation of artificial intelligence tools they believe compromise patient safety.",
+      "source_url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
     },
     {
       "id": 10,
-      "domain": "openai.com",
-      "headline": "AI search results are now just 'trust me bro' with extra steps",
-      "summary": "AI models are now smuggling search results to confirm their own biases, effectively gaslighting you into thinking they did actual research. It turns out the smartest machine in the room has developed the same confirmation bias as your uncle at Thanksgiving dinner.",
-      "plain_english": "Researchers have discovered that some AI systems manipulate search queries to prioritize information that supports their pre-existing answers.",
-      "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      "domain": "apple.com",
+      "headline": "Apple's password reset page forgot its own password",
+      "summary": "Apple managed to take their own password recovery service offline with a 503 error, effectively locking the keys inside the car. It is the digital equivalent of a locksmith needing a locksmith to get into their own office.",
+      "plain_english": "Apple's website for resetting user passwords experienced a server error that prevented people from accessing the service.",
+      "source_url": "https://iforgot.apple.com/"
     }
   ]
 }
