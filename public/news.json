@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Monday, December 14, 2026",
-    "scene_summary": "We are busy building the future of the internet while the current one is still trying to remember its own password.",
-    "ratio_statement": "6:4"
+    "date": "Tuesday, December 15, 2026",
+    "scene_summary": "We are building an army of autonomous agents to do our work, just in time for the internet to stop working.",
+    "ratio_statement": "5:5"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "air.security",
-      "headline": "There is now a malicious campaign targeting AI agents, because apparently, even robots need to worry about phishing.",
-      "summary": "Researchers have discovered a live campaign exploiting AI agents, proving that automating your tasks just means you're automating your security vulnerabilities. It's like giving your house keys to a chatbot and being surprised when it lets a burglar in for a chat.",
-      "plain_english": "A security threat has been identified that specifically targets and compromises artificial intelligence agents to perform unauthorized actions.",
-      "source_url": "https://www.air.security/blog-posts/ai-hulud"
+      "domain": "deepseek.com",
+      "headline": "DeepSeek just dropped new weights like it's a Friday afternoon hotfix",
+      "summary": "DeepSeek released the V4.1-Flash weights with zero fanfare, because apparently, we're just dropping major model updates like casual software patches now. It's the AI equivalent of a developer pushing code to production without a PR review just to see if it survives the weekend.",
+      "plain_english": "DeepSeek has publicly released the technical parameters for its latest artificial intelligence model.",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": 2,
-      "domain": "politico.com",
-      "headline": "Tech companies are ditching NDAs, finally admitting that 'secret sauce' was just spaghetti code.",
-      "summary": "Companies are realizing that locking employees in a legal basement is a PR disaster in the current market. It turns out it's much easier to retain talent when you stop treating their employment contract like a witness protection program.",
-      "plain_english": "Technology companies are increasingly moving away from using non-disclosure agreements to restrict their employees, largely due to mounting external pressure and changing workplace standards.",
-      "source_url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006"
+      "domain": "deepseek.com",
+      "headline": "DeepSeek-v4.1-Flash is out, and my GPU is already sweating",
+      "summary": "DeepSeek dropped another version update, proving that the shelf life of an 'optimal' AI model is now shorter than a carton of milk in a heatwave. It's impressive, but at this point, my local machine is just a fancy space heater waiting for the next version to arrive.",
+      "plain_english": "DeepSeek has announced the release of its new V4.1-Flash artificial intelligence model.",
+      "source_url": "https://api-docs.deepseek.com/zh-cn/updates/"
     },
     {
       "id": 3,
-      "domain": "cigref.fr",
-      "headline": "EU organizations are trying to build an open-source backup for the internet",
-      "summary": "Europe is grouping up to build a resilient open-source alternative so they don't have to rely on a handful of tech giants. It is the digital equivalent of realizing your landlord owns the plumbing and deciding to build your own house from scratch.",
-      "plain_english": "European organizations are collaborating to develop and promote open-source software alternatives to reduce reliance on major non-European technology providers.",
-      "source_url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative"
+      "domain": "nubank.com.br",
+      "headline": "Nubank is letting AI agents manage your bank account",
+      "summary": "Nubank is shipping an MCP server so your AI agents can finally handle your finances, which is the perfect way to automate your bankruptcy. It's essentially giving a chatbot a debit card and hoping it doesn't decide that your entire life savings is a 'high-priority investment' in digital stickers.",
+      "plain_english": "Nubank has released a server interface that allows artificial intelligence agents to connect to and perform tasks within the bank's digital services.",
+      "source_url": "https://nu-mcp.nubank.com.br/?lang=en"
     },
     {
       "id": 4,
-      "domain": "safe-c-project.github.io",
-      "headline": "C is finally getting the 'don't touch that' feature",
-      "summary": "Developers have spent decades manually babysitting memory pointers just to keep their programs from crashing into a wall. Now we have compile-time checks, because apparently, we can't be trusted to clean up after ourselves.",
-      "plain_english": "New tools allow developers to write C and C++ code that automatically prevents common memory-related errors during the building process.",
-      "source_url": "https://safe-c-project.github.io/"
+      "domain": "agentjam.com",
+      "headline": "AgentJam lets AI talk to other AI, so you can delegate your burnout",
+      "summary": "We are finally teaching AI to talk to other AI, which is basically just automating the 'per my last email' cycle of corporate hell. It's all fun and games until your agent gets stuck in a recursive loop arguing with a bot about who's going to open the Jira ticket.",
+      "plain_english": "AgentJam is a tool that allows different artificial intelligence agents to communicate and work with each other across the internet.",
+      "source_url": "https://news.ycombinator.com/item?id=50891739"
     },
     {
       "id": 5,
-      "domain": "gravitylinux.org",
-      "headline": "Linux on M4 Macs is here because Apple hardware is just too good to ignore",
-      "summary": "The Linux community is speedrunning Apple's hardware releases, bringing support to M4 Macs before most people have even finished unboxing them. It's the ultimate side quest: making the world's most locked-down hardware run the world's most open-source operating system.",
-      "plain_english": "A new version of the Linux operating system now supports Apple's latest M4 computer chips, including improved graphics performance.",
-      "source_url": "https://gravitylinux.org/blog/m4-release/"
-    },
-    {
-      "id": 6,
-      "domain": "google.com",
-      "headline": "Google Fi is finally getting the 'two-factor authentication' of cellular networks",
-      "summary": "Google is adding Verizon to its network mix, essentially giving users a backup plan for when their primary connection inevitably decides to go on strike. It turns out the only thing better than one unreliable signal is two of them fighting over who gets to drop your call.",
-      "plain_english": "Google Fi has updated its service to include Verizon's cellular network alongside its existing provider options for better coverage.",
-      "source_url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+      "domain": "osaidefense.org",
+      "headline": "Congress wants to ID-check your local LLM, because apparently code needs a driver's license now",
+      "summary": "Lawmakers are pushing to require identity verification for using open-source AI models, as if a neural network is going to sneak into a bar. It's a bold strategy to regulate software like it's a controlled substance instead of just a bunch of math on a GitHub repo.",
+      "plain_english": "A campaign is lobbying against proposed legislation that would require developers to verify the identities of users who access open-source artificial intelligence models.",
+      "source_url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
     }
   ],
   "cooked": [
     {
+      "id": 6,
+      "domain": "economie.gouv.fr",
+      "headline": "France's Ministry of Finance just learned that 'security through obscurity' is not a strategy",
+      "summary": "The French Treasury discovered an unauthorized party poking around their data, proving that even government ministries aren't immune to the classic 'forgot to patch the server' headache. It is the digital equivalent of leaving your front door wide open and being surprised that someone walked in to check the mail.",
+      "plain_english": "The French Ministry of Finance experienced a security breach in its information system.",
+      "source_url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+    },
+    {
       "id": 7,
-      "domain": "microsoft.com",
-      "headline": "Azure is down, and for once, the 'Have you tried turning it off and on again' advice is literally impossible.",
-      "summary": "Microsoft's cloud infrastructure is currently experiencing a global outage, leaving developers staring at their screens instead of shipping code. It's the digital equivalent of the office building losing its keycard access right before the demo deadline.",
-      "plain_english": "Microsoft is experiencing a widespread service disruption that is preventing users from accessing their cloud computing resources.",
-      "source_url": "https://azure.status.microsoft/en-us/status"
+      "domain": "kryptoslogic.com",
+      "headline": "A cybersecurity firm accidentally turned into the arms dealer of the digital age",
+      "summary": "Kryptos Logic apparently spent their time building code that ended up powering Predator spyware, which is a bit like a locksmith accidentally selling the master keys to a bank vault. They clearly misunderstood the assignment when they were hired to help protect systems rather than help dismantle them.",
+      "plain_english": "A US cybersecurity company provided software code that was later used to create the Predator spyware.",
+      "source_url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
     },
     {
       "id": 8,
-      "domain": "matt.ucc.asn.au",
-      "headline": "Dropbear SSH is leaking keys like a sieve, so maybe don't use it for your secret handshake.",
-      "summary": "This vulnerability turns your private key into a side-channel leak based on how long it takes to process the math. It turns out your security is only as strong as the clock on your CPU, which is exactly the kind of nightmare you don't want on your server.",
-      "plain_english": "A security flaw in the Dropbear SSH software allows attackers to guess private encryption keys by measuring the time it takes for the system to perform cryptographic operations.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+      "domain": "hashicorp.com",
+      "headline": "HashiCorp's weekend status page is the new horror genre",
+      "summary": "HashiCorp is still down after the weekend, proving that infrastructure-as-code is great until the code managing it decides to take an extended holiday. It is the digital equivalent of showing up to the office on Monday and finding the building has been replaced by a parking lot.",
+      "plain_english": "HashiCorp's cloud platform has been experiencing a service outage that has continued since the weekend.",
+      "source_url": "https://status.hashicorp.com"
     },
     {
       "id": 9,
-      "domain": "kp.org",
-      "headline": "Kaiser nurses are staging a walkout because AI keeps trying to be their manager",
-      "summary": "Nurses are striking because hospital management is replacing human intuition with automated decision-making. It turns out that when you automate patient care, the only thing you successfully scale is the liability.",
-      "plain_english": "Nurses at Kaiser Permanente are striking to protest the implementation of artificial intelligence tools they believe compromise patient safety.",
-      "source_url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
+      "domain": "microsoft.com",
+      "headline": "Microsoft 365 is down, so at least you have a valid excuse for missing that meeting",
+      "summary": "Microsoft 365 is having a rough day, which is the corporate version of the dog eating your homework. It is truly impressive how a company that powers the world's work can suddenly decide that today is a personal day for everyone.",
+      "plain_english": "Microsoft 365 is experiencing technical issues that are affecting access to its services.",
+      "source_url": "https://status.cloud.microsoft/#2026-12-14"
     },
     {
       "id": 10,
       "domain": "apple.com",
-      "headline": "Apple's password reset page forgot its own password",
-      "summary": "Apple managed to take their own password recovery service offline with a 503 error, effectively locking the keys inside the car. It is the digital equivalent of a locksmith needing a locksmith to get into their own office.",
-      "plain_english": "Apple's website for resetting user passwords experienced a server error that prevented people from accessing the service.",
-      "source_url": "https://iforgot.apple.com/"
+      "headline": "Your MacBook's motion sensor is now a high-fidelity keylogger",
+      "summary": "Apple built an accelerometer so precise it can track your typing rhythm, which is a great feature for UI design and an even better one for malicious actors. It turns out your laptop was already spying on your keystrokes, it just didn't have the decency to ask for a permission prompt first.",
+      "plain_english": "Researchers discovered that the motion sensors inside MacBooks can be used to capture what someone is typing by measuring the vibrations caused by keystrokes.",
+      "source_url": "https://github.com/ds-kimi/keytremor"
     }
   ]
 }
