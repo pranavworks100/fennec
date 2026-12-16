@@ -1,91 +1,91 @@
 {
   "meta": {
     "date": "Wednesday, December 16, 2026",
-    "scene_summary": "We're busy building the future, but it's mostly just making sure the firewalls don't burn the house down while the AI eats the library.",
+    "scene_summary": "We are accelerating into the future at breakneck speed while the rest of the world is busy trying to unplug the router.",
     "ratio_statement": "6:4"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "openai.com",
-      "headline": "OpenAI just unified your usage limits into one big bucket of disappointment",
-      "summary": "OpenAI decided to merge usage limits for Chat, Work, and Codex, ensuring your AI-induced procrastination is now perfectly synchronized across every tool. It is the digital equivalent of a professor putting a single, tiny padlock on the library door so you can be locked out of everything at once.",
-      "plain_english": "OpenAI has combined the usage caps for its various services, meaning activity in one product now counts toward the limits of the others.",
-      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      "domain": "google.com",
+      "headline": "Google is paying $1B to let schools opt out of the AI experiment",
+      "summary": "Google is essentially paying a massive 'go away' fee to schools that don't want their students to be the beta testers for AI features. It's the corporate equivalent of an expensive detention fee for forcing everyone to participate in a group project they didn't ask for.",
+      "plain_english": "Google agreed to a $1 billion settlement with the FTC that allows schools to choose whether or not to use artificial intelligence features in their educational tools.",
+      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
     },
     {
       "id": 2,
-      "domain": "openintelligence.foundation",
-      "headline": "The open-source community is asking Congress to keep the AI gatekeepers away",
-      "summary": "Developers are rallying to ensure that AI models remain open-weight, fearing that regulation might accidentally kill the entire ecosystem. It's essentially a plea to not let the big incumbents build a moat around the entire industry before we've even finished the foundation.",
-      "plain_english": "A group of organizations is petitioning the U.S.",
-      "source_url": "https://openintelligence.foundation/protect-open-models/"
+      "domain": "deepseek.com",
+      "headline": "DeepSeek just speedran the 'best model' title before the competition even finished their coffee.",
+      "summary": "DeepSeek Flash is currently topping coding benchmarks, effectively treating the 'best in class' title like a hot potato. It's the tech equivalent of a student finishing the group project ten minutes before the deadline and actually getting an A.",
+      "plain_english": "DeepSeek's new AI model has outperformed its competitors on standard software development testing metrics.",
+      "source_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
     },
     {
       "id": 3,
-      "domain": "microsoft.com",
-      "headline": "Windows is adding new subsystems because the old ones weren't complicated enough",
-      "summary": "Microsoft is testing NtBasic and TrustedApp to further segment how processes run on your machine. It's like trying to organize your desktop by creating twelve new folders for the files you're definitely going to lose anyway.",
-      "plain_english": "Microsoft is developing two new internal systems within Windows to manage how applications run and interact with the operating system.",
-      "source_url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
+      "domain": "deepseek.com",
+      "headline": "Another day, another AI model making last week's 'state-of-the-art' look like a floppy disk.",
+      "summary": "DeepSeek Flash gained 12 points on the coding index, proving that in this industry, the shelf life of a breakthrough is shorter than a carton of milk. At this rate, we'll be training AGI on a graphing calculator by next Tuesday.",
+      "plain_english": "DeepSeek's latest artificial intelligence model has significantly improved its performance score on a recognized coding ability index.",
+      "source_url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444"
     },
     {
       "id": 4,
-      "domain": "nvidia.com",
-      "headline": "Someone made a 10MB Rust tool to force AMD cards to play nice with CUDA",
-      "summary": "You can now run CUDA binaries on AMD hardware without the heavy baggage of the official ROCm stack. It's the software equivalent of using an adapter to plug your charger into a different country's outlet and just hoping the voltage doesn't fry everything.",
-      "plain_english": "A developer has created a lightweight software tool that allows programs written for Nvidia's CUDA platform to run on AMD graphics cards.",
-      "source_url": "https://github.com/cleett/amda"
+      "domain": "binance.com",
+      "headline": "North Korea is speedrunning global crypto theft like it's a primary revenue stream",
+      "summary": "North Korea is responsible for 83% of global crypto thefts, effectively turning cybercrime into their most successful national export. It turns out the most profitable way to fund a country is to treat the entire blockchain like a group project where you take all the assets and leave the group.",
+      "plain_english": "A report indicates that North Korean hackers were responsible for 83 percent of all cryptocurrency stolen worldwide in 2026.",
+      "source_url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/"
     },
     {
       "id": 5,
-      "domain": "kybersql.com",
-      "headline": "Postgres is now doing the heavy lifting for your live UI updates",
-      "summary": "Kyber brings reactivity directly into your database, effectively turning your SQL queries into a live-updating feed. Finally, you can stop writing complex websocket boilerplate and just let the database do the chores it was already secretly handling.",
-      "plain_english": "Kyber is a tool that allows a database to automatically send live updates to a website whenever the data changes.",
-      "source_url": "https://kybersql.com/whitepaper"
+      "domain": "apple.com",
+      "headline": "Apple and Micron are bringing memory manufacturing back home",
+      "summary": "Apple and Micron are teaming up to produce more memory chips domestically, presumably so they can stop worrying about global supply chain logistics. It's nice to see Apple finally deciding that their hardware should probably be built closer to the people buying $2,000 laptops.",
+      "plain_english": "Apple and Micron have expanded their partnership to increase the production of computer memory chips in the United States.",
+      "source_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
     },
     {
       "id": 6,
-      "domain": "pfw.sh",
-      "headline": "Linux firewalls are finally getting a developer-friendly interface",
-      "summary": "We spent years memorizing iptables incantations like medieval wizards just to block a single port. Now there is a programmable firewall that lets you configure security rules with actual code instead of cryptic terminal spells.",
-      "plain_english": "This is a tool that allows users to manage Linux network security settings using a programmable interface.",
-      "source_url": "https://pfw.sh/"
+      "domain": "openintelligence.foundation",
+      "headline": "Open source devs are asking Congress to let them keep their toys",
+      "summary": "The open-source community is pleading with lawmakers to ensure AI development doesn't become an exclusive club for the tech giants. It is basically a group project where the students are asking the teacher to make sure the rich kids don't burn their homework.",
+      "plain_english": "The Open Intelligence Foundation is petitioning the U.S.",
+      "source_url": "https://openintelligence.foundation/protect-open-models/"
     }
   ],
   "cooked": [
     {
       "id": 7,
-      "domain": "apple.com",
-      "headline": "Ghosting a security researcher is a bold strategy for zero-day management",
-      "summary": "Apple ignored a researcher's reports for so long that they just dropped the iOS zero-day on GitHub for everyone to see. It turns out that 'ignore until it goes away' works great for emails, but less so for critical OS vulnerabilities.",
-      "plain_english": "A security researcher publicly released details about a vulnerability in Apple's software after the company failed to respond to their private reports.",
-      "source_url": "https://github.com/lostfnm/hotd0g"
+      "domain": "redis.io",
+      "headline": "Redis just learned that backups are only useful if they aren't stolen",
+      "summary": "Redis confirmed a breach of 26 databases, proving that even the industry standard for caching can't cache its way out of a security incident. It turns out that 'fast' is a great feature for performance, but a terrifying one when it applies to your data leaving the building.",
+      "plain_english": "Redis reported a security breach where hackers accessed backups from 26 of its customer databases.",
+      "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
     },
     {
       "id": 8,
-      "domain": "proton.me",
-      "headline": "Proton gets dragged into a Spanish league's side quest for site blocking",
-      "summary": "A Spanish court is forcing Proton to play referee for LaLiga by blocking specific websites, turning a privacy tool into a compliance department. Nothing says 'internet freedom' quite like being legally mandated to help a soccer league police its broadcast rights.",
-      "plain_english": "A Spanish court has ordered the privacy company Proton to restrict user access to certain websites as part of a copyright enforcement request from the Spanish football league.",
-      "source_url": "https://twitter.com/ProtonVPN/status/2132843995231666445"
+      "domain": "mo.gov",
+      "headline": "Missouri declares a state of emergency because the internet is being mean",
+      "summary": "Missouri has declared a state of emergency over cyber threats, proving that even state governments aren't immune to the 'have you tried turning it off and on again' school of crisis management. It's the bureaucratic equivalent of hitting the panic button because your CI/CD pipeline keeps failing.",
+      "plain_english": "The governor of Missouri has issued an executive order declaring a state of emergency to address rising cybersecurity threats against the state.",
+      "source_url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
     },
     {
       "id": 9,
-      "domain": "meta.com",
-      "headline": "Meta is literally destroying books to teach AI how to read",
-      "summary": "In a frantic race to catch up, Meta has resorted to physically tearing apart books to feed them into their scanners. It turns out the cutting edge of AI development is just a high-tech version of a student frantically ripping pages out of a textbook the night before a final exam.",
-      "plain_english": "Meta is physically dismantling books to scan their contents more efficiently as part of an effort to train their artificial intelligence models.",
-      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+      "domain": "toronto.ca",
+      "headline": "Toronto hits the 'pause' button on data centers",
+      "summary": "Toronto just declared a one-year moratorium on new data centers because apparently, the city realized it needs electricity for things other than training models. It's the municipal equivalent of telling your roommate they can't run a crypto rig in the living room because the circuit breaker keeps tripping.",
+      "plain_english": "The city of Toronto has temporarily stopped the construction of new data centers for one year.",
+      "source_url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/"
     },
     {
       "id": 10,
-      "domain": "oracle.com",
-      "headline": "VirtualBox is entering its 'forgotten middle child' era",
-      "summary": "Oracle appears to have stopped maintaining VirtualBox, leaving us to wonder if it's finally being put out to pasture. It's the software equivalent of that one friend who stops showing up to group projects but still expects a passing grade.",
-      "plain_english": "Oracle VirtualBox appears to be no longer receiving updates or maintenance.",
-      "source_url": "https://twitter.com/lundukejournal/status/2132701120803786964"
+      "domain": "annas-archive.gl",
+      "headline": "Anna's Archive is officially in its 'find out' phase",
+      "summary": "The internet's favorite digital library is facing the inevitable reality of copyright law catching up to a massive database. It turns out that hoarding the world's knowledge for free is a great way to make sure you never have to worry about retirement funds again.",
+      "plain_english": "The website Anna's Archive, which provides free access to copyrighted books and documents, is shutting down due to legal pressure.",
+      "source_url": "https://annas-archive.gl/"
     }
   ]
 }
