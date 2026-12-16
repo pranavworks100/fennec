@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Tuesday, December 15, 2026",
-    "scene_summary": "We are building an army of autonomous agents to do our work, just in time for the internet to stop working.",
-    "ratio_statement": "5:5"
+    "date": "Wednesday, December 16, 2026",
+    "scene_summary": "We're busy building the future, but it's mostly just making sure the firewalls don't burn the house down while the AI eats the library.",
+    "ratio_statement": "6:4"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "deepseek.com",
-      "headline": "DeepSeek just dropped new weights like it's a Friday afternoon hotfix",
-      "summary": "DeepSeek released the V4.1-Flash weights with zero fanfare, because apparently, we're just dropping major model updates like casual software patches now. It's the AI equivalent of a developer pushing code to production without a PR review just to see if it survives the weekend.",
-      "plain_english": "DeepSeek has publicly released the technical parameters for its latest artificial intelligence model.",
-      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      "domain": "openai.com",
+      "headline": "OpenAI just unified your usage limits into one big bucket of disappointment",
+      "summary": "OpenAI decided to merge usage limits for Chat, Work, and Codex, ensuring your AI-induced procrastination is now perfectly synchronized across every tool. It is the digital equivalent of a professor putting a single, tiny padlock on the library door so you can be locked out of everything at once.",
+      "plain_english": "OpenAI has combined the usage caps for its various services, meaning activity in one product now counts toward the limits of the others.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
       "id": 2,
-      "domain": "deepseek.com",
-      "headline": "DeepSeek-v4.1-Flash is out, and my GPU is already sweating",
-      "summary": "DeepSeek dropped another version update, proving that the shelf life of an 'optimal' AI model is now shorter than a carton of milk in a heatwave. It's impressive, but at this point, my local machine is just a fancy space heater waiting for the next version to arrive.",
-      "plain_english": "DeepSeek has announced the release of its new V4.1-Flash artificial intelligence model.",
-      "source_url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      "domain": "openintelligence.foundation",
+      "headline": "The open-source community is asking Congress to keep the AI gatekeepers away",
+      "summary": "Developers are rallying to ensure that AI models remain open-weight, fearing that regulation might accidentally kill the entire ecosystem. It's essentially a plea to not let the big incumbents build a moat around the entire industry before we've even finished the foundation.",
+      "plain_english": "A group of organizations is petitioning the U.S.",
+      "source_url": "https://openintelligence.foundation/protect-open-models/"
     },
     {
       "id": 3,
-      "domain": "nubank.com.br",
-      "headline": "Nubank is letting AI agents manage your bank account",
-      "summary": "Nubank is shipping an MCP server so your AI agents can finally handle your finances, which is the perfect way to automate your bankruptcy. It's essentially giving a chatbot a debit card and hoping it doesn't decide that your entire life savings is a 'high-priority investment' in digital stickers.",
-      "plain_english": "Nubank has released a server interface that allows artificial intelligence agents to connect to and perform tasks within the bank's digital services.",
-      "source_url": "https://nu-mcp.nubank.com.br/?lang=en"
+      "domain": "microsoft.com",
+      "headline": "Windows is adding new subsystems because the old ones weren't complicated enough",
+      "summary": "Microsoft is testing NtBasic and TrustedApp to further segment how processes run on your machine. It's like trying to organize your desktop by creating twelve new folders for the files you're definitely going to lose anyway.",
+      "plain_english": "Microsoft is developing two new internal systems within Windows to manage how applications run and interact with the operating system.",
+      "source_url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
     },
     {
       "id": 4,
-      "domain": "agentjam.com",
-      "headline": "AgentJam lets AI talk to other AI, so you can delegate your burnout",
-      "summary": "We are finally teaching AI to talk to other AI, which is basically just automating the 'per my last email' cycle of corporate hell. It's all fun and games until your agent gets stuck in a recursive loop arguing with a bot about who's going to open the Jira ticket.",
-      "plain_english": "AgentJam is a tool that allows different artificial intelligence agents to communicate and work with each other across the internet.",
-      "source_url": "https://news.ycombinator.com/item?id=50891739"
+      "domain": "nvidia.com",
+      "headline": "Someone made a 10MB Rust tool to force AMD cards to play nice with CUDA",
+      "summary": "You can now run CUDA binaries on AMD hardware without the heavy baggage of the official ROCm stack. It's the software equivalent of using an adapter to plug your charger into a different country's outlet and just hoping the voltage doesn't fry everything.",
+      "plain_english": "A developer has created a lightweight software tool that allows programs written for Nvidia's CUDA platform to run on AMD graphics cards.",
+      "source_url": "https://github.com/cleett/amda"
     },
     {
       "id": 5,
-      "domain": "osaidefense.org",
-      "headline": "Congress wants to ID-check your local LLM, because apparently code needs a driver's license now",
-      "summary": "Lawmakers are pushing to require identity verification for using open-source AI models, as if a neural network is going to sneak into a bar. It's a bold strategy to regulate software like it's a controlled substance instead of just a bunch of math on a GitHub repo.",
-      "plain_english": "A campaign is lobbying against proposed legislation that would require developers to verify the identities of users who access open-source artificial intelligence models.",
-      "source_url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
+      "domain": "kybersql.com",
+      "headline": "Postgres is now doing the heavy lifting for your live UI updates",
+      "summary": "Kyber brings reactivity directly into your database, effectively turning your SQL queries into a live-updating feed. Finally, you can stop writing complex websocket boilerplate and just let the database do the chores it was already secretly handling.",
+      "plain_english": "Kyber is a tool that allows a database to automatically send live updates to a website whenever the data changes.",
+      "source_url": "https://kybersql.com/whitepaper"
+    },
+    {
+      "id": 6,
+      "domain": "pfw.sh",
+      "headline": "Linux firewalls are finally getting a developer-friendly interface",
+      "summary": "We spent years memorizing iptables incantations like medieval wizards just to block a single port. Now there is a programmable firewall that lets you configure security rules with actual code instead of cryptic terminal spells.",
+      "plain_english": "This is a tool that allows users to manage Linux network security settings using a programmable interface.",
+      "source_url": "https://pfw.sh/"
     }
   ],
   "cooked": [
     {
-      "id": 6,
-      "domain": "economie.gouv.fr",
-      "headline": "France's Ministry of Finance just learned that 'security through obscurity' is not a strategy",
-      "summary": "The French Treasury discovered an unauthorized party poking around their data, proving that even government ministries aren't immune to the classic 'forgot to patch the server' headache. It is the digital equivalent of leaving your front door wide open and being surprised that someone walked in to check the mail.",
-      "plain_english": "The French Ministry of Finance experienced a security breach in its information system.",
-      "source_url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
-    },
-    {
       "id": 7,
-      "domain": "kryptoslogic.com",
-      "headline": "A cybersecurity firm accidentally turned into the arms dealer of the digital age",
-      "summary": "Kryptos Logic apparently spent their time building code that ended up powering Predator spyware, which is a bit like a locksmith accidentally selling the master keys to a bank vault. They clearly misunderstood the assignment when they were hired to help protect systems rather than help dismantle them.",
-      "plain_english": "A US cybersecurity company provided software code that was later used to create the Predator spyware.",
-      "source_url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
+      "domain": "apple.com",
+      "headline": "Ghosting a security researcher is a bold strategy for zero-day management",
+      "summary": "Apple ignored a researcher's reports for so long that they just dropped the iOS zero-day on GitHub for everyone to see. It turns out that 'ignore until it goes away' works great for emails, but less so for critical OS vulnerabilities.",
+      "plain_english": "A security researcher publicly released details about a vulnerability in Apple's software after the company failed to respond to their private reports.",
+      "source_url": "https://github.com/lostfnm/hotd0g"
     },
     {
       "id": 8,
-      "domain": "hashicorp.com",
-      "headline": "HashiCorp's weekend status page is the new horror genre",
-      "summary": "HashiCorp is still down after the weekend, proving that infrastructure-as-code is great until the code managing it decides to take an extended holiday. It is the digital equivalent of showing up to the office on Monday and finding the building has been replaced by a parking lot.",
-      "plain_english": "HashiCorp's cloud platform has been experiencing a service outage that has continued since the weekend.",
-      "source_url": "https://status.hashicorp.com"
+      "domain": "proton.me",
+      "headline": "Proton gets dragged into a Spanish league's side quest for site blocking",
+      "summary": "A Spanish court is forcing Proton to play referee for LaLiga by blocking specific websites, turning a privacy tool into a compliance department. Nothing says 'internet freedom' quite like being legally mandated to help a soccer league police its broadcast rights.",
+      "plain_english": "A Spanish court has ordered the privacy company Proton to restrict user access to certain websites as part of a copyright enforcement request from the Spanish football league.",
+      "source_url": "https://twitter.com/ProtonVPN/status/2132843995231666445"
     },
     {
       "id": 9,
-      "domain": "microsoft.com",
-      "headline": "Microsoft 365 is down, so at least you have a valid excuse for missing that meeting",
-      "summary": "Microsoft 365 is having a rough day, which is the corporate version of the dog eating your homework. It is truly impressive how a company that powers the world's work can suddenly decide that today is a personal day for everyone.",
-      "plain_english": "Microsoft 365 is experiencing technical issues that are affecting access to its services.",
-      "source_url": "https://status.cloud.microsoft/#2026-12-14"
+      "domain": "meta.com",
+      "headline": "Meta is literally destroying books to teach AI how to read",
+      "summary": "In a frantic race to catch up, Meta has resorted to physically tearing apart books to feed them into their scanners. It turns out the cutting edge of AI development is just a high-tech version of a student frantically ripping pages out of a textbook the night before a final exam.",
+      "plain_english": "Meta is physically dismantling books to scan their contents more efficiently as part of an effort to train their artificial intelligence models.",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
     },
     {
       "id": 10,
-      "domain": "apple.com",
-      "headline": "Your MacBook's motion sensor is now a high-fidelity keylogger",
-      "summary": "Apple built an accelerometer so precise it can track your typing rhythm, which is a great feature for UI design and an even better one for malicious actors. It turns out your laptop was already spying on your keystrokes, it just didn't have the decency to ask for a permission prompt first.",
-      "plain_english": "Researchers discovered that the motion sensors inside MacBooks can be used to capture what someone is typing by measuring the vibrations caused by keystrokes.",
-      "source_url": "https://github.com/ds-kimi/keytremor"
+      "domain": "oracle.com",
+      "headline": "VirtualBox is entering its 'forgotten middle child' era",
+      "summary": "Oracle appears to have stopped maintaining VirtualBox, leaving us to wonder if it's finally being put out to pasture. It's the software equivalent of that one friend who stops showing up to group projects but still expects a passing grade.",
+      "plain_english": "Oracle VirtualBox appears to be no longer receiving updates or maintenance.",
+      "source_url": "https://twitter.com/lundukejournal/status/2132701120803786964"
     }
   ]
 }
