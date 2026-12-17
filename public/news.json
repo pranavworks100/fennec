@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Wednesday, December 16, 2026",
-    "scene_summary": "We are accelerating into the future at breakneck speed while the rest of the world is busy trying to unplug the router.",
-    "ratio_statement": "6:4"
+    "date": "Thursday, December 17, 2026",
+    "scene_summary": "The internet is currently a race to see if we can build the future faster than we can patch the past.",
+    "ratio_statement": "4:6"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "google.com",
-      "headline": "Google is paying $1B to let schools opt out of the AI experiment",
-      "summary": "Google is essentially paying a massive 'go away' fee to schools that don't want their students to be the beta testers for AI features. It's the corporate equivalent of an expensive detention fee for forcing everyone to participate in a group project they didn't ask for.",
-      "plain_english": "Google agreed to a $1 billion settlement with the FTC that allows schools to choose whether or not to use artificial intelligence features in their educational tools.",
-      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+      "domain": "php.net",
+      "headline": "PHP is dropping updates faster than your local coffee shop changes its Wi-Fi password.",
+      "summary": "The PHP team just pushed five concurrent releases, ensuring that no matter what version you're on, you're technically behind. It's like being in a group project where everyone keeps submitting revisions while you're still trying to open the project file.",
+      "plain_english": "The developers of the PHP programming language have released updates for five different versions of the software simultaneously to fix various issues.",
+      "source_url": "https://news.ycombinator.com/item?id=50936068"
     },
     {
       "id": 2,
-      "domain": "deepseek.com",
-      "headline": "DeepSeek just speedran the 'best model' title before the competition even finished their coffee.",
-      "summary": "DeepSeek Flash is currently topping coding benchmarks, effectively treating the 'best in class' title like a hot potato. It's the tech equivalent of a student finishing the group project ten minutes before the deadline and actually getting an A.",
-      "plain_english": "DeepSeek's new AI model has outperformed its competitors on standard software development testing metrics.",
-      "source_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      "domain": "pgbouncer.org",
+      "headline": "PgBouncer finally stops accepting 'MD5' as a valid password.",
+      "summary": "The latest patch fixes a vulnerability where simply typing the password 'MD5' would grant you access to the system. It's comforting to know that our infrastructure security was basically operating on the 'password123' level of rigor.",
+      "plain_english": "PgBouncer released an update that fixes several security vulnerabilities, including a flaw that allowed unauthorized access using a specific password string.",
+      "source_url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
     },
     {
       "id": 3,
-      "domain": "deepseek.com",
-      "headline": "Another day, another AI model making last week's 'state-of-the-art' look like a floppy disk.",
-      "summary": "DeepSeek Flash gained 12 points on the coding index, proving that in this industry, the shelf life of a breakthrough is shorter than a carton of milk. At this rate, we'll be training AGI on a graphing calculator by next Tuesday.",
-      "plain_english": "DeepSeek's latest artificial intelligence model has significantly improved its performance score on a recognized coding ability index.",
-      "source_url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444"
+      "domain": "mo.gov",
+      "headline": "Missouri declares a state of emergency because the internet is still dangerous.",
+      "summary": "The governor is treating cyber threats like a natural disaster, which is a bold strategy when the 'storm' is just a guy in a basement with a SQL injection script. Apparently, we've reached the point where the state government is officially filing a support ticket for the entire internet.",
+      "plain_english": "The governor of Missouri has issued an executive order to address increasing cybersecurity risks facing the state's digital infrastructure.",
+      "source_url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
     },
     {
       "id": 4,
-      "domain": "binance.com",
-      "headline": "North Korea is speedrunning global crypto theft like it's a primary revenue stream",
-      "summary": "North Korea is responsible for 83% of global crypto thefts, effectively turning cybercrime into their most successful national export. It turns out the most profitable way to fund a country is to treat the entire blockchain like a group project where you take all the assets and leave the group.",
-      "plain_english": "A report indicates that North Korean hackers were responsible for 83 percent of all cryptocurrency stolen worldwide in 2026.",
-      "source_url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/"
-    },
-    {
-      "id": 5,
-      "domain": "apple.com",
-      "headline": "Apple and Micron are bringing memory manufacturing back home",
-      "summary": "Apple and Micron are teaming up to produce more memory chips domestically, presumably so they can stop worrying about global supply chain logistics. It's nice to see Apple finally deciding that their hardware should probably be built closer to the people buying $2,000 laptops.",
-      "plain_english": "Apple and Micron have expanded their partnership to increase the production of computer memory chips in the United States.",
-      "source_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-    },
-    {
-      "id": 6,
-      "domain": "openintelligence.foundation",
-      "headline": "Open source devs are asking Congress to let them keep their toys",
-      "summary": "The open-source community is pleading with lawmakers to ensure AI development doesn't become an exclusive club for the tech giants. It is basically a group project where the students are asking the teacher to make sure the rich kids don't burn their homework.",
-      "plain_english": "The Open Intelligence Foundation is petitioning the U.S.",
-      "source_url": "https://openintelligence.foundation/protect-open-models/"
+      "domain": "google.com",
+      "headline": "Google is teaching Gemini to talk back to you in real-time",
+      "summary": "Google's new Gemini Live updates aim to make AI conversations feel more human, which is perfect if you've ever wanted your computer to interrupt your train of thought with more confidence. It's a bold move to make the robot sound exactly like the coworker who talks over you in every meeting.",
+      "plain_english": "Google has released updated versions of its Gemini AI models that feature improved real-time conversational capabilities.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
     }
   ],
   "cooked": [
     {
+      "id": 5,
+      "domain": "php.net",
+      "headline": "PHP is dropping a critical security patch, because clearly, the internet wasn't spicy enough today.",
+      "summary": "Nothing ruins a perfectly good Tuesday quite like a mandatory security release from the language that powers half the web. It's the digital equivalent of being told the foundation of your house is settling while you're already halfway through a kitchen renovation.",
+      "plain_english": "The PHP development team is releasing a mandatory security update to address a vulnerability in the programming language.",
+      "source_url": "https://www.php.net/archive/2026.php"
+    },
+    {
+      "id": 6,
+      "domain": "php.net",
+      "headline": "PHP's command injection bug is a vintage classic nobody actually wanted to see return.",
+      "summary": "This vulnerability turns legacy character sets into a backdoor, proving that the only thing older code hates more than being deleted is being exploited. It's like finding out your childhood diary has been published online because you forgot to lock the box.",
+      "plain_english": "A security flaw in PHP allows attackers to execute unauthorized commands by manipulating how the language processes older character encoding formats.",
+      "source_url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+    },
+    {
       "id": 7,
-      "domain": "redis.io",
-      "headline": "Redis just learned that backups are only useful if they aren't stolen",
-      "summary": "Redis confirmed a breach of 26 databases, proving that even the industry standard for caching can't cache its way out of a security incident. It turns out that 'fast' is a great feature for performance, but a terrifying one when it applies to your data leaving the building.",
-      "plain_english": "Redis reported a security breach where hackers accessed backups from 26 of its customer databases.",
-      "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      "domain": "kernel.org",
+      "headline": "A new Linux vulnerability is the ultimate 'make me a sandwich' command for your kernel.",
+      "summary": "Every Linux kernel since 2018 has a privilege escalation bug, meaning any user can essentially become root just by asking nicely. It's the digital equivalent of realizing your front door lock has been missing a screw for six years.",
+      "plain_english": "A security flaw discovered in the Linux kernel allows standard users to gain administrative control of a computer, affecting versions released since 2018.",
+      "source_url": "https://seclists.org/oss-sec/2026/q4/1214"
     },
     {
       "id": 8,
-      "domain": "mo.gov",
-      "headline": "Missouri declares a state of emergency because the internet is being mean",
-      "summary": "Missouri has declared a state of emergency over cyber threats, proving that even state governments aren't immune to the 'have you tried turning it off and on again' school of crisis management. It's the bureaucratic equivalent of hitting the panic button because your CI/CD pipeline keeps failing.",
-      "plain_english": "The governor of Missouri has issued an executive order declaring a state of emergency to address rising cybersecurity threats against the state.",
-      "source_url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
+      "domain": "redis.io",
+      "headline": "Redis confirms a breach of their internal backups.",
+      "summary": "Redis is the industry standard for caching your data, but apparently, their own security backups were too cache-friendly for unauthorized users. It turns out that even the company that makes everything faster couldn't outrun a basic security leak.",
+      "plain_english": "Redis reported that hackers accessed a small amount of backup data from some of their customers' databases.",
+      "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
     },
     {
       "id": 9,
-      "domain": "toronto.ca",
-      "headline": "Toronto hits the 'pause' button on data centers",
-      "summary": "Toronto just declared a one-year moratorium on new data centers because apparently, the city realized it needs electricity for things other than training models. It's the municipal equivalent of telling your roommate they can't run a crypto rig in the living room because the circuit breaker keeps tripping.",
-      "plain_english": "The city of Toronto has temporarily stopped the construction of new data centers for one year.",
-      "source_url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/"
+      "domain": "tiktok.com",
+      "headline": "TikTok is being fined for making an app that works exactly as intended.",
+      "summary": "The EU is slapping TikTok with a massive fine for building an algorithm that is too good at keeping users glued to their screens. It turns out that designing the perfect infinite scroll is a multi-billion dollar liability if you actually succeed.",
+      "plain_english": "European regulators have fined TikTok two billion dollars for creating software features that are intentionally designed to be addictive.",
+      "source_url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
     },
     {
       "id": 10,
-      "domain": "annas-archive.gl",
-      "headline": "Anna's Archive is officially in its 'find out' phase",
-      "summary": "The internet's favorite digital library is facing the inevitable reality of copyright law catching up to a massive database. It turns out that hoarding the world's knowledge for free is a great way to make sure you never have to worry about retirement funds again.",
-      "plain_english": "The website Anna's Archive, which provides free access to copyrighted books and documents, is shutting down due to legal pressure.",
-      "source_url": "https://annas-archive.gl/"
+      "domain": "canada.ca",
+      "headline": "Canada's new privacy bill is so effective that the companies are just leaving",
+      "summary": "Canada passed Bill C-22 to protect user privacy, but the regulation is so stringent that businesses are simply packing their bags and exiting the market. It turns out the easiest way to solve a data privacy problem is to have no users left to track.",
+      "plain_english": "The Canadian government enacted new privacy legislation that has caused numerous companies to stop operating within the country due to the difficulty of compliance.",
+      "source_url": "https://news.ycombinator.com/item?id=50927980"
     }
   ]
 }
