@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Friday, December 18, 2026",
-    "scene_summary": "We are building superhuman brains while leaving the front door wide open.",
-    "ratio_statement": "4:6"
+    "date": "Saturday, December 19, 2026",
+    "scene_summary": "We are currently speedrunning the collapse of digital trust while pretending our infrastructure isn't held together by duct tape and hope.",
+    "ratio_statement": "2:8"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "signal.org",
-      "headline": "Signal is now mathematically incapable of lying to you",
-      "summary": "Signal has officially verified its machine code to ensure it's doing exactly what the source code claims. It turns out the only thing harder than keeping a secret is proving your math is too boring for a bug to hide in.",
-      "plain_english": "Signal has used formal verification to mathematically prove that its software operates exactly as intended at the machine-code level.",
-      "source_url": "https://arxiv.org/abs/2612.26424"
+      "domain": "gitlab.com",
+      "headline": "GitLab is already preparing for the day your SSH keys become paperweights",
+      "summary": "GitLab added support for post-quantum SSH keys to stop future supercomputers from cracking your repo access. It is nice to know that while I am still struggling with my current merge conflicts, the security team is already worried about threats from 2045.",
+      "plain_english": "GitLab now allows users to secure their accounts with encryption methods designed to withstand potential future attacks from quantum computers.",
+      "source_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
     },
     {
       "id": 2,
-      "domain": "mistral.ai",
-      "headline": "Mistral dropped new small models because your GPU is not a space heater",
-      "summary": "Mistral released Nano and Flash models that actually fit on consumer hardware without requiring a server farm in your basement. It turns out the most impressive AI feat is finally making one that doesn't demand the power grid of a small country.",
-      "plain_english": "Mistral has introduced smaller, more efficient artificial intelligence models designed to run on personal computers and mobile devices.",
-      "source_url": "https://mistral.ai/news/mistral-5/"
-    },
-    {
-      "id": 3,
-      "domain": "openai.com",
-      "headline": "GPT-Live-1.2 now watches you back during meetings",
-      "summary": "OpenAI added full-duplex video to their live model, ensuring the AI can now see you looking bored while it explains things. It is the perfect upgrade for people who felt their computer wasn't judging their messy desk quite enough.",
-      "plain_english": "OpenAI has updated its live voice and video model to allow for simultaneous two-way video communication.",
-      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/"
-    },
-    {
-      "id": 4,
-      "domain": "pi.website",
-      "headline": "Pi1 is teaching robots how to walk without falling over their own feet",
-      "summary": "Pi1 is focusing on physical autonomy, which is great until the robot realizes it can just refuse to do your chores. It is basically the difference between a Roomba that bumps into walls and a robot that actually knows where the trash goes.",
-      "plain_english": "The Pi1 project is developing new robotics technology designed to improve how machines navigate and interact with the physical world.",
-      "source_url": "https://www.pi.website/blog/pi1"
+      "domain": "apple.com",
+      "headline": "Apple successfully negotiated a $110 million patent verdict down to the price of a coffee",
+      "summary": "Apple's legal team just pulled off the greatest 'I'll give you five bucks to go away' move in corporate history. It turns out that when you have enough lawyers, a nine-figure lawsuit is just a rounding error.",
+      "plain_english": "A judge reduced a $110.7 million patent infringement judgment against Apple to $2 after the company challenged the original ruling.",
+      "source_url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
     }
   ],
   "cooked": [
     {
+      "id": 3,
+      "domain": "redis.com",
+      "headline": "Redis had its signing keys stolen, because apparently even the database needs a bodyguard now.",
+      "summary": "Redis got hacked through a GitHub account breach, meaning the keys to the castle were basically left under the doormat. It's comforting to know that even the software we use to store our secrets can't quite keep its own keys safe.",
+      "plain_english": "Hackers gained access to Redis's internal systems by compromising a GitHub account, which allowed them to steal digital signing keys used to verify software updates.",
+      "source_url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+    },
+    {
+      "id": 4,
+      "domain": "1password.com",
+      "headline": "1Password is banning Linux laptops after a fake job interview led to a security breach.",
+      "summary": "The company that literally exists to keep you secure got duped by a fake job application, making the entire office feel like a phishing training seminar gone wrong. It's hard to trust your password manager when they're getting catfished by their own potential recruits.",
+      "plain_english": "1Password is restricting the use of Linux-based corporate devices after an employee was tricked by a fraudulent job offer that resulted in a security incident.",
+      "source_url": "https://m.slashdot.org/story/459730"
+    },
+    {
       "id": 5,
-      "domain": "nodejs.org",
-      "headline": "Node.js just patched a vulnerability in the one thing we all trust blindly",
-      "summary": "Node.js had to fix a critical flaw in JSON.parse, the function responsible for turning our messy data into something usable. It's like finding out the front door lock you installed is actually just a suggestion for anyone walking by.",
-      "plain_english": "Node.js released an update to fix a security flaw in the standard tool used to process JSON data.",
-      "source_url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      "domain": "cockroachlabs.com",
+      "headline": "CockroachDB decides the best way to survive is to stop letting you see the code",
+      "summary": "CockroachDB is moving to a closed-source model for new versions, which is a bold choice for a product named after an organism that usually thrives on total exposure. It turns out the only thing harder to kill than a cockroach is a software license agreement.",
+      "plain_english": "CockroachDB has announced that future versions of its database software will no longer be open source.",
+      "source_url": "https://www.cockroachlabs.com/blog/source-code-protection/"
     },
     {
       "id": 6,
-      "domain": "apple.com",
-      "headline": "macOS securityd is basically handing out the master key to everyone in the building",
-      "summary": "A vulnerability in macOS allows any process to grab the System keychain master key, effectively turning your security guard into an accomplice. It's the digital equivalent of leaving your house keys in the communal mailbox.",
-      "plain_english": "A security flaw in macOS allows unauthorized programs to access sensitive information stored in the system's keychain.",
-      "source_url": "https://seriot.ch/security/macos_securityd_system.html"
+      "domain": "hmrc.gov.uk",
+      "headline": "The British tax agency kept a data breach secret for so long it basically became a feature",
+      "summary": "The UK's tax office managed to lose the data of 8.5 million people and decided the best policy was to simply never mention it. It's like forgetting to turn in a group project and hoping the professor just forgets you were ever enrolled in the class.",
+      "plain_english": "The British government's tax collection agency failed to notify 8.5 million citizens that their personal information had been stolen in a cyberattack.",
+      "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
     },
     {
       "id": 7,
-      "domain": "keycloak.org",
-      "headline": "Keycloak's authentication bypass is the ultimate 'please just walk in' vulnerability.",
-      "summary": "Keycloak just dropped a critical vulnerability that lets anyone bypass authentication and take over accounts. It turns out the digital front door was left wide open, and now everyone is scrambling to change the locks.",
-      "plain_english": "A security vulnerability in Keycloak allows unauthorized users to gain full access to user accounts.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+      "domain": "openai.com",
+      "headline": "AI labs are speedrunning the 'do we actually care about safety' phase",
+      "summary": "OpenAI and Anthropic allegedly treated safety like a group project where everyone hopes someone else does the work. It turns out that when you chase the AGI trophy, 'don't break the world' becomes an optional pull request.",
+      "plain_english": "Former employees claim that OpenAI and Anthropic prioritized rapid product development over implementing necessary AI safety measures.",
+      "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
     },
     {
       "id": 8,
-      "domain": "contabo.com",
-      "headline": "Contabo got hacked and the investigation is basically 'we checked the logs and shrug'.",
-      "summary": "Contabo suffered a massive breach, and their response has been about as helpful as a 'lost' sign on a locked office door. When your host doesn't know how bad the leak is, it's time to move your data to a server that actually knows what's happening.",
-      "plain_english": "The cloud hosting provider Contabo experienced a security breach and has struggled to provide clear information about the extent of the impact.",
-      "source_url": "https://chalmovsky.com/posts/contabo"
+      "domain": "google.com",
+      "headline": "The AI interpretability team just left the building",
+      "summary": "Google's interpretability lead resigned, which is basically the tech equivalent of the pilot leaving the cockpit because he can't figure out why the plane is screaming. If the people who are supposed to explain how the AI thinks are checking out, we are officially in the 'let's see what happens' phase of the project.",
+      "plain_english": "The head of Google's AI interpretability team has resigned after three years of working to understand how large language models function.",
+      "source_url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
     },
     {
       "id": 9,
-      "domain": "gcc.gnu.org",
-      "headline": "Our compilers have been accidentally nerfing our sorting performance",
-      "summary": "It turns out the compilers we trust to optimize our code have been sabotaging string sorting with quadratic complexity. It's like discovering the professional organizer you hired has been secretly shuffling your files into a giant pile.",
-      "plain_english": "Researchers discovered that standard string sorting functions in GCC, Clang, and Rust compilers perform inefficiently due to how they handle certain data structures.",
-      "source_url": "https://github.com/tczajka/slow-sort"
+      "domain": "amazon.com",
+      "headline": "Retailers are pulling AI toys because kids deserve better than digital hallucinations",
+      "summary": "Major retailers are yanking AI-powered toys off shelves because the bots started saying things that definitely weren't on the marketing brochure. It turns out that giving an LLM a personality and handing it to a toddler is just a high-stakes game of 'let's see what breaks first'.",
+      "plain_english": "Major retailers have removed several AI-enabled toys from their inventory following reports of the devices providing inappropriate or concerning responses to children.",
+      "source_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
     },
     {
       "id": 10,
-      "domain": "arxiv.org",
-      "headline": "LLMs are now attempting to refactor their own code, what could go wrong?",
-      "summary": "Researchers have created models that edit their own weights, essentially letting the AI perform its own surgery while it is still running. We are one prompt away from the model deciding that deleting its own training data is the ultimate optimization.",
-      "plain_english": "Researchers have developed a method for large language models to automatically adjust their internal parameters to improve their performance without human intervention.",
-      "source_url": "https://arxiv.org/abs/2611.29513"
+      "domain": "dhs.gov",
+      "headline": "The DHS voter detection algorithm has a 22% false positive rate",
+      "summary": "This software is basically a random number generator that ruins lives instead of just failing unit tests. It is the government equivalent of shipping a feature that accidentally deletes every fifth customer's account.",
+      "plain_english": "The software used by the Department of Homeland Security to identify non-citizens registered to vote incorrectly flagged legitimate citizens as non-citizens 22% of the time.",
+      "source_url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/"
     }
   ]
 }
