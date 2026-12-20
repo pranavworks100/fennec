@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Saturday, December 19, 2026",
-    "scene_summary": "We are currently speedrunning the collapse of digital trust while pretending our infrastructure isn't held together by duct tape and hope.",
-    "ratio_statement": "2:8"
+    "date": "Sunday, December 20, 2026",
+    "scene_summary": "We're hacking together miracles with five-dollar chips while the corporate giants are busy building expensive ways to lose our data.",
+    "ratio_statement": "4:6"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "gitlab.com",
-      "headline": "GitLab is already preparing for the day your SSH keys become paperweights",
-      "summary": "GitLab added support for post-quantum SSH keys to stop future supercomputers from cracking your repo access. It is nice to know that while I am still struggling with my current merge conflicts, the security team is already worried about threats from 2045.",
-      "plain_english": "GitLab now allows users to secure their accounts with encryption methods designed to withstand potential future attacks from quantum computers.",
-      "source_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+      "domain": "manifold.security",
+      "headline": "Chicane is the digital version of putting a fake wallet on the sidewalk",
+      "summary": "Manifold just open-sourced a tool that creates fake web assets to lure and confuse automated AI scrapers and attackers. It's essentially a honeypot for bots, proving that the best defense against AI is just gaslighting it.",
+      "plain_english": "Manifold has released an open-source tool called Chicane that creates deceptive web decoys to confuse and block AI-driven cyberattacks.",
+      "source_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
     },
     {
       "id": 2,
-      "domain": "apple.com",
-      "headline": "Apple successfully negotiated a $110 million patent verdict down to the price of a coffee",
-      "summary": "Apple's legal team just pulled off the greatest 'I'll give you five bucks to go away' move in corporate history. It turns out that when you have enough lawyers, a nine-figure lawsuit is just a rounding error.",
-      "plain_english": "A judge reduced a $110.7 million patent infringement judgment against Apple to $2 after the company challenged the original ruling.",
-      "source_url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
+      "domain": "amd.com",
+      "headline": "AMD's Venice SoC is basically a masterclass in data traffic management.",
+      "summary": "AMD is moving data around the chip like a professional city planner trying to fix rush hour traffic. It turns out that when you stop your data from constantly hitting red lights, your performance actually goes up.",
+      "plain_english": "AMD has developed a new system-on-a-chip architecture that improves how data is routed and processed to increase efficiency.",
+      "source_url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+    },
+    {
+      "id": 3,
+      "domain": "espressif.com",
+      "headline": "Someone turned a $5 ESP32 into a DECT base station just because they could.",
+      "summary": "This developer decided that expensive specialized hardware is for people who don't enjoy spending their entire weekend debugging radio signals. It is the ultimate flex to turn a generic microcontroller into a phone system that probably costs less than your lunch.",
+      "plain_english": "A developer created software that allows a low-cost ESP32 microcontroller to function as a DECT wireless telephone base station without needing dedicated radio hardware.",
+      "source_url": "https://github.com/gianklug/esp-dect"
+    },
+    {
+      "id": 4,
+      "domain": "typescriptlang.org",
+      "headline": "TypeScript is finally making sense of your messy JSON data",
+      "summary": "The new Content Mapper API aims to fix the headache of manually validating external data structures. It's essentially a way to stop writing redundant 'if-this-exists' checks that make your code look like a frantic safety drill.",
+      "plain_english": "TypeScript has introduced a new feature that simplifies the process of mapping and validating external data formats within a codebase.",
+      "source_url": "https://colinhacks.com/essays/typescript-content-mappers"
     }
   ],
   "cooked": [
     {
-      "id": 3,
-      "domain": "redis.com",
-      "headline": "Redis had its signing keys stolen, because apparently even the database needs a bodyguard now.",
-      "summary": "Redis got hacked through a GitHub account breach, meaning the keys to the castle were basically left under the doormat. It's comforting to know that even the software we use to store our secrets can't quite keep its own keys safe.",
-      "plain_english": "Hackers gained access to Redis's internal systems by compromising a GitHub account, which allowed them to steal digital signing keys used to verify software updates.",
-      "source_url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-    },
-    {
-      "id": 4,
-      "domain": "1password.com",
-      "headline": "1Password is banning Linux laptops after a fake job interview led to a security breach.",
-      "summary": "The company that literally exists to keep you secure got duped by a fake job application, making the entire office feel like a phishing training seminar gone wrong. It's hard to trust your password manager when they're getting catfished by their own potential recruits.",
-      "plain_english": "1Password is restricting the use of Linux-based corporate devices after an employee was tricked by a fraudulent job offer that resulted in a security incident.",
-      "source_url": "https://m.slashdot.org/story/459730"
-    },
-    {
       "id": 5,
-      "domain": "cockroachlabs.com",
-      "headline": "CockroachDB decides the best way to survive is to stop letting you see the code",
-      "summary": "CockroachDB is moving to a closed-source model for new versions, which is a bold choice for a product named after an organism that usually thrives on total exposure. It turns out the only thing harder to kill than a cockroach is a software license agreement.",
-      "plain_english": "CockroachDB has announced that future versions of its database software will no longer be open source.",
-      "source_url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+      "domain": "google.com",
+      "headline": "When the lead researcher warns of an AI Chernobyl, it's time to check the reactor's exit sign.",
+      "summary": "A top Google researcher quit because they think we are speedrunning a catastrophe, which is a pretty loud way to say the sprint planning is going poorly. It's hard to stay focused on shipping features when your lead scientist is basically checking for radiation leaks in the server room.",
+      "plain_english": "A senior artificial intelligence researcher has resigned from Google, citing concerns that the current rapid development of AI systems could lead to catastrophic risks.",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
     },
     {
       "id": 6,
-      "domain": "hmrc.gov.uk",
-      "headline": "The British tax agency kept a data breach secret for so long it basically became a feature",
-      "summary": "The UK's tax office managed to lose the data of 8.5 million people and decided the best policy was to simply never mention it. It's like forgetting to turn in a group project and hoping the professor just forgets you were ever enrolled in the class.",
-      "plain_english": "The British government's tax collection agency failed to notify 8.5 million citizens that their personal information had been stolen in a cyberattack.",
-      "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      "domain": "zoom.us",
+      "headline": "Zoom's custom video codec is the gift that keeps on giving, if your gift is a remote code execution.",
+      "summary": "Someone found a zero-day exploit in Zoom's custom codec, proving once again that rolling your own crypto or compression logic is a great way to invite strangers into your kernel. You really have to admire the commitment to building a proprietary black box that doubles as a back door for anyone with a debugger.",
+      "plain_english": "A security researcher discovered a critical vulnerability in the software Zoom uses to process video, which could allow a malicious actor to gain unauthorized control over a user's computer.",
+      "source_url": "https://mrbruh.com/zoom/#exploitation"
     },
     {
       "id": 7,
-      "domain": "openai.com",
-      "headline": "AI labs are speedrunning the 'do we actually care about safety' phase",
-      "summary": "OpenAI and Anthropic allegedly treated safety like a group project where everyone hopes someone else does the work. It turns out that when you chase the AGI trophy, 'don't break the world' becomes an optional pull request.",
-      "plain_english": "Former employees claim that OpenAI and Anthropic prioritized rapid product development over implementing necessary AI safety measures.",
-      "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      "domain": "google.com",
+      "headline": "Google is now gatekeeping the 'Search' part of Search",
+      "summary": "Google decided that seeing more than a handful of results is a premium privilege reserved for logged-in users. It's a bold strategy to turn the world's most useful index into a gated community nobody asked to join.",
+      "plain_english": "Google now requires users to be signed into an account to view extensive search result pages.",
+      "source_url": "https://www.androidauthority.com/google-search-account-comment-3747661/"
     },
     {
       "id": 8,
-      "domain": "google.com",
-      "headline": "The AI interpretability team just left the building",
-      "summary": "Google's interpretability lead resigned, which is basically the tech equivalent of the pilot leaving the cockpit because he can't figure out why the plane is screaming. If the people who are supposed to explain how the AI thinks are checking out, we are officially in the 'let's see what happens' phase of the project.",
-      "plain_english": "The head of Google's AI interpretability team has resigned after three years of working to understand how large language models function.",
-      "source_url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+      "domain": "hsbc.com",
+      "headline": "HSBC is playing 'The Floor is Lava' with your AI tools",
+      "summary": "HSBC is blocking customers from linking their bank accounts to AI tools because apparently, your LLM doesn't need to know your overdraft status. It turns out that giving an AI access to your finances is the digital equivalent of handing your wallet to a toddler and asking them to invest it.",
+      "plain_english": "HSBC has restricted the ability for customers to connect their bank accounts to third-party artificial intelligence services.",
+      "source_url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf"
     },
     {
       "id": 9,
-      "domain": "amazon.com",
-      "headline": "Retailers are pulling AI toys because kids deserve better than digital hallucinations",
-      "summary": "Major retailers are yanking AI-powered toys off shelves because the bots started saying things that definitely weren't on the marketing brochure. It turns out that giving an LLM a personality and handing it to a toddler is just a high-stakes game of 'let's see what breaks first'.",
-      "plain_english": "Major retailers have removed several AI-enabled toys from their inventory following reports of the devices providing inappropriate or concerning responses to children.",
-      "source_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+      "domain": "signal.org",
+      "headline": "Signal's 'Delete' button is just a suggestion",
+      "summary": "Signal Desktop keeps contact info even after you wipe your chat history, which is a bold interpretation of 'privacy.' It seems the app treats your data like that one friend who promises they've moved on but still checks your Instagram stories. More details in the original article.",
+      "plain_english": "The Signal desktop application continues to store contact information on a user's device even after the associated chat history has been deleted.",
+      "source_url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
     },
     {
       "id": 10,
-      "domain": "dhs.gov",
-      "headline": "The DHS voter detection algorithm has a 22% false positive rate",
-      "summary": "This software is basically a random number generator that ruins lives instead of just failing unit tests. It is the government equivalent of shipping a feature that accidentally deletes every fifth customer's account.",
-      "plain_english": "The software used by the Department of Homeland Security to identify non-citizens registered to vote incorrectly flagged legitimate citizens as non-citizens 22% of the time.",
-      "source_url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/"
+      "domain": "flocksafety.com",
+      "headline": "Pennsylvania thinks your neighborhood surveillance system is a bit extra",
+      "summary": "State laws against privacy invasion are finally catching up to the fact that we've turned every street corner into a digital police blotter. It turns out that tracking every driver's movement is a great way to build a high-tech dragnet, but a terrible way to comply with the state constitution.",
+      "plain_english": "A court has determined that the automated license plate reader cameras used in Pennsylvania likely violate state laws regarding illegal surveillance.",
+      "source_url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
     }
   ]
 }
