@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Sunday, December 20, 2026",
-    "scene_summary": "We're hacking together miracles with five-dollar chips while the corporate giants are busy building expensive ways to lose our data.",
-    "ratio_statement": "4:6"
+    "date": "Tuesday, December 22, 2026",
+    "scene_summary": "We are building a digital future that is essentially a house of cards with an automated RCE vulnerability.",
+    "ratio_statement": "3:7"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "manifold.security",
-      "headline": "Chicane is the digital version of putting a fake wallet on the sidewalk",
-      "summary": "Manifold just open-sourced a tool that creates fake web assets to lure and confuse automated AI scrapers and attackers. It's essentially a honeypot for bots, proving that the best defense against AI is just gaslighting it.",
-      "plain_english": "Manifold has released an open-source tool called Chicane that creates deceptive web decoys to confuse and block AI-driven cyberattacks.",
-      "source_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+      "domain": "openwrt.org",
+      "headline": "OpenWrt just patched a bug that was basically a 'come on in' sign for hackers.",
+      "summary": "Updating your router firmware is the digital equivalent of doing your taxes, but this critical patch ensures your home network isn't a public park for bad actors. It's the one time you definitely want to stop procrastinating and actually click the update button.",
+      "plain_english": "The OpenWrt project has released a security update to fix a critical vulnerability in its router software.",
+      "source_url": "https://lwn.net/Articles/1115634/"
     },
     {
       "id": 2,
-      "domain": "amd.com",
-      "headline": "AMD's Venice SoC is basically a masterclass in data traffic management.",
-      "summary": "AMD is moving data around the chip like a professional city planner trying to fix rush hour traffic. It turns out that when you stop your data from constantly hitting red lights, your performance actually goes up.",
-      "plain_english": "AMD has developed a new system-on-a-chip architecture that improves how data is routed and processed to increase efficiency.",
-      "source_url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+      "domain": "mistral.ai",
+      "headline": "Mistral is giving scientists the keys to the castle",
+      "summary": "Mistral is releasing their frontier models to researchers so they can finally stop guessing how the black box works. It's basically like letting the class nerds peek at the teacher's answer key before the final exam.",
+      "plain_english": "Mistral AI has released its high-performance artificial intelligence models to the scientific community for academic research and study.",
+      "source_url": "https://mistral.ai/news/mistral-discovery/"
     },
     {
       "id": 3,
-      "domain": "espressif.com",
-      "headline": "Someone turned a $5 ESP32 into a DECT base station just because they could.",
-      "summary": "This developer decided that expensive specialized hardware is for people who don't enjoy spending their entire weekend debugging radio signals. It is the ultimate flex to turn a generic microcontroller into a phone system that probably costs less than your lunch.",
-      "plain_english": "A developer created software that allows a low-cost ESP32 microcontroller to function as a DECT wireless telephone base station without needing dedicated radio hardware.",
-      "source_url": "https://github.com/gianklug/esp-dect"
-    },
-    {
-      "id": 4,
-      "domain": "typescriptlang.org",
-      "headline": "TypeScript is finally making sense of your messy JSON data",
-      "summary": "The new Content Mapper API aims to fix the headache of manually validating external data structures. It's essentially a way to stop writing redundant 'if-this-exists' checks that make your code look like a frantic safety drill.",
-      "plain_english": "TypeScript has introduced a new feature that simplifies the process of mapping and validating external data formats within a codebase.",
-      "source_url": "https://colinhacks.com/essays/typescript-content-mappers"
+      "domain": "iacr.org",
+      "headline": "Cryptographers are finally setting boundaries with their AI research assistant",
+      "summary": "The world's top cryptographers are formalizing their relationship with AI because they know that letting a hallucinating model write math proofs is a recipe for disaster. It's like trusting a group project partner who is great at talking but terrible at double-checking their work.",
+      "plain_english": "The International Association for Cryptologic Research has issued new guidelines regarding the use of artificial intelligence in academic research to maintain the integrity of cryptographic studies.",
+      "source_url": "https://iacr.org/policy/ai_statement.html"
     }
   ],
   "cooked": [
     {
+      "id": 4,
+      "domain": "cursor.com",
+      "headline": "Your AI editor now supports zero-click remote code execution",
+      "summary": "These AI IDEs were designed to help you write code faster, but they accidentally added a feature that lets hackers execute commands just by you looking at a folder. It turns out the only thing more dangerous than a hallucinating AI is one that gives root access to your machine for free.",
+      "plain_english": "Several AI-powered code editors have a security vulnerability that allows an attacker to run unauthorized commands on a user's computer simply by having the user open a specific folder.",
+      "source_url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+    },
+    {
       "id": 5,
-      "domain": "google.com",
-      "headline": "When the lead researcher warns of an AI Chernobyl, it's time to check the reactor's exit sign.",
-      "summary": "A top Google researcher quit because they think we are speedrunning a catastrophe, which is a pretty loud way to say the sprint planning is going poorly. It's hard to stay focused on shipping features when your lead scientist is basically checking for radiation leaks in the server room.",
-      "plain_english": "A senior artificial intelligence researcher has resigned from Google, citing concerns that the current rapid development of AI systems could lead to catastrophic risks.",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      "domain": "meta.com",
+      "headline": "Meta allegedly speedrunning the world's largest book piracy operation",
+      "summary": "Meta reportedly used thousands of AWS servers to seed 82 terabytes of pirated books for their AI training sets. It is truly the ultimate 'I forgot my homework' move to just download the entire library and hope the teacher doesn't notice the massive file transfer.",
+      "plain_english": "A lawsuit claims that Meta used a massive network of servers to download and distribute millions of copyrighted books from an illegal piracy website to train its artificial intelligence models.",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
     },
     {
       "id": 6,
-      "domain": "zoom.us",
-      "headline": "Zoom's custom video codec is the gift that keeps on giving, if your gift is a remote code execution.",
-      "summary": "Someone found a zero-day exploit in Zoom's custom codec, proving once again that rolling your own crypto or compression logic is a great way to invite strangers into your kernel. You really have to admire the commitment to building a proprietary black box that doubles as a back door for anyone with a debugger.",
-      "plain_english": "A security researcher discovered a critical vulnerability in the software Zoom uses to process video, which could allow a malicious actor to gain unauthorized control over a user's computer.",
-      "source_url": "https://mrbruh.com/zoom/#exploitation"
+      "domain": "cgd.pt",
+      "headline": "Portugal's largest bank just went 'offline' in the most literal sense possible.",
+      "summary": "The bank took its entire web presence down to fend off a cyberattack, which is the corporate equivalent of pulling the fire alarm because you saw a spider. It turns out that when you turn off the internet to stay safe, you also accidentally turn off the bank.",
+      "plain_english": "Portugal's largest bank shut down its website and mobile application in response to a cyberattack.",
+      "source_url": "https://www.cgd.pt/"
     },
     {
       "id": 7,
-      "domain": "google.com",
-      "headline": "Google is now gatekeeping the 'Search' part of Search",
-      "summary": "Google decided that seeing more than a handful of results is a premium privilege reserved for logged-in users. It's a bold strategy to turn the world's most useful index into a gated community nobody asked to join.",
-      "plain_english": "Google now requires users to be signed into an account to view extensive search result pages.",
-      "source_url": "https://www.androidauthority.com/google-search-account-comment-3747661/"
+      "domain": "suntory.com",
+      "headline": "Suntory's supply chain just hit a 'read-only' mode that nobody asked for.",
+      "summary": "A cyberattack forced the beverage giant to stop all shipments, proving that even the biggest companies are just one SQL injection away from a forced company-wide holiday. Nothing ruins a business model quite like realizing your logistics software has been promoted to a digital paperweight.",
+      "plain_english": "A cyberattack has caused the Japanese beverage company Suntory to pause all shipments of food and alcohol products.",
+      "source_url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/"
     },
     {
       "id": 8,
-      "domain": "hsbc.com",
-      "headline": "HSBC is playing 'The Floor is Lava' with your AI tools",
-      "summary": "HSBC is blocking customers from linking their bank accounts to AI tools because apparently, your LLM doesn't need to know your overdraft status. It turns out that giving an AI access to your finances is the digital equivalent of handing your wallet to a toddler and asking them to invest it.",
-      "plain_english": "HSBC has restricted the ability for customers to connect their bank accounts to third-party artificial intelligence services.",
-      "source_url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf"
+      "domain": "asml.com",
+      "headline": "ASML is getting caught in the middle of a geopolitical staring contest.",
+      "summary": "ASML builds the machines that print the future of computing, but now they have to navigate the Match Act like they're walking through a minefield in a tuxedo. It turns out that when you own the monopoly on high-end chip tech, every politician on the planet wants to be your new best friend.",
+      "plain_english": "ASML has released a public statement regarding the potential impact of the Match Act on its semiconductor manufacturing equipment business.",
+      "source_url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
     },
     {
       "id": 9,
-      "domain": "signal.org",
-      "headline": "Signal's 'Delete' button is just a suggestion",
-      "summary": "Signal Desktop keeps contact info even after you wipe your chat history, which is a bold interpretation of 'privacy.' It seems the app treats your data like that one friend who promises they've moved on but still checks your Instagram stories. More details in the original article.",
-      "plain_english": "The Signal desktop application continues to store contact information on a user's device even after the associated chat history has been deleted.",
-      "source_url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
+      "domain": "ice.gov",
+      "headline": "ICE is turning the entire highway system into a surveillance sensor",
+      "summary": "The government is building a real-time tracking network that turns every license plate scan into a permanent digital paper trail. It's the ultimate 'I know what you did last summer' upgrade for the DMV.",
+      "plain_english": "The U.S.",
+      "source_url": "https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html"
     },
     {
       "id": 10,
-      "domain": "flocksafety.com",
-      "headline": "Pennsylvania thinks your neighborhood surveillance system is a bit extra",
-      "summary": "State laws against privacy invasion are finally catching up to the fact that we've turned every street corner into a digital police blotter. It turns out that tracking every driver's movement is a great way to build a high-tech dragnet, but a terrible way to comply with the state constitution.",
-      "plain_english": "A court has determined that the automated license plate reader cameras used in Pennsylvania likely violate state laws regarding illegal surveillance.",
-      "source_url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
+      "domain": "hhs.gov",
+      "headline": "Hospitals are speedrunning the 'automated bureaucracy' boss fight",
+      "summary": "Hospitals are replacing overworked staff with AI that supposedly saves time, but nurses say it just creates more paperwork to fix the machine's mistakes. It turns out that when you automate a bottleneck, you don't get efficiency; you just get a faster way to generate tickets for IT support.",
+      "plain_english": "Nurses report that new artificial intelligence systems in hospitals are increasing their workload and creating more administrative tasks rather than reducing them.",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns"
     }
   ]
 }
