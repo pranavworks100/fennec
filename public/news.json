@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Wednesday, December 23, 2026",
-    "scene_summary": "We are currently in a race to build the world's most advanced hallucination engine while our existing infrastructure quietly burns to the ground.",
-    "ratio_statement": "6:4"
+    "date": "Thursday, December 24, 2026",
+    "scene_summary": "We are currently building the future with one hand and frantically deleting our own support tickets with the other.",
+    "ratio_statement": "5:5"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "google.com",
-      "headline": "Google is back in the AI arms race, at least until next week",
-      "summary": "Google has finally pushed Gemini back to the front of the pack, proving that their engineering team is great at playing catch-up. Being the smartest model in the world currently has the shelf life of a carton of milk sitting on a hot radiator.",
-      "plain_english": "Google has released updates to its Gemini artificial intelligence models to improve their performance and regain a competitive position in the industry.",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+      "domain": "nvidia.com",
+      "headline": "Nvidia decides being the world's GPU dealer isn't enough",
+      "summary": "Nvidia is pivoting to build their own frontier AI models, because why just sell the shovels for the gold rush when you can also own the mine? It's the corporate equivalent of a hardware store owner deciding they're actually a professional construction company now.",
+      "plain_english": "Nvidia has announced that it will begin developing and releasing its own advanced artificial intelligence models in addition to its hardware business.",
+      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     {
       "id": 2,
-      "domain": "mistral.ai",
-      "headline": "Mistral's new $1.8k 'Vibe' tier is for when your budget is as large as your ego",
-      "summary": "Mistral is leaning into the 'vibes-based' development movement by charging nearly two grand for a tier that sounds suspiciously like a vibe check. It is the perfect plan for founders who want to tell investors they are using enterprise-grade AI while their actual infrastructure is held together by hope.",
-      "plain_english": "Mistral has introduced a new high-end service tier priced at $1,800 that focuses on advanced AI performance capabilities.",
-      "source_url": "https://mistral.ai/pricing/"
+      "domain": "dea.gov",
+      "headline": "Telehealth just unlocked the ability to speedrun your pharmacy pickup",
+      "summary": "The DEA is permanently allowing controlled substances to be prescribed via telehealth, effectively moving your doctor's office into your browser. It's a great update for accessibility, though it does remove the last remaining excuse for why you're late to your morning standup.",
+      "plain_english": "The U.S.",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
     },
     {
       "id": 3,
-      "domain": "zai.org",
-      "headline": "GLM-5.4 just dropped, because your local LLM collection wasn't bloated enough already.",
-      "summary": "The weights for GLM-5.4 are now public, giving us another massive model to download and immediately forget to fine-tune. It's the digital equivalent of buying a treadmill that will eventually just become a very expensive clothes rack.",
-      "plain_english": "A new open-source artificial intelligence model has been released for public download.",
-      "source_url": "https://huggingface.co/zai-org/GLM-5.4"
+      "domain": "anthropic.com",
+      "headline": "Anthropic is building a shadow company where the employees never sleep",
+      "summary": "Anthropic is deploying swarms of AI agents to handle complex workflows, essentially automating the entire corporate org chart. It's the ultimate group project where you hope the AI doesn't decide to 'quiet quit' after the first sprint.",
+      "plain_english": "Anthropic is developing systems that allow AI agents to independently perform tasks and work together to complete complex business processes.",
+      "source_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
     },
     {
       "id": 4,
-      "domain": "github.com",
-      "headline": "Inferrax is squeezing a 95B model into 23GB, which is basically the AI version of Tetris.",
-      "summary": "This engine manages to cram a massive model into memory that usually only fits a fraction of that size. It's like watching someone pack an entire apartment into a carry-on suitcase just to prove they can.",
-      "plain_english": "A new software tool allows large artificial intelligence models to run efficiently on hardware with limited memory.",
-      "source_url": "https://github.com/erfanzar/inferrex"
+      "domain": "perplexity.ai",
+      "headline": "Perplexity is now trying to be the search engine for your technical debt",
+      "summary": "Perplexity launched a specialized engineering mode to help you find answers without leaving your IDE. It is basically a senior engineer that never complains when you ask the same question for the third time today.",
+      "plain_english": "Perplexity has released a new search feature specifically designed to help software engineers find technical documentation and programming information.",
+      "source_url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
     },
     {
       "id": 5,
-      "domain": "getutm.app",
-      "headline": "UTM 5 lets you destroy your VMs with a single click",
-      "summary": "UTM now supports snapshots and disposable VMs, finally giving you a safe place to run that sketchy installer you were too afraid to open. It's like having a dedicated 'undo' button for your entire operating system.",
-      "plain_english": "UTM has released a software update that allows users to save the state of their virtual computers and easily discard changes made during a session.",
-      "source_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
-    },
-    {
-      "id": 6,
-      "domain": "tellviolet.com",
-      "headline": "VioletOS is building a phone for people who don't trust their own hardware",
-      "summary": "VioletOS is using the seL4 microkernel to build a smartphone OS that prioritizes security above all else. It's the perfect choice for anyone who wants their phone to be as paranoid as they are.",
-      "plain_english": "VioletOS is a mobile operating system developed using the highly secure seL4 microkernel architecture.",
-      "source_url": "https://tellviolet.com/"
+      "domain": "e2b.dev",
+      "headline": "Choosing between Firecracker and gVisor is the new 'tabs vs spaces'",
+      "summary": "Deciding how to sandbox your AI agents is the modern way to spend three days optimizing infrastructure that nobody will ever actually see. It is the perfect technical rabbit hole for when you need to feel busy without shipping a single feature.",
+      "plain_english": "This article compares two different virtualization technologies, Firecracker and gVisor, specifically for the purpose of safely running AI agents in isolated environments.",
+      "source_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
     }
   ],
   "cooked": [
     {
+      "id": 6,
+      "domain": "meta.com",
+      "headline": "Meta's smart glasses just got a timeout in the Netherlands",
+      "summary": "A Dutch judge decided Meta's glasses are a privacy nightmare, effectively turning them into very expensive, non-functional eyewear. It turns out that when your product is basically a surveillance camera for your face, the local authorities eventually decide you're overstaying your welcome.",
+      "plain_english": "A court in the Netherlands has banned the sale and use of Meta's smart glasses due to privacy concerns regarding how they record people.",
+      "source_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+    },
+    {
       "id": 7,
-      "domain": "forgejo.org",
-      "headline": "Forgejo gets a reminder that project contributors are human",
-      "summary": "A disgruntled contributor managed to compromise the Forgejo source repository, proving that your biggest security vulnerability isn't a zero-day exploit but a bad mood. It's the open-source equivalent of a coworker leaving with the office keys because they didn't like the coffee selection.",
-      "plain_english": "A former contributor to the Forgejo software project gained unauthorized access to its source code repository.",
-      "source_url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
+      "domain": "samsung.com",
+      "headline": "Samsung decides your smart light switch needs a subscription",
+      "summary": "Samsung is locking SmartThings API access behind a paywall, turning your own home automation into a recurring bill. It turns out the 'smart' in smart home was just code for 'subscription-based'.",
+      "plain_english": "Samsung is now charging users a fee to access the software interface that allows third-party applications to control their smart home devices.",
+      "source_url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
     },
     {
       "id": 8,
-      "domain": "cloudflare.com",
-      "headline": "Cloudflare's AI privacy promise just entered the witness protection program",
-      "summary": "Cloudflare quietly scrubbed the line promising they don't train AI on your data, which is a bold way to signal that the training set needed more seasoning. It's like a restaurant taking the 'we don't use MSG' sign off the window right before they dump a bucket of it into the soup.",
-      "plain_english": "Cloudflare removed a statement from its website that previously guaranteed they would not use customer data to train artificial intelligence models.",
-      "source_url": "https://news.ycombinator.com/item?id=51016411"
+      "domain": "vultr.com",
+      "headline": "Vultr support has officially entered the witness protection program",
+      "summary": "Users have been dealing with server outages for three days while the support team remains completely unreachable. It is the hosting equivalent of a landlord changing the locks and moving to a different country.",
+      "plain_english": "Vultr customers are experiencing extended server downtime and are unable to get assistance from the company's customer support department.",
+      "source_url": "https://news.ycombinator.com/item?id=51031812"
     },
     {
       "id": 9,
-      "domain": "3.org",
-      "headline": "Your browser is leaking your private data just by loading a JPEG",
-      "summary": "It turns out that images can act as tracking beacons that reveal your private browsing history to third parties. It is essentially the digital equivalent of a photo that whispers your home address to everyone who walks past it on the wall.",
-      "plain_english": "A vulnerability in how web browsers handle images allows websites to identify users and track their activity across different sites.",
-      "source_url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information"
+      "domain": "spacex.com",
+      "headline": "SpaceX is treating their employees like prototype rockets that don't need maintenance.",
+      "summary": "The company aiming to colonize Mars apparently hasn't figured out how to sustain life on Earth for its own engineers. It turns out that when you treat human capital like a disposable propellant, the system eventually hits a critical failure.",
+      "plain_english": "A SpaceX employee died after working excessive hours and being denied medical leave.",
+      "source_url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169"
     },
     {
       "id": 10,
-      "domain": "anthropic.com",
-      "headline": "Claude 5.6 now charges you a convenience fee to hallucinate garbage",
-      "summary": "Anthropic has decided that guaranteed JSON output is a luxury feature, so now you pay for the privilege of receiving broken syntax. It is the digital equivalent of a waiter charging you full price for a meal they dropped on the floor.",
-      "plain_english": "Anthropic has removed the feature that ensures the AI returns data in a consistent format and now charges users even when the system fails to produce the requested output.",
-      "source_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+      "domain": "dns-providers.com",
+      "headline": "French courts think the internet is a library where you can just remove the index.",
+      "summary": "France is forcing DNS providers to act as the world's most ineffective bouncer by blocking access to a data visualization site. It's a bold strategy to stop information flow, assuming everyone collectively forgets that VPNs and custom DNS settings exist.",
+      "plain_english": "A French court has ordered public DNS providers to block access to a specific website that displays data visualizations.",
+      "source_url": "https://mafrance.app/jugementOVMF.pdf"
     }
   ]
 }
