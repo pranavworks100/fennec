@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Thursday, December 24, 2026",
-    "scene_summary": "We are currently building the future with one hand and frantically deleting our own support tickets with the other.",
-    "ratio_statement": "5:5"
+    "date": "Friday, December 25, 2026",
+    "scene_summary": "We are currently living in a world where the infrastructure that secures our data is about as reliable as a late-night KFC run.",
+    "ratio_statement": "3:7"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "nvidia.com",
-      "headline": "Nvidia decides being the world's GPU dealer isn't enough",
-      "summary": "Nvidia is pivoting to build their own frontier AI models, because why just sell the shovels for the gold rush when you can also own the mine? It's the corporate equivalent of a hardware store owner deciding they're actually a professional construction company now.",
-      "plain_english": "Nvidia has announced that it will begin developing and releasing its own advanced artificial intelligence models in addition to its hardware business.",
-      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      "domain": "apple.com",
+      "headline": "AirDrop is now a zero-click masterclass in why TLS shouldn't be trusted blindly",
+      "summary": "Researchers found a way to trigger a full chain exploit via a TLS bug, turning your phone's 'convenience' feature into a potential open door for strangers. It turns out that 'Apple magic' is just high-stakes networking code that sometimes forgets to check its homework.",
+      "plain_english": "Security researchers discovered a method to compromise Apple devices using AirDrop by exploiting a vulnerability in the TLS protocol.",
+      "source_url": "https://calif.io/research/airdrop"
     },
     {
       "id": 2,
-      "domain": "dea.gov",
-      "headline": "Telehealth just unlocked the ability to speedrun your pharmacy pickup",
-      "summary": "The DEA is permanently allowing controlled substances to be prescribed via telehealth, effectively moving your doctor's office into your browser. It's a great update for accessibility, though it does remove the last remaining excuse for why you're late to your morning standup.",
-      "plain_english": "The U.S.",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
+      "domain": "openai.com",
+      "headline": "A US Senator is trying to stop tech giants from playing 'don't tell' with whistleblowers",
+      "summary": "A senator is reminding the biggest tech companies on the planet that firing people for speaking up is actually illegal, not just a standard HR strategy. It's a bold move to suggest that 'moving fast and breaking things' shouldn't include breaking the law regarding employee rights.",
+      "plain_english": "A United States senator has formally warned several major technology companies against retaliating against employees who report internal misconduct.",
+      "source_url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
     },
     {
       "id": 3,
-      "domain": "anthropic.com",
-      "headline": "Anthropic is building a shadow company where the employees never sleep",
-      "summary": "Anthropic is deploying swarms of AI agents to handle complex workflows, essentially automating the entire corporate org chart. It's the ultimate group project where you hope the AI doesn't decide to 'quiet quit' after the first sprint.",
-      "plain_english": "Anthropic is developing systems that allow AI agents to independently perform tasks and work together to complete complex business processes.",
-      "source_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
-    },
-    {
-      "id": 4,
-      "domain": "perplexity.ai",
-      "headline": "Perplexity is now trying to be the search engine for your technical debt",
-      "summary": "Perplexity launched a specialized engineering mode to help you find answers without leaving your IDE. It is basically a senior engineer that never complains when you ask the same question for the third time today.",
-      "plain_english": "Perplexity has released a new search feature specifically designed to help software engineers find technical documentation and programming information.",
-      "source_url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
-    },
-    {
-      "id": 5,
-      "domain": "e2b.dev",
-      "headline": "Choosing between Firecracker and gVisor is the new 'tabs vs spaces'",
-      "summary": "Deciding how to sandbox your AI agents is the modern way to spend three days optimizing infrastructure that nobody will ever actually see. It is the perfect technical rabbit hole for when you need to feel busy without shipping a single feature.",
-      "plain_english": "This article compares two different virtualization technologies, Firecracker and gVisor, specifically for the purpose of safely running AI agents in isolated environments.",
-      "source_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+      "domain": "microsoft.com",
+      "headline": "Windows 11 is finally learning how to talk to SSDs properly",
+      "summary": "Microsoft is introducing a native NVMe driver that actually lets your hardware do its job without the OS getting in the way. It's comforting to know that even after years of updates, Windows is still finding new ways to stop slowing your PC down to a crawl.",
+      "plain_english": "Microsoft is updating Windows 11 with a new storage driver that improves solid-state drive performance and lowers processor usage.",
+      "source_url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
     }
   ],
   "cooked": [
     {
+      "id": 4,
+      "domain": "anacron.sourceforge.net",
+      "headline": "The system scheduler that runs tasks while you sleep has been pulling an all-nighter for the hackers.",
+      "summary": "Anacron has been harboring a backdoor for over a year, proving that even the most boring, invisible background processes aren't safe from unwanted guests. It is the digital equivalent of finding out your alarm clock has been secretly reporting your wake-up times to a stranger.",
+      "plain_english": "A security vulnerability was discovered in the Anacron software that has allowed unauthorized access to systems since December 2025.",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "id": 5,
+      "domain": "anacron.sourceforge.net",
+      "headline": "Anacron is officially the 'I promise I'll fix it' project of the security world.",
+      "summary": "Now that the backdoor is public, everyone is scrambling to figure out how to patch a tool that basically runs on legacy vibes and prayer. It is like realizing the foundation of your house is made of cardboard right as the storm hits.",
+      "plain_english": "Security experts are discussing the necessary steps to secure systems after a long-standing vulnerability was identified in the Anacron scheduler.",
+      "source_url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+    },
+    {
       "id": 6,
-      "domain": "meta.com",
-      "headline": "Meta's smart glasses just got a timeout in the Netherlands",
-      "summary": "A Dutch judge decided Meta's glasses are a privacy nightmare, effectively turning them into very expensive, non-functional eyewear. It turns out that when your product is basically a surveillance camera for your face, the local authorities eventually decide you're overstaying your welcome.",
-      "plain_english": "A court in the Netherlands has banned the sale and use of Meta's smart glasses due to privacy concerns regarding how they record people.",
-      "source_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+      "domain": "coinbase.com",
+      "headline": "Coinbase just learned that 'self-custody' isn't just for the users",
+      "summary": "Coinbase lost over $80 million in a corporate hack, proving that even the biggest exchanges are just giant honeypots waiting for a misconfiguration. It turns out that securing your own digital vault is slightly harder than just telling your customers to use 2FA.",
+      "plain_english": "Coinbase experienced a security breach that resulted in the theft of more than 80 million dollars in company funds.",
+      "source_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
     },
     {
       "id": 7,
-      "domain": "samsung.com",
-      "headline": "Samsung decides your smart light switch needs a subscription",
-      "summary": "Samsung is locking SmartThings API access behind a paywall, turning your own home automation into a recurring bill. It turns out the 'smart' in smart home was just code for 'subscription-based'.",
-      "plain_english": "Samsung is now charging users a fee to access the software interface that allows third-party applications to control their smart home devices.",
-      "source_url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
+      "domain": "kfc.co.jp",
+      "headline": "KFC Japan's app breach proves your fried chicken obsession is now a security risk",
+      "summary": "Nearly 18 million KFC Japan accounts were exposed, which is a lot of data for a company whose main job is just frying chicken. At least the hackers now know exactly who is ordering the extra-crispy bucket at 2:00 AM.",
+      "plain_english": "A data breach at KFC Japan resulted in the unauthorized exposure of personal information belonging to approximately 17.45 million app users.",
+      "source_url": "https://japan.kfc.co.jp/news_release/8208"
     },
     {
       "id": 8,
-      "domain": "vultr.com",
-      "headline": "Vultr support has officially entered the witness protection program",
-      "summary": "Users have been dealing with server outages for three days while the support team remains completely unreachable. It is the hosting equivalent of a landlord changing the locks and moving to a different country.",
-      "plain_english": "Vultr customers are experiencing extended server downtime and are unable to get assistance from the company's customer support department.",
-      "source_url": "https://news.ycombinator.com/item?id=51031812"
+      "domain": "zerotier.com",
+      "headline": "Zerotier just got the 'we're looking into it' holiday email",
+      "summary": "Zerotier suffered a security breach, proving that even the tools designed to keep your network private aren't immune to a little public exposure. It's the digital equivalent of finding out your 'private' group chat has been leaked to the entire office.",
+      "plain_english": "Zerotier experienced a data security incident that resulted in unauthorized access to some of its systems.",
+      "source_url": "https://status.zerotier.com/posts/details/PEAUZTB"
     },
     {
       "id": 9,
-      "domain": "spacex.com",
-      "headline": "SpaceX is treating their employees like prototype rockets that don't need maintenance.",
-      "summary": "The company aiming to colonize Mars apparently hasn't figured out how to sustain life on Earth for its own engineers. It turns out that when you treat human capital like a disposable propellant, the system eventually hits a critical failure.",
-      "plain_english": "A SpaceX employee died after working excessive hours and being denied medical leave.",
-      "source_url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169"
+      "domain": "antai.gouv.fr",
+      "headline": "France just disabled their own fine payment system for being too hackable",
+      "summary": "The French government had to pull the plug on their online fine portal because it turned out to be as secure as a screen door on a submarine. Nothing says 'bureaucracy' quite like the agency that demands your money being unable to accept it because they forgot to lock the front door.",
+      "plain_english": "The French government suspended its online traffic fine payment website following a security breach that compromised the system.",
+      "source_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
     },
     {
       "id": 10,
-      "domain": "dns-providers.com",
-      "headline": "French courts think the internet is a library where you can just remove the index.",
-      "summary": "France is forcing DNS providers to act as the world's most ineffective bouncer by blocking access to a data visualization site. It's a bold strategy to stop information flow, assuming everyone collectively forgets that VPNs and custom DNS settings exist.",
-      "plain_english": "A French court has ordered public DNS providers to block access to a specific website that displays data visualizations.",
-      "source_url": "https://mafrance.app/jugementOVMF.pdf"
+      "domain": "oracle.com",
+      "headline": "Oracle's cloud division is speedrunning employee burnout",
+      "summary": "Oracle is pushing 100-hour work weeks to compete in the cloud, which is a bold strategy if your goal is to have zero engineers left by next quarter. It turns out that 'cloud-native' infrastructure is hard to build when your entire team has collectively resigned to become goat farmers.",
+      "plain_english": "Oracle's cloud division is facing high turnover and employee dissatisfaction due to extreme overtime requirements.",
+      "source_url": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7"
     }
   ]
 }
