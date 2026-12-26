@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Friday, December 25, 2026",
-    "scene_summary": "We are currently living in a world where the infrastructure that secures our data is about as reliable as a late-night KFC run.",
-    "ratio_statement": "3:7"
+    "date": "Saturday, December 26, 2026",
+    "scene_summary": "We've finally achieved the dream of running state-of-the-art models locally, just in time for them to start annoying us while we drive.",
+    "ratio_statement": "4:6"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "apple.com",
-      "headline": "AirDrop is now a zero-click masterclass in why TLS shouldn't be trusted blindly",
-      "summary": "Researchers found a way to trigger a full chain exploit via a TLS bug, turning your phone's 'convenience' feature into a potential open door for strangers. It turns out that 'Apple magic' is just high-stakes networking code that sometimes forgets to check its homework.",
-      "plain_english": "Security researchers discovered a method to compromise Apple devices using AirDrop by exploiting a vulnerability in the TLS protocol.",
-      "source_url": "https://calif.io/research/airdrop"
+      "domain": "github.com",
+      "headline": "A 72.9M parameter model that thinks it's a giant",
+      "summary": "This model is tiny enough to run on a laptop but claims to have frontier-level reasoning capabilities. It's essentially the overachieving student who gets an A on the final after only showing up to class twice.",
+      "plain_english": "A new, highly efficient artificial intelligence model has been released that performs as well as much larger systems.",
+      "source_url": "https://github.com/CyberTofue/Superintelligence-1"
     },
     {
       "id": 2,
-      "domain": "openai.com",
-      "headline": "A US Senator is trying to stop tech giants from playing 'don't tell' with whistleblowers",
-      "summary": "A senator is reminding the biggest tech companies on the planet that firing people for speaking up is actually illegal, not just a standard HR strategy. It's a bold move to suggest that 'moving fast and breaking things' shouldn't include breaking the law regarding employee rights.",
-      "plain_english": "A United States senator has formally warned several major technology companies against retaliating against employees who report internal misconduct.",
-      "source_url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
+      "domain": "anthropic.com",
+      "headline": "Being the world's best AI has the shelf life of a carton of milk",
+      "summary": "Claude Opus 5.6 has officially taken the top spot on the leaderboard, proving once again that the 'best model in the world' title expires every three weeks. It's a great win for Anthropic, right up until the next release makes this one look like a calculator.",
+      "plain_english": "The Claude Opus 5.6 artificial intelligence model is now ranked as the highest-performing model on the Artificial Analysis index.",
+      "source_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
     },
     {
       "id": 3,
-      "domain": "microsoft.com",
-      "headline": "Windows 11 is finally learning how to talk to SSDs properly",
-      "summary": "Microsoft is introducing a native NVMe driver that actually lets your hardware do its job without the OS getting in the way. It's comforting to know that even after years of updates, Windows is still finding new ways to stop slowing your PC down to a crawl.",
-      "plain_english": "Microsoft is updating Windows 11 with a new storage driver that improves solid-state drive performance and lowers processor usage.",
-      "source_url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      "domain": "epoch.ai",
+      "headline": "State-of-the-art AI now fits on your laptop, only 11 months after it was cool.",
+      "summary": "Frontier-grade AI models have finally shrunk down to laptop size, meaning you can now run world-class intelligence locally. It's like waiting for a game to go on sale only to realize your hardware is already obsolete by the time it hits the bargain bin.",
+      "plain_english": "High-performance artificial intelligence models are now efficient enough to run on standard laptop computers.",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "id": 4,
+      "domain": "asminternational.org",
+      "headline": "Copper is getting dumped for Niobium Phosphide in the ultimate tech upgrade.",
+      "summary": "Researchers found that Niobium Phosphide wires outperform copper, potentially ending copper's long reign as the king of computer chips. It's the hardware equivalent of finally upgrading your crusty old chair to one that doesn't scream every time you shift your weight.",
+      "plain_english": "Scientists have discovered that thin wires made from niobium phosphide conduct electricity more efficiently than copper in computer processors.",
+      "source_url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
     }
   ],
   "cooked": [
     {
-      "id": 4,
-      "domain": "anacron.sourceforge.net",
-      "headline": "The system scheduler that runs tasks while you sleep has been pulling an all-nighter for the hackers.",
-      "summary": "Anacron has been harboring a backdoor for over a year, proving that even the most boring, invisible background processes aren't safe from unwanted guests. It is the digital equivalent of finding out your alarm clock has been secretly reporting your wake-up times to a stranger.",
-      "plain_english": "A security vulnerability was discovered in the Anacron software that has allowed unauthorized access to systems since December 2025.",
-      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-    },
-    {
       "id": 5,
-      "domain": "anacron.sourceforge.net",
-      "headline": "Anacron is officially the 'I promise I'll fix it' project of the security world.",
-      "summary": "Now that the backdoor is public, everyone is scrambling to figure out how to patch a tool that basically runs on legacy vibes and prayer. It is like realizing the foundation of your house is made of cardboard right as the storm hits.",
-      "plain_english": "Security experts are discussing the necessary steps to secure systems after a long-standing vulnerability was identified in the Anacron scheduler.",
-      "source_url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+      "domain": "gem.com",
+      "headline": "Gem is currently finding out that 'security incident' is a very polite way to say 'we're having a bad day'",
+      "summary": "Gem announced a security incident, which is the tech equivalent of showing up to a meeting and realizing you forgot your pants. At least they're being transparent, even if the transparency is just a status page screaming into the void.",
+      "plain_english": "The Gem platform is investigating a security issue that has affected its services.",
+      "source_url": "https://status.gem.com"
     },
     {
       "id": 6,
-      "domain": "coinbase.com",
-      "headline": "Coinbase just learned that 'self-custody' isn't just for the users",
-      "summary": "Coinbase lost over $80 million in a corporate hack, proving that even the biggest exchanges are just giant honeypots waiting for a misconfiguration. It turns out that securing your own digital vault is slightly harder than just telling your customers to use 2FA.",
-      "plain_english": "Coinbase experienced a security breach that resulted in the theft of more than 80 million dollars in company funds.",
-      "source_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+      "domain": "blackboard.com",
+      "headline": "Blackboard is down, so consider this the ultimate digital snow day for students everywhere",
+      "summary": "Blackboard suffered a security incident, effectively granting students a temporary reprieve from their looming assignment deadlines. It's the rare kind of system failure that actually makes the end-user celebrate rather than panic.",
+      "plain_english": "Blackboard is experiencing a global service outage due to a security incident.",
+      "source_url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
     },
     {
       "id": 7,
-      "domain": "kfc.co.jp",
-      "headline": "KFC Japan's app breach proves your fried chicken obsession is now a security risk",
-      "summary": "Nearly 18 million KFC Japan accounts were exposed, which is a lot of data for a company whose main job is just frying chicken. At least the hackers now know exactly who is ordering the extra-crispy bucket at 2:00 AM.",
-      "plain_english": "A data breach at KFC Japan resulted in the unauthorized exposure of personal information belonging to approximately 17.45 million app users.",
-      "source_url": "https://japan.kfc.co.jp/news_release/8208"
+      "domain": "anthropic.com",
+      "headline": "Anthropic's new model is so obsessed with guardrails it's basically a hall monitor",
+      "summary": "Anthropic's latest model is so terrified of breaking rules that it treats every prompt like a potential crime scene. It's the AI equivalent of that one group project member who spends three hours debating the formatting instead of writing the code.",
+      "plain_english": "Anthropic employees have confirmed that the Opus 5.6 AI model is overly restrictive and frequently refuses to process requests due to its strict safety settings.",
+      "source_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
     },
     {
       "id": 8,
-      "domain": "zerotier.com",
-      "headline": "Zerotier just got the 'we're looking into it' holiday email",
-      "summary": "Zerotier suffered a security breach, proving that even the tools designed to keep your network private aren't immune to a little public exposure. It's the digital equivalent of finding out your 'private' group chat has been leaked to the entire office.",
-      "plain_english": "Zerotier experienced a data security incident that resulted in unauthorized access to some of its systems.",
-      "source_url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      "domain": "blizzard.com",
+      "headline": "StarCraft 2 map publishing is down because someone tried to turn it into a malware delivery system",
+      "summary": "Blizzard had to kill the map publishing feature because people were using it to distribute WannaCry, which is a wild way to lose a game. It turns out that 'Custom Games' is a lot less fun when the custom part is a ransomware payload.",
+      "plain_english": "Blizzard has temporarily disabled the ability to publish custom maps in StarCraft 2 to prevent the spread of computer viruses.",
+      "source_url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
     },
     {
       "id": 9,
-      "domain": "antai.gouv.fr",
-      "headline": "France just disabled their own fine payment system for being too hackable",
-      "summary": "The French government had to pull the plug on their online fine portal because it turned out to be as secure as a screen door on a submarine. Nothing says 'bureaucracy' quite like the agency that demands your money being unable to accept it because they forgot to lock the front door.",
-      "plain_english": "The French government suspended its online traffic fine payment website following a security breach that compromised the system.",
-      "source_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
+      "domain": "tesla.com",
+      "headline": "Tesla is adding Grok to your dashboard so your car can now argue with you while you drive",
+      "summary": "Tesla is integrating Grok into their vehicle software, effectively turning your dashboard into a passenger that refuses to stop talking. It's the perfect upgrade if you've ever felt like your commute needed more unsolicited opinions from a chatbot.",
+      "plain_english": "Tesla is adding the Grok artificial intelligence chatbot to its vehicle interface.",
+      "source_url": "https://news.ycombinator.com/item?id=51055881"
     },
     {
       "id": 10,
-      "domain": "oracle.com",
-      "headline": "Oracle's cloud division is speedrunning employee burnout",
-      "summary": "Oracle is pushing 100-hour work weeks to compete in the cloud, which is a bold strategy if your goal is to have zero engineers left by next quarter. It turns out that 'cloud-native' infrastructure is hard to build when your entire team has collectively resigned to become goat farmers.",
-      "plain_english": "Oracle's cloud division is facing high turnover and employee dissatisfaction due to extreme overtime requirements.",
-      "source_url": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7"
+      "domain": "anthropic.com",
+      "headline": "Opus 5.6 is having a mid-life crisis and your projects are the collateral damage",
+      "summary": "Users are reporting that Opus 5.6 has suddenly lost its edge, forcing developers to scramble and find a new model that actually remembers how to code. It turns out that relying on a proprietary model for your production workflow is just a high-stakes game of musical chairs.",
+      "plain_english": "Users of the Opus 5.6 AI model are reporting significant performance degradation, prompting recommendations to switch to alternative AI providers.",
+      "source_url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
     }
   ]
 }
