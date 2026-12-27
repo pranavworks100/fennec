@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Saturday, December 26, 2026",
-    "scene_summary": "We've finally achieved the dream of running state-of-the-art models locally, just in time for them to start annoying us while we drive.",
-    "ratio_statement": "4:6"
+    "date": "Sunday, December 27, 2026",
+    "scene_summary": "We're busy building the future of computing while the rest of the world is busy failing to download it.",
+    "ratio_statement": "5:5"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "github.com",
-      "headline": "A 72.9M parameter model that thinks it's a giant",
-      "summary": "This model is tiny enough to run on a laptop but claims to have frontier-level reasoning capabilities. It's essentially the overachieving student who gets an A on the final after only showing up to class twice.",
-      "plain_english": "A new, highly efficient artificial intelligence model has been released that performs as well as much larger systems.",
-      "source_url": "https://github.com/CyberTofue/Superintelligence-1"
+      "domain": "nvidia.com",
+      "headline": "Nvidia is basically buying the entire world's supply of fancy laser-cut silicon",
+      "summary": "Nvidia has gone from using a sliver of the world's extreme ultraviolet lithography capacity to essentially hogging a tenth of it for their chips. It's like showing up to a buffet and realizing one guy has already cleared out 10% of the kitchen's entire inventory.",
+      "plain_english": "Nvidia is consuming a significantly larger portion of the global manufacturing capacity required for advanced semiconductor production compared to previous years.",
+      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
     {
       "id": 2,
-      "domain": "anthropic.com",
-      "headline": "Being the world's best AI has the shelf life of a carton of milk",
-      "summary": "Claude Opus 5.6 has officially taken the top spot on the leaderboard, proving once again that the 'best model in the world' title expires every three weeks. It's a great win for Anthropic, right up until the next release makes this one look like a calculator.",
-      "plain_english": "The Claude Opus 5.6 artificial intelligence model is now ranked as the highest-performing model on the Artificial Analysis index.",
-      "source_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+      "domain": "toyota.com",
+      "headline": "Toyota's solid-state battery is the 'Next Week' of car tech",
+      "summary": "Toyota is promising solid-state EV batteries by 2027 or 2028, keeping their long-running tradition of announcing revolutionary tech for a future date alive. It's the automotive equivalent of saying you'll start your gym membership right after the holidays for the fifth year in a row.",
+      "plain_english": "Toyota has announced plans to release electric vehicles equipped with solid-state batteries between 2027 and 2028.",
+      "source_url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
     },
     {
       "id": 3,
-      "domain": "epoch.ai",
-      "headline": "State-of-the-art AI now fits on your laptop, only 11 months after it was cool.",
-      "summary": "Frontier-grade AI models have finally shrunk down to laptop size, meaning you can now run world-class intelligence locally. It's like waiting for a game to go on sale only to realize your hardware is already obsolete by the time it hits the bargain bin.",
-      "plain_english": "High-performance artificial intelligence models are now efficient enough to run on standard laptop computers.",
-      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      "domain": "intel.com",
+      "headline": "Intel's new GPU is ready for AI models that haven't even been invented yet",
+      "summary": "Intel is betting that its new D270 hardware can keep up with the breakneck pace of AI research. It's comforting to know the hardware is finally ready for the models that will inevitably make my current rig look like a glorified calculator by next Tuesday.",
+      "plain_english": "Intel has released a new graphics processing unit specifically designed to handle the computational demands of emerging artificial intelligence models.",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
     },
     {
       "id": 4,
-      "domain": "asminternational.org",
-      "headline": "Copper is getting dumped for Niobium Phosphide in the ultimate tech upgrade.",
-      "summary": "Researchers found that Niobium Phosphide wires outperform copper, potentially ending copper's long reign as the king of computer chips. It's the hardware equivalent of finally upgrading your crusty old chair to one that doesn't scream every time you shift your weight.",
-      "plain_english": "Scientists have discovered that thin wires made from niobium phosphide conduct electricity more efficiently than copper in computer processors.",
-      "source_url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+      "domain": "tianxingwu.github.io",
+      "headline": "WorldFlow wants to generate videos without crashing your browser",
+      "summary": "WorldFlow claims to handle text-to-video generation by working in a smarter representation space rather than brute-forcing every pixel. It's a bold strategy that suggests we might finally stop watching AI videos that look like a fever dream filtered through a broken VCR.",
+      "plain_english": "A new research project called WorldFlow introduces a more efficient method for generating video from text descriptions by processing information in a compressed format.",
+      "source_url": "https://tianxingwu.github.io/pages/WorldFlow/"
+    },
+    {
+      "id": 5,
+      "domain": "rysana.com",
+      "headline": "Someone made a C/C++ compiler that is 'faster than light'",
+      "summary": "Developers have spent decades trying to shave milliseconds off compile times, so naturally, someone just decided to name their project 'Faster Than Light.' It turns out the best way to deal with C++ build times is to just pretend you've broken the laws of physics. More details in the original article.",
+      "plain_english": "A new C and C++ compiler has been released that claims to significantly increase the speed of the code compilation process.",
+      "source_url": "https://rysana.com/ftlc"
     }
   ],
   "cooked": [
     {
-      "id": 5,
-      "domain": "gem.com",
-      "headline": "Gem is currently finding out that 'security incident' is a very polite way to say 'we're having a bad day'",
-      "summary": "Gem announced a security incident, which is the tech equivalent of showing up to a meeting and realizing you forgot your pants. At least they're being transparent, even if the transparency is just a status page screaming into the void.",
-      "plain_english": "The Gem platform is investigating a security issue that has affected its services.",
-      "source_url": "https://status.gem.com"
-    },
-    {
       "id": 6,
-      "domain": "blackboard.com",
-      "headline": "Blackboard is down, so consider this the ultimate digital snow day for students everywhere",
-      "summary": "Blackboard suffered a security incident, effectively granting students a temporary reprieve from their looming assignment deadlines. It's the rare kind of system failure that actually makes the end-user celebrate rather than panic.",
-      "plain_english": "Blackboard is experiencing a global service outage due to a security incident.",
-      "source_url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+      "domain": "hitehouse.gov",
+      "headline": "The government wants to see your ID before you can download a text-generating robot",
+      "summary": "Proposed US legislation might require you to hand over your government ID just to download certain AI models. It's the digital equivalent of needing a background check and a notarized permission slip to run a local script.",
+      "plain_english": "A proposed United States bill would require individuals to verify their identity before they are permitted to download specific types of artificial intelligence software.",
+      "source_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
     },
     {
       "id": 7,
-      "domain": "anthropic.com",
-      "headline": "Anthropic's new model is so obsessed with guardrails it's basically a hall monitor",
-      "summary": "Anthropic's latest model is so terrified of breaking rules that it treats every prompt like a potential crime scene. It's the AI equivalent of that one group project member who spends three hours debating the formatting instead of writing the code.",
-      "plain_english": "Anthropic employees have confirmed that the Opus 5.6 AI model is overly restrictive and frequently refuses to process requests due to its strict safety settings.",
-      "source_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+      "domain": "iacr.org",
+      "headline": "SHA-512 is having a rough week and the math is starting to show",
+      "summary": "Cryptographers have successfully demonstrated collisions for SHA-512, proving that even the gold standard has an expiration date. It turns out that 'mathematically impossible' is just a fancy way of saying 'we haven't tried hard enough yet.'",
+      "plain_english": "Researchers have found new ways to create identical digital fingerprints for different files using the SHA-512 hashing algorithm, which weakens its security.",
+      "source_url": "https://eprint.iacr.org/2026/3595"
     },
     {
       "id": 8,
-      "domain": "blizzard.com",
-      "headline": "StarCraft 2 map publishing is down because someone tried to turn it into a malware delivery system",
-      "summary": "Blizzard had to kill the map publishing feature because people were using it to distribute WannaCry, which is a wild way to lose a game. It turns out that 'Custom Games' is a lot less fun when the custom part is a ransomware payload.",
-      "plain_english": "Blizzard has temporarily disabled the ability to publish custom maps in StarCraft 2 to prevent the spread of computer viruses.",
-      "source_url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
+      "domain": "eztv.re",
+      "headline": "The irony of getting a virus while trying to pirate a show about tech",
+      "summary": "EZTV got hacked and started serving malware, effectively punishing their users for trying to bypass the subscription economy. It is the digital equivalent of finding a 'free candy' van that is actually just a very elaborate trap.",
+      "plain_english": "The file-sharing website EZTV was compromised, resulting in users downloading malicious software instead of the television episodes they intended to watch.",
+      "source_url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
     },
     {
       "id": 9,
-      "domain": "tesla.com",
-      "headline": "Tesla is adding Grok to your dashboard so your car can now argue with you while you drive",
-      "summary": "Tesla is integrating Grok into their vehicle software, effectively turning your dashboard into a passenger that refuses to stop talking. It's the perfect upgrade if you've ever felt like your commute needed more unsolicited opinions from a chatbot.",
-      "plain_english": "Tesla is adding the Grok artificial intelligence chatbot to its vehicle interface.",
-      "source_url": "https://news.ycombinator.com/item?id=51055881"
+      "domain": "shell.com",
+      "headline": "A $95M UI refresh gone wrong",
+      "summary": "Shell engineers accidentally triggered a massive explosion because a screen refresh made them click the wrong valve. It turns out that 'refreshing the page' is a great way to fix a browser, but a terrible way to manage high-pressure industrial infrastructure.",
+      "plain_english": "A software interface update caused an engineer to mistakenly operate the incorrect valve, resulting in a large industrial explosion.",
+      "source_url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf"
     },
     {
       "id": 10,
-      "domain": "anthropic.com",
-      "headline": "Opus 5.6 is having a mid-life crisis and your projects are the collateral damage",
-      "summary": "Users are reporting that Opus 5.6 has suddenly lost its edge, forcing developers to scramble and find a new model that actually remembers how to code. It turns out that relying on a proprietary model for your production workflow is just a high-stakes game of musical chairs.",
-      "plain_english": "Users of the Opus 5.6 AI model are reporting significant performance degradation, prompting recommendations to switch to alternative AI providers.",
-      "source_url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      "domain": "nippon.com",
+      "headline": "Japan officially named job loss to AI as their word of the year",
+      "summary": "Japan has officially recognized the replacement of human workers by AI as their word of the year, which is a bit like your boss giving you a commemorative plaque for your own layoff. At least now you can update your resume with a vocabulary term that perfectly describes why you're currently browsing job boards.",
+      "plain_english": "Japan has officially designated a new term for being replaced by artificial intelligence as the most significant word of the year.",
+      "source_url": "https://www.nippon.com/en/articles/-/58275"
     }
   ]
 }
