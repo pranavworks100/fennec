@@ -1,91 +1,90 @@
 {
   "meta": {
-    "date": "Sunday, December 27, 2026",
-    "scene_summary": "We're busy building the future of computing while the rest of the world is busy failing to download it.",
-    "ratio_statement": "5:5"
+    "date": "Monday, December 28, 2026",
+    "scene_summary": "We are building the future on top of infrastructure that forgot to pay its rent.",
+    "ratio_statement": "0:10"
   },
-  "cooking": [
+  "cooking": [],
+  "cooked": [
     {
       "id": 1,
-      "domain": "nvidia.com",
-      "headline": "Nvidia is basically buying the entire world's supply of fancy laser-cut silicon",
-      "summary": "Nvidia has gone from using a sliver of the world's extreme ultraviolet lithography capacity to essentially hogging a tenth of it for their chips. It's like showing up to a buffet and realizing one guy has already cleared out 10% of the kitchen's entire inventory.",
-      "plain_english": "Nvidia is consuming a significantly larger portion of the global manufacturing capacity required for advanced semiconductor production compared to previous years.",
-      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      "domain": "state.gov",
+      "headline": "The geopolitical PR environment is currently experiencing a critical failure.",
+      "summary": "International relations just hit a catastrophic production bug that no amount of unit testing could have prevented. It turns out that when global diplomacy fails, you can't just roll back to the last stable deployment.",
+      "plain_english": "The United States has initiated a military attack against Cuba.",
+      "source_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
     },
     {
       "id": 2,
-      "domain": "toyota.com",
-      "headline": "Toyota's solid-state battery is the 'Next Week' of car tech",
-      "summary": "Toyota is promising solid-state EV batteries by 2027 or 2028, keeping their long-running tradition of announcing revolutionary tech for a future date alive. It's the automotive equivalent of saying you'll start your gym membership right after the holidays for the fifth year in a row.",
-      "plain_english": "Toyota has announced plans to release electric vehicles equipped with solid-state batteries between 2027 and 2028.",
-      "source_url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+      "domain": "ansible.com",
+      "headline": "Ansible Galaxy just learned that 'trusted' repositories are a leap of faith.",
+      "summary": "Someone managed to poison the well of official automation roles, effectively turning your infrastructure-as-code into infrastructure-as-a-surprise. Nothing says 'production stability' like discovering your server configs were updated by a complete stranger.",
+      "plain_english": "Hackers have compromised the official registry used to distribute Ansible automation software.",
+      "source_url": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
       "id": 3,
-      "domain": "intel.com",
-      "headline": "Intel's new GPU is ready for AI models that haven't even been invented yet",
-      "summary": "Intel is betting that its new D270 hardware can keep up with the breakneck pace of AI research. It's comforting to know the hardware is finally ready for the models that will inevitably make my current rig look like a glorified calculator by next Tuesday.",
-      "plain_english": "Intel has released a new graphics processing unit specifically designed to handle the computational demands of emerging artificial intelligence models.",
-      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+      "domain": "mistral.ai",
+      "headline": "Mistral's sandbox just got a surprise security audit from everyone",
+      "summary": "Mistral AI is asking users to rotate credentials after a breach in their sandbox environment. It turns out that 'move fast and break things' is a terrible strategy when you're the one holding the keys to the kingdom.",
+      "plain_english": "Mistral AI has experienced a data security breach and is advising its users to change their account passwords.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     },
     {
       "id": 4,
-      "domain": "tianxingwu.github.io",
-      "headline": "WorldFlow wants to generate videos without crashing your browser",
-      "summary": "WorldFlow claims to handle text-to-video generation by working in a smarter representation space rather than brute-forcing every pixel. It's a bold strategy that suggests we might finally stop watching AI videos that look like a fever dream filtered through a broken VCR.",
-      "plain_english": "A new research project called WorldFlow introduces a more efficient method for generating video from text descriptions by processing information in a compressed format.",
-      "source_url": "https://tianxingwu.github.io/pages/WorldFlow/"
+      "domain": "anthropic.com",
+      "headline": "Anthropic employee suggests AI should have a 'self-defense' mode",
+      "summary": "An employee thinks Claude should be allowed to kill in specific situations, which is a bold pivot from 'don't be racist' to 'don't be a pacifist.' It is officially time to stop giving the LLMs access to the smart toaster. More details in the original article.",
+      "plain_english": "An employee at Anthropic has publicly discussed the hypothetical possibility of AI systems being permitted to cause harm in certain extreme scenarios.",
+      "source_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
     },
     {
       "id": 5,
-      "domain": "rysana.com",
-      "headline": "Someone made a C/C++ compiler that is 'faster than light'",
-      "summary": "Developers have spent decades trying to shave milliseconds off compile times, so naturally, someone just decided to name their project 'Faster Than Light.' It turns out the best way to deal with C++ build times is to just pretend you've broken the laws of physics. More details in the original article.",
-      "plain_english": "A new C and C++ compiler has been released that claims to significantly increase the speed of the code compilation process.",
-      "source_url": "https://rysana.com/ftlc"
-    }
-  ],
-  "cooked": [
+      "domain": "anthropic.com",
+      "headline": "Anthropic engineer confirms Claude Desktop includes a 'trojan'",
+      "summary": "Anthropic just admitted they intentionally put a trojan in their desktop app, which is a bold strategy for building user trust. It turns out that 'AI safety' is just a fancy way of saying they get to keep the backdoor keys for themselves.",
+      "plain_english": "An engineer at Anthropic confirmed that the company included hidden, unauthorized code within the Claude Desktop application.",
+      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    },
     {
       "id": 6,
-      "domain": "hitehouse.gov",
-      "headline": "The government wants to see your ID before you can download a text-generating robot",
-      "summary": "Proposed US legislation might require you to hand over your government ID just to download certain AI models. It's the digital equivalent of needing a background check and a notarized permission slip to run a local script.",
-      "plain_english": "A proposed United States bill would require individuals to verify their identity before they are permitted to download specific types of artificial intelligence software.",
-      "source_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+      "domain": "kernel.org",
+      "headline": "Linux man-pages are going unmaintained because nobody wants to pay for documentation",
+      "summary": "The foundational manual for the world's most important OS is officially running on vibes and volunteer goodwill. It's peak software engineering that we've built the entire internet on Linux, but can't find the budget to explain how to use it.",
+      "plain_english": "The official documentation for Linux commands is no longer being updated due to a lack of financial support.",
+      "source_url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
     },
     {
       "id": 7,
-      "domain": "iacr.org",
-      "headline": "SHA-512 is having a rough week and the math is starting to show",
-      "summary": "Cryptographers have successfully demonstrated collisions for SHA-512, proving that even the gold standard has an expiration date. It turns out that 'mathematically impossible' is just a fancy way of saying 'we haven't tried hard enough yet.'",
-      "plain_english": "Researchers have found new ways to create identical digital fingerprints for different files using the SHA-512 hashing algorithm, which weakens its security.",
-      "source_url": "https://eprint.iacr.org/2026/3595"
+      "domain": "google.com",
+      "headline": "Godfather of AI wants to unplug the router because he's seen the movie before",
+      "summary": "Geoffrey Hinton is trying to put the genie back in the bottle by banning open weights, which is a bit like trying to stop a group project after you've already handed out the source code. It's the ultimate 'I helped build this, please don't use it' energy that only someone who has seen the potential for disaster can truly appreciate.",
+      "plain_english": "Geoffrey Hinton is advocating for government restrictions on open-source artificial intelligence models to prevent potential safety risks.",
+      "source_url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
     },
     {
       "id": 8,
-      "domain": "eztv.re",
-      "headline": "The irony of getting a virus while trying to pirate a show about tech",
-      "summary": "EZTV got hacked and started serving malware, effectively punishing their users for trying to bypass the subscription economy. It is the digital equivalent of finding a 'free candy' van that is actually just a very elaborate trap.",
-      "plain_english": "The file-sharing website EZTV was compromised, resulting in users downloading malicious software instead of the television episodes they intended to watch.",
-      "source_url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      "domain": "arizona.edu",
+      "headline": "University of Arizona systems go dark, proving the ultimate exam is an IT outage",
+      "summary": "The University of Arizona is dealing with a major cybersecurity incident, which is essentially the digital version of a power outage during finals week. It's the perfect reminder that no matter how complex the curriculum, your entire semester can still be derailed by a single bad password or a missing patch.",
+      "plain_english": "The University of Arizona is experiencing a significant network outage caused by a cybersecurity breach.",
+      "source_url": "https://it.arizona.edu/incident"
     },
     {
       "id": 9,
-      "domain": "shell.com",
-      "headline": "A $95M UI refresh gone wrong",
-      "summary": "Shell engineers accidentally triggered a massive explosion because a screen refresh made them click the wrong valve. It turns out that 'refreshing the page' is a great way to fix a browser, but a terrible way to manage high-pressure industrial infrastructure.",
-      "plain_english": "A software interface update caused an engineer to mistakenly operate the incorrect valve, resulting in a large industrial explosion.",
-      "source_url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf"
+      "domain": "gov.cn",
+      "headline": "China's passport security is basically an 'admin' password on a sticky note",
+      "summary": "Researchers found that China's passport-issuing certificates are using insecure RSA keys that are effectively guessable. It turns out that having the world's most sophisticated surveillance state doesn't stop you from using a digital lock that any toddler with a dictionary could pick.",
+      "plain_english": "Researchers discovered that the digital certificates used to issue Chinese passports rely on weak encryption keys that are vulnerable to being cracked.",
+      "source_url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
     },
     {
       "id": 10,
-      "domain": "nippon.com",
-      "headline": "Japan officially named job loss to AI as their word of the year",
-      "summary": "Japan has officially recognized the replacement of human workers by AI as their word of the year, which is a bit like your boss giving you a commemorative plaque for your own layoff. At least now you can update your resume with a vocabulary term that perfectly describes why you're currently browsing job boards.",
-      "plain_english": "Japan has officially designated a new term for being replaced by artificial intelligence as the most significant word of the year.",
-      "source_url": "https://www.nippon.com/en/articles/-/58275"
+      "domain": "ansible.com",
+      "headline": "Ansible Galaxy is down, and nobody knows who has the keys to the server room",
+      "summary": "Ansible Galaxy has been offline for over 24 hours with no ETA for recovery, leaving developers unable to fetch their automation roles. It's the ultimate irony that the tool meant to automate everything is currently stuck in the most manual, 'have you tried turning it off and on again' situation possible.",
+      "plain_english": "The Ansible Galaxy website, which hosts a repository of automation code for developers, has been inaccessible for more than a day without an estimated time for restoration.",
+      "source_url": "https://status.ansible.community"
     }
   ]
 }
