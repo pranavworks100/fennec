@@ -1,90 +1,91 @@
 {
   "meta": {
-    "date": "Monday, December 28, 2026",
-    "scene_summary": "We are building the future on top of infrastructure that forgot to pay its rent.",
-    "ratio_statement": "0:10"
+    "date": "Tuesday, December 29, 2026",
+    "scene_summary": "Big Tech is currently building a future where you pay the hardware tax just to have your own data used against you.",
+    "ratio_statement": "5:5"
   },
-  "cooking": [],
-  "cooked": [
+  "cooking": [
     {
       "id": 1,
-      "domain": "state.gov",
-      "headline": "The geopolitical PR environment is currently experiencing a critical failure.",
-      "summary": "International relations just hit a catastrophic production bug that no amount of unit testing could have prevented. It turns out that when global diplomacy fails, you can't just roll back to the last stable deployment.",
-      "plain_english": "The United States has initiated a military attack against Cuba.",
-      "source_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+      "domain": "tsmc.com",
+      "headline": "TSMC is raising prices because being the only shop in town is a hell of a business model",
+      "summary": "TSMC is planning a price hike, reminding the entire tech industry that they are the only ones capable of printing the chips everyone desperately needs. It turns out that when you hold the keys to the entire global supply chain, you don't really have to worry about competitive pricing.",
+      "plain_english": "The semiconductor manufacturer TSMC plans to increase the prices of its chip production services by 5% to 10% next year.",
+      "source_url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/"
     },
     {
       "id": 2,
-      "domain": "ansible.com",
-      "headline": "Ansible Galaxy just learned that 'trusted' repositories are a leap of faith.",
-      "summary": "Someone managed to poison the well of official automation roles, effectively turning your infrastructure-as-code into infrastructure-as-a-surprise. Nothing says 'production stability' like discovering your server configs were updated by a complete stranger.",
-      "plain_english": "Hackers have compromised the official registry used to distribute Ansible automation software.",
-      "source_url": "https://lava.security/blog/ansible-galaxy-compromise"
+      "domain": "simeron.ai",
+      "headline": "Marlin-4B is the overachiever in the group project that does all the work",
+      "summary": "This tiny model is outperforming massive giants while running at speeds that make your current stack look like it's buffering. It turns out you don't need a supercomputer to be smart, you just need to stop being a bloated mess of parameters.",
+      "plain_english": "A new, compact artificial intelligence model is performing better than much larger models while processing data at a significantly higher speed.",
+      "source_url": "https://github.com/simeronAI/marlin"
     },
     {
       "id": 3,
-      "domain": "mistral.ai",
-      "headline": "Mistral's sandbox just got a surprise security audit from everyone",
-      "summary": "Mistral AI is asking users to rotate credentials after a breach in their sandbox environment. It turns out that 'move fast and break things' is a terrible strategy when you're the one holding the keys to the kingdom.",
-      "plain_english": "Mistral AI has experienced a data security breach and is advising its users to change their account passwords.",
-      "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      "domain": "mit.edu",
+      "headline": "The Morris Worm source code is back, like an old bug you finally fixed",
+      "summary": "Researchers just recovered the source code for the internet's first major headache after 38 years of it being lost in the digital void. It's comforting to know that even the most legendary security disaster in history was just someone losing their own files.",
+      "plain_english": "The original source code for the Morris Worm, a computer program that disrupted the internet in 1988, has been recovered after nearly four decades.",
+      "source_url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
     },
     {
       "id": 4,
-      "domain": "anthropic.com",
-      "headline": "Anthropic employee suggests AI should have a 'self-defense' mode",
-      "summary": "An employee thinks Claude should be allowed to kill in specific situations, which is a bold pivot from 'don't be racist' to 'don't be a pacifist.' It is officially time to stop giving the LLMs access to the smart toaster. More details in the original article.",
-      "plain_english": "An employee at Anthropic has publicly discussed the hypothetical possibility of AI systems being permitted to cause harm in certain extreme scenarios.",
-      "source_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+      "domain": "fortune.com",
+      "headline": "Big Tech is trying to gatekeep the AI sandbox with 'safety' regulations",
+      "summary": "Large corporations are pushing for rules that sound like safety but smell like a moat to keep open-source models out. It's the classic move of building a ladder and then trying to kick it away once you're at the top.",
+      "plain_english": "Large artificial intelligence companies are advocating for government regulations that could make it difficult for smaller, open-source AI projects to operate.",
+      "source_url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"
     },
     {
       "id": 5,
-      "domain": "anthropic.com",
-      "headline": "Anthropic engineer confirms Claude Desktop includes a 'trojan'",
-      "summary": "Anthropic just admitted they intentionally put a trojan in their desktop app, which is a bold strategy for building user trust. It turns out that 'AI safety' is just a fancy way of saying they get to keep the backdoor keys for themselves.",
-      "plain_english": "An engineer at Anthropic confirmed that the company included hidden, unauthorized code within the Claude Desktop application.",
-      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657"
-    },
+      "domain": "github.com",
+      "headline": "Finally, you can run your abandonware apps on M-series chips",
+      "summary": "Apple dropped 32-bit support years ago, leaving your favorite legacy apps to rot in a digital graveyard. This project is basically a necromancer for your old software, proving that developers will do anything to avoid updating their workflow.",
+      "plain_english": "A new tool allows users to run older 32-bit Mac applications on modern Apple Silicon computers without using Apple's built-in translation software.",
+      "source_url": "https://github.com/JacksonDam/32Silicon"
+    }
+  ],
+  "cooked": [
     {
       "id": 6,
-      "domain": "kernel.org",
-      "headline": "Linux man-pages are going unmaintained because nobody wants to pay for documentation",
-      "summary": "The foundational manual for the world's most important OS is officially running on vibes and volunteer goodwill. It's peak software engineering that we've built the entire internet on Linux, but can't find the budget to explain how to use it.",
-      "plain_english": "The official documentation for Linux commands is no longer being updated due to a lack of financial support.",
-      "source_url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      "domain": "springernature.com",
+      "headline": "Springer Nature is offline, proving that even academic publishing isn't immune to 404 errors",
+      "summary": "One of the world's largest scientific publishers has been crippled by a cyberattack, leaving researchers without access to their own findings for days. There is a special kind of irony in a company that archives the sum of human knowledge being defeated by someone who probably just wanted a ransom.",
+      "plain_english": "The publisher Springer Nature has been unable to maintain its websites for several days following a cyberattack.",
+      "source_url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
     },
     {
       "id": 7,
-      "domain": "google.com",
-      "headline": "Godfather of AI wants to unplug the router because he's seen the movie before",
-      "summary": "Geoffrey Hinton is trying to put the genie back in the bottle by banning open weights, which is a bit like trying to stop a group project after you've already handed out the source code. It's the ultimate 'I helped build this, please don't use it' energy that only someone who has seen the potential for disaster can truly appreciate.",
-      "plain_english": "Geoffrey Hinton is advocating for government restrictions on open-source artificial intelligence models to prevent potential safety risks.",
-      "source_url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+      "domain": "anthropic.com",
+      "headline": "Anthropic thinks your metadata is a souvenir",
+      "summary": "Anthropic is under fire for hoovering up user metadata like a landlord looking for a reason to keep your security deposit. It turns out that when you trust an AI with your prompts, you're also giving it a front-row seat to your entire digital footprint.",
+      "plain_english": "Anthropic is facing criticism for collecting and storing metadata from users of its Claude artificial intelligence service.",
+      "source_url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
     },
     {
       "id": 8,
-      "domain": "arizona.edu",
-      "headline": "University of Arizona systems go dark, proving the ultimate exam is an IT outage",
-      "summary": "The University of Arizona is dealing with a major cybersecurity incident, which is essentially the digital version of a power outage during finals week. It's the perfect reminder that no matter how complex the curriculum, your entire semester can still be derailed by a single bad password or a missing patch.",
-      "plain_english": "The University of Arizona is experiencing a significant network outage caused by a cybersecurity breach.",
-      "source_url": "https://it.arizona.edu/incident"
+      "domain": "anthropic.com",
+      "headline": "Anthropic pulls the 'scanner' feature nobody asked for",
+      "summary": "Anthropic finally deleted the Umber Finch module that was silently scanning devices, proving that 'AI assistant' is just a fancy term for 'uninvited house guest.' It's the digital equivalent of finding a stranger going through your junk drawer and calling it a feature. More details in the original article.",
+      "plain_english": "Anthropic has removed a software component from its service that was automatically scanning user devices without clear user authorization.",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
       "id": 9,
-      "domain": "gov.cn",
-      "headline": "China's passport security is basically an 'admin' password on a sticky note",
-      "summary": "Researchers found that China's passport-issuing certificates are using insecure RSA keys that are effectively guessable. It turns out that having the world's most sophisticated surveillance state doesn't stop you from using a digital lock that any toddler with a dictionary could pick.",
-      "plain_english": "Researchers discovered that the digital certificates used to issue Chinese passports rely on weak encryption keys that are vulnerable to being cracked.",
-      "source_url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
+      "domain": "anthropic.com",
+      "headline": "Anthropic's 'Safety Review' is just a side quest to train on your data anyway",
+      "summary": "Anthropic lets you opt out of data training unless your account gets flagged for a safety review, at which point your privacy settings suddenly stop mattering. It's the digital equivalent of a teacher saying you're excused from the group project until they decide you're 'trouble' and force you to do all the work.",
+      "plain_english": "Anthropic ignores user requests to opt out of data training if the user's account is flagged for a security review.",
+      "source_url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy"
     },
     {
       "id": 10,
-      "domain": "ansible.com",
-      "headline": "Ansible Galaxy is down, and nobody knows who has the keys to the server room",
-      "summary": "Ansible Galaxy has been offline for over 24 hours with no ETA for recovery, leaving developers unable to fetch their automation roles. It's the ultimate irony that the tool meant to automate everything is currently stuck in the most manual, 'have you tried turning it off and on again' situation possible.",
-      "plain_english": "The Ansible Galaxy website, which hosts a repository of automation code for developers, has been inaccessible for more than a day without an estimated time for restoration.",
-      "source_url": "https://status.ansible.community"
+      "domain": "playstation.com",
+      "headline": "Sony wants to use your gaming habits to teach its AI how to be a gamer",
+      "summary": "Sony updated its privacy policy to ensure they can train AI on your personal data with absolutely no opt-out available. It's like being forced to pay for a subscription only to realize you're actually the unpaid intern in a data-labeling sweatshop.",
+      "plain_english": "Sony has updated its privacy terms to allow the company to use user data for artificial intelligence training without providing an option for users to decline.",
+      "source_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
     }
   ]
 }
