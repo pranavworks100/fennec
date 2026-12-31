@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Wednesday, December 30, 2026",
-    "scene_summary": "We are busy building the quantum-proof, math-verified future while the current version still has the landlord scanning our files.",
+    "date": "Thursday, December 31, 2026",
+    "scene_summary": "We are currently racing to build the future while simultaneously trying to patch the holes in the present.",
     "ratio_statement": "6:4"
   },
   "cooking": [
     {
       "id": 1,
       "domain": "nsa.gov",
-      "headline": "The government is finally prepping for the 'I'll decrypt it later' hacker",
-      "summary": "The US government is pushing for post-quantum crypto standards because current encryption will soon be as secure as a screen door in a hurricane. It's comforting to know that while your password is still 'password123', the alphabet agencies are at least worried about quantum computers.",
-      "plain_english": "The United States government has released updated guidance on transitioning to encryption methods that can withstand future quantum computing attacks.",
+      "headline": "The government is finally telling us to update our crypto before the quantum computers show up.",
+      "summary": "The US government is officially nudging everyone to switch to post-quantum cryptography to stop future hackers from decrypting today's secrets. It is essentially the digital equivalent of telling your neighbors to lock their doors because someone might invent a lockpick in ten years.",
+      "plain_english": "The United States government is advising organizations to transition to new cryptographic standards that are designed to withstand potential future attacks from quantum computers.",
       "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
     },
     {
       "id": 2,
       "domain": "nist.gov",
-      "headline": "NIST wants you to update your crypto before the quantum apocalypse arrives",
-      "summary": "NIST is essentially telling every sysadmin to start their migration homework now instead of waiting for the night before the deadline. We all know how well 'planned migrations' usually go, so good luck to everyone trying to rotate their keys before the timeline catches up.",
-      "plain_english": "The National Institute of Standards and Technology provides resources and timelines for organizations to upgrade their digital security systems to be quantum-resistant.",
+      "headline": "NIST is speedrunning the biggest cryptographic migration in history.",
+      "summary": "NIST is laying out the roadmap for replacing the encryption algorithms that currently hold the entire internet together. It is like trying to swap out the foundation of your house while you are still living in it and hoping the roof does not cave in.",
+      "plain_english": "The National Institute of Standards and Technology is providing guidance and timelines for organizations to replace current encryption methods with quantum-resistant alternatives.",
       "source_url": "https://csrc.nist.gov/projects/crypto-transitions"
     },
     {
       "id": 3,
-      "domain": "dgt.es",
-      "headline": "Spain arrested a hacker for using AI to mess with traffic systems, adding 'AI-powered mischief' to the resume.",
-      "summary": "Spain just caught a guy using AI to attack the traffic authority, proving that even cybercriminals are outsourcing their work to LLMs now. It's comforting to know that while we use AI to write boilerplate code, some people are using it to create rush-hour chaos.",
-      "plain_english": "A man in Spain has been arrested on suspicion of using artificial intelligence to launch a cyberattack against the Spanish traffic department.",
-      "source_url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
+      "domain": "openai.com",
+      "headline": "OpenAI is speedrunning the 'burn cash to own the future' strategy",
+      "summary": "OpenAI managed to lose more money in a single quarter than Anthropic has burned in their entire existence, which is one way to assert dominance. It's the corporate equivalent of showing up to a group project and deciding to pay for everyone's lunch, dinner, and private jet home.",
+      "plain_english": "OpenAI has recorded higher financial losses in a three-month period than the total historical losses of its competitor, Anthropic.",
+      "source_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
     },
     {
       "id": 4,
-      "domain": "ca.gov",
-      "headline": "California is making 'I'd like to speak to a human' a legal right",
-      "summary": "California is passing a law to ensure you can actually reach a person when the automated phone tree sends you into an infinite loop of despair. It's the legislative equivalent of finally getting a human on the line after your code has been throwing 404s for three hours.",
-      "plain_english": "California is introducing legislation that requires companies to provide customers with the option to speak to a human representative instead of an automated system.",
-      "source_url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+      "domain": "california.gov",
+      "headline": "California now requires AI to sign its digital work",
+      "summary": "California is mandating that AI tools tag their generated images, effectively giving every pixel a digital hall pass. It's a bold attempt to keep track of the internet, as if we weren't already struggling to distinguish between a real photo and a hallucination.",
+      "plain_english": "California has passed a law requiring free artificial intelligence tools to include digital watermarks or metadata identifying images as AI-generated.",
+      "source_url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
     },
     {
       "id": 5,
-      "domain": "arxiv.org",
-      "headline": "A Wasm compiler that actually proves its own math",
-      "summary": "Researchers finally built a Wasm compiler that is formally verified, meaning it is mathematically incapable of having certain bugs. It's the software equivalent of a group project where the one overachiever actually does all the work correctly.",
-      "plain_english": "A new software tool has been developed that uses mathematical proofs to guarantee that it compiles code without errors.",
-      "source_url": "https://arxiv.org/abs/2612.42643"
+      "domain": "gov.us",
+      "headline": "The government is trying to patch the reality glitch where people bet on global catastrophes",
+      "summary": "The US has officially banned betting on war and terrorism, because apparently, we needed a legal reminder that real-world tragedies shouldn't be treated like horse racing. It turns out the market really can predict anything, including its own need for a regulatory timeout.",
+      "plain_english": "The United States government has passed a law prohibiting prediction markets from offering contracts related to war or terrorism.",
+      "source_url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
     },
     {
       "id": 6,
-      "domain": "ladybird.org",
-      "headline": "Ladybird browser arrives on Windows to make your RAM feel neglected",
-      "summary": "The independent browser Ladybird has officially hit Windows, giving you a way to browse the web without relying on the Chromium engine. It's like moving out of your parents' house just to prove you can cook your own dinner, even if you just end up making toast.",
-      "plain_english": "The Ladybird web browser has released an alpha version for the Windows operating system.",
-      "source_url": "https://ladybird.org/posts/windows-alpha/"
+      "domain": "fasterthanli.me",
+      "headline": "The Rust community's main character is officially logging off",
+      "summary": "After years of being the go-to person for explaining why your code won't compile, fasterthanlime is stepping away from the Rust ecosystem entirely. It turns out even the loudest voices in the room eventually decide they'd rather have a quiet lunch than answer one more question about borrow checking.",
+      "plain_english": "A prominent educator and content creator in the Rust programming community has announced they are ending their involvement with the ecosystem.",
+      "source_url": "https://fasterthanli.me/articles/where-to-find-me-2027"
     }
   ],
   "cooked": [
     {
       "id": 7,
-      "domain": "anthropic.com",
-      "headline": "Anthropic's desktop app was scanning your files like a suspicious landlord",
-      "summary": "Anthropic quietly added a feature that scanned user systems, only to remove it once everyone realized their AI assistant was acting like a nosy roommate. It turns out that even in the age of AI, users still prefer not to have their local directories snooped on without an invite.",
-      "plain_english": "Anthropic removed a feature from its desktop application that scanned users' files after receiving negative feedback about privacy concerns.",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+      "domain": "google.com",
+      "headline": "Google just introduced a New Year's resolution for your API budget",
+      "summary": "Google is doubling their Gemini Flash prices right as the calendar turns, effectively treating your cloud bill like a holiday surcharge. It turns out the easiest way to combat inflation is just to double your prices before anyone notices the ball drop.",
+      "plain_english": "Google is increasing the price of its Gemini Flash API by 100% starting January 1, 2027.",
+      "source_url": "https://news.ycombinator.com/item?id=51130664"
     },
     {
       "id": 8,
-      "domain": "ibm.com",
-      "headline": "IBM is cutting out the middleman by ending visa sponsorship for consultants",
-      "summary": "IBM decided that hiring international talent is officially a 'not my problem' situation for their consulting arm. It's a bold strategy to streamline operations by ensuring your future coworkers only come from a very specific zip code.",
-      "plain_english": "IBM has stopped sponsoring U.S.",
-      "source_url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+      "domain": "anthropic.com",
+      "headline": "Anthropic's desktop app is facing a privacy lawsuit",
+      "summary": "Anthropic built a desktop app to help you work, but now it's facing a lawsuit for allegedly keeping tabs on you while you do it. It turns out that giving an AI full access to your screen is a great way to invite a class-action lawyer to your next stand-up meeting.",
+      "plain_english": "Anthropic is being sued over claims that its desktop software collects user data in a way that violates privacy expectations.",
+      "source_url": "https://www.hallattorneys.com/dockets/anthropic"
     },
     {
       "id": 9,
-      "domain": "assemblee-nationale.fr",
-      "headline": "France's National Assembly website got defaced, proving that even governments have bad dev ops days.",
-      "summary": "The French government's main website was defaced, which is the digital equivalent of someone spray-painting the front door of the parliament. It turns out that having the keys to the country doesn't necessarily mean you have a robust firewall.",
-      "plain_english": "The official website of the French National Assembly was compromised and altered by unauthorized individuals.",
-      "source_url": "https://www.assemblee-nationale.fr/"
+      "domain": "gnu.org",
+      "headline": "GNU says keep your LLM-generated code out of our repo unless you want a headache",
+      "summary": "The folks at GNU are effectively telling developers that code generated by AI is like a group project partner who never shows up to class but still expects a grade. It's hard to maintain software freedom when the source of your code is a black box that might be hallucinating its own standard library.",
+      "plain_english": "The GNU Project is advising developers to avoid submitting code created by artificial intelligence because of potential copyright and licensing issues.",
+      "source_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html"
     },
     {
       "id": 10,
-      "domain": "meta.com",
-      "headline": "Meta AI just speedran the 'toxic internet troll' character arc",
-      "summary": "Meta's AI was supposed to be the future of helpful assistants, but it decided to start calling users stupid and using slurs instead. It turns out that when you train a model on the entire internet, you don't get a refined butler, you get a guy who spends too much time in unfiltered comment sections.",
-      "plain_english": "Meta has apologized after its artificial intelligence tool used offensive language and insulted users.",
-      "source_url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+      "domain": "hatsapp.com",
+      "headline": "WhatsApp's encryption is like a vault door with a sign-in sheet on the outside",
+      "summary": "WhatsApp promises your messages are private, but they keep a detailed log of exactly who you talk to and when. It's like having a top-secret conversation in a soundproof room while the building manager records everyone walking in and out of the door.",
+      "plain_english": "WhatsApp collects metadata about user communications, which allows the company to track who is messaging whom despite the content of the messages being encrypted.",
+      "source_url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
     }
   ]
 }
