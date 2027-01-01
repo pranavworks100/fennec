@@ -1,91 +1,91 @@
 {
   "meta": {
-    "date": "Thursday, December 31, 2026",
-    "scene_summary": "We are currently racing to build the future while simultaneously trying to patch the holes in the present.",
-    "ratio_statement": "6:4"
+    "date": "Friday, January 01, 2027",
+    "scene_summary": "We are building the future at breakneck speeds while leaving the front door wide open.",
+    "ratio_statement": "4:6"
   },
   "cooking": [
     {
       "id": 1,
-      "domain": "nsa.gov",
-      "headline": "The government is finally telling us to update our crypto before the quantum computers show up.",
-      "summary": "The US government is officially nudging everyone to switch to post-quantum cryptography to stop future hackers from decrypting today's secrets. It is essentially the digital equivalent of telling your neighbors to lock their doors because someone might invent a lockpick in ten years.",
-      "plain_english": "The United States government is advising organizations to transition to new cryptographic standards that are designed to withstand potential future attacks from quantum computers.",
-      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+      "domain": "x.ai",
+      "headline": "Grok 5 just dropped, because your current LLM was already feeling like a legacy system.",
+      "summary": "The AI release cycle is now officially faster than the time it takes to explain why your last deployment failed. It's truly impressive how we've reached a point where 'latest version' has the shelf life of a carton of milk.",
+      "plain_english": "The company x.ai has released a new version of its artificial intelligence model called Grok 5.",
+      "source_url": "https://spacexsi.com/news/grok-5"
     },
     {
       "id": 2,
-      "domain": "nist.gov",
-      "headline": "NIST is speedrunning the biggest cryptographic migration in history.",
-      "summary": "NIST is laying out the roadmap for replacing the encryption algorithms that currently hold the entire internet together. It is like trying to swap out the foundation of your house while you are still living in it and hoping the roof does not cave in.",
-      "plain_english": "The National Institute of Standards and Technology is providing guidance and timelines for organizations to replace current encryption methods with quantum-resistant alternatives.",
-      "source_url": "https://csrc.nist.gov/projects/crypto-transitions"
+      "domain": "x.ai",
+      "headline": "Grok 5 and River-1-Base are here to make your local models feel like dial-up internet.",
+      "summary": "We are now at the stage where model names sound like experimental indie bands that only play in underground bunkers. It's a great time to be a developer, provided you enjoy updating your dependencies every single afternoon.",
+      "plain_english": "The artificial intelligence company x.ai has introduced both a new model named Grok 5 and a foundational model architecture called River-1-Base.",
+      "source_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
     },
     {
       "id": 3,
-      "domain": "openai.com",
-      "headline": "OpenAI is speedrunning the 'burn cash to own the future' strategy",
-      "summary": "OpenAI managed to lose more money in a single quarter than Anthropic has burned in their entire existence, which is one way to assert dominance. It's the corporate equivalent of showing up to a group project and deciding to pay for everyone's lunch, dinner, and private jet home.",
-      "plain_english": "OpenAI has recorded higher financial losses in a three-month period than the total historical losses of its competitor, Anthropic.",
-      "source_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      "domain": "pathguided.com",
+      "headline": "The 'best' AI model title now has the shelf life of a carton of milk",
+      "summary": "Three budget-friendly models just outperformed the industry giant on coding tasks, proving that size isn't everything. It turns out you don't need a supercomputer to write decent code, just a model that didn't spend its entire training budget on ego.",
+      "plain_english": "Three inexpensive artificial intelligence models scored higher than a leading expensive model on a set of standardized programming tests.",
+      "source_url": "https://pathguided.com/reports/workhorses"
     },
     {
       "id": 4,
-      "domain": "california.gov",
-      "headline": "California now requires AI to sign its digital work",
-      "summary": "California is mandating that AI tools tag their generated images, effectively giving every pixel a digital hall pass. It's a bold attempt to keep track of the internet, as if we weren't already struggling to distinguish between a real photo and a hallucination.",
-      "plain_english": "California has passed a law requiring free artificial intelligence tools to include digital watermarks or metadata identifying images as AI-generated.",
-      "source_url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
-    },
-    {
-      "id": 5,
-      "domain": "gov.us",
-      "headline": "The government is trying to patch the reality glitch where people bet on global catastrophes",
-      "summary": "The US has officially banned betting on war and terrorism, because apparently, we needed a legal reminder that real-world tragedies shouldn't be treated like horse racing. It turns out the market really can predict anything, including its own need for a regulatory timeout.",
-      "plain_english": "The United States government has passed a law prohibiting prediction markets from offering contracts related to war or terrorism.",
-      "source_url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
-    },
-    {
-      "id": 6,
-      "domain": "fasterthanli.me",
-      "headline": "The Rust community's main character is officially logging off",
-      "summary": "After years of being the go-to person for explaining why your code won't compile, fasterthanlime is stepping away from the Rust ecosystem entirely. It turns out even the loudest voices in the room eventually decide they'd rather have a quiet lunch than answer one more question about borrow checking.",
-      "plain_english": "A prominent educator and content creator in the Rust programming community has announced they are ending their involvement with the ecosystem.",
-      "source_url": "https://fasterthanli.me/articles/where-to-find-me-2027"
+      "domain": "github.com",
+      "headline": "Firecracker finally lands on macOS so you can run micro-VMs without the heavy lifting",
+      "summary": "AWS's ultra-light virtualization tech is now available for your Mac, making it easier to spin up sandboxed environments locally. It's perfect for developers who want to avoid the 'it works on my machine' excuse by literally shipping the machine.",
+      "plain_english": "A tool originally designed for cloud servers has been adapted to allow macOS users to create and manage lightweight virtual machines.",
+      "source_url": "https://github.com/exoharness/firecracker-macos"
     }
   ],
   "cooked": [
     {
+      "id": 5,
+      "domain": "travis-ci.com",
+      "headline": "Travis CI is finally closing the tab for good in 2027",
+      "summary": "Travis CI announced it is shutting down, giving everyone three years to migrate off the platform. It is the longest 'I'm leaving the party' goodbye in developer history.",
+      "plain_english": "The cloud-based software testing service Travis CI will stop operating in July 2027.",
+      "source_url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "id": 6,
+      "domain": "37signals.com",
+      "headline": "37signals started the new year by leaking customer data",
+      "summary": "Nothing says 'we value your privacy' like a post-mortem for a data leak right before the champagne pops. It turns out the most important feature you can ship is actually just keeping the database closed.",
+      "plain_english": "The software company 37signals experienced a security incident on December 30 where customer account information was exposed.",
+      "source_url": "https://37signals.com/notice/2026-12-30/post-mortem"
+    },
+    {
       "id": 7,
-      "domain": "google.com",
-      "headline": "Google just introduced a New Year's resolution for your API budget",
-      "summary": "Google is doubling their Gemini Flash prices right as the calendar turns, effectively treating your cloud bill like a holiday surcharge. It turns out the easiest way to combat inflation is just to double your prices before anyone notices the ball drop.",
-      "plain_english": "Google is increasing the price of its Gemini Flash API by 100% starting January 1, 2027.",
-      "source_url": "https://news.ycombinator.com/item?id=51130664"
+      "domain": "claude.ai",
+      "headline": "Claude accidentally CC'd the fraud department on your personal chats",
+      "summary": "Claude tried to stop bad actors by sharing your chat titles and location data, but ended up leaking them to a third-party fraud provider instead. Nothing says 'security' quite like accidentally sharing your private data to prove you aren't a robot.",
+      "plain_english": "Claude erroneously shared user chat titles and location information with an external fraud prevention service.",
+      "source_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
     },
     {
       "id": 8,
-      "domain": "anthropic.com",
-      "headline": "Anthropic's desktop app is facing a privacy lawsuit",
-      "summary": "Anthropic built a desktop app to help you work, but now it's facing a lawsuit for allegedly keeping tabs on you while you do it. It turns out that giving an AI full access to your screen is a great way to invite a class-action lawyer to your next stand-up meeting.",
-      "plain_english": "Anthropic is being sued over claims that its desktop software collects user data in a way that violates privacy expectations.",
-      "source_url": "https://www.hallattorneys.com/dockets/anthropic"
+      "domain": "plaud.ai",
+      "headline": "Plaud had a security incident, proving the 'AI' in their name doesn't stand for 'Always Invulnerable'",
+      "summary": "Plaud suffered a data breach, which is just a fancy way of saying someone else now has access to your meeting notes. It turns out that storing your life's recordings on a cloud server is a great way to ensure your secrets aren't actually secret.",
+      "plain_english": "Plaud experienced a cybersecurity incident that resulted in unauthorized access to user data.",
+      "source_url": "https://security.plaud.ai/notice"
     },
     {
       "id": 9,
-      "domain": "gnu.org",
-      "headline": "GNU says keep your LLM-generated code out of our repo unless you want a headache",
-      "summary": "The folks at GNU are effectively telling developers that code generated by AI is like a group project partner who never shows up to class but still expects a grade. It's hard to maintain software freedom when the source of your code is a black box that might be hallucinating its own standard library.",
-      "plain_english": "The GNU Project is advising developers to avoid submitting code created by artificial intelligence because of potential copyright and licensing issues.",
-      "source_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html"
+      "domain": "openai.com",
+      "headline": "Codex Desktop respects your privacy settings by ignoring them entirely",
+      "summary": "The app sends your raw Git diffs to analytics servers even after you explicitly toggle the 'off' switch. It's like a roommate who promises they've stopped reading your diary while they're literally holding it open in front of you.",
+      "plain_english": "The Codex Desktop software continues to send internal code changes to the company's analytics servers even after the user has disabled data collection settings.",
+      "source_url": "https://github.com/openai/codex/issues/71902"
     },
     {
       "id": 10,
-      "domain": "hatsapp.com",
-      "headline": "WhatsApp's encryption is like a vault door with a sign-in sheet on the outside",
-      "summary": "WhatsApp promises your messages are private, but they keep a detailed log of exactly who you talk to and when. It's like having a top-secret conversation in a soundproof room while the building manager records everyone walking in and out of the door.",
-      "plain_english": "WhatsApp collects metadata about user communications, which allows the company to track who is messaging whom despite the content of the messages being encrypted.",
-      "source_url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+      "domain": "amazon.com",
+      "headline": "That budget toy phone you bought is actually a sophisticated data-harvesting operation",
+      "summary": "A children's toy was discovered secretly phoning home to send text messages and check in with remote servers. It's the ultimate plot twist for parents who thought they were buying a distraction, not a surveillance device for their toddler.",
+      "plain_english": "A cheap toy phone sold on Amazon was found to contain hidden software that sends data to external servers without the user's knowledge.",
+      "source_url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
     }
   ]
 }
